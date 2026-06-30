@@ -1,0 +1,300 @@
+[
+  {
+    "id": "sustained",
+    "title": "Sustained Trends",
+    "subtitle": "Core market drivers (3-5 years) \u2022 6 Key Themes",
+    "variant": "default",
+    "trends": [
+      {
+        "title": "Clean Beauty 2.0",
+        "description": "The evolution beyond 'free-from' claims toward clinically proven, sustainable formulations with full ingredient transparency and third-party certifications.",
+        "source": "Mintel",
+        "imageUrl": "https://example.com/temp-beauty-clean.jpg",
+        "imageAlt": "Clean Beauty - Transparent Skincare Products",
+        "slug": "clean-beauty-2-0"
+      },
+      {
+        "title": "Skin Barrier Science",
+        "description": "Ceramide-rich, microbiome-friendly formulations that prioritise barrier repair and long-term skin health over quick cosmetic fixes.",
+        "source": "WGSN",
+        "imageUrl": "https://example.com/temp-beauty-barrier.jpg",
+        "imageAlt": "Skin Barrier Science - Ceramide Skincare",
+        "slug": "skin-barrier-science"
+      },
+      {
+        "title": "Refillable Luxury",
+        "description": "Premium beauty houses adopting refillable vessels and circular packaging systems as a hallmark of modern luxury positioning.",
+        "source": "Vogue Living",
+        "imageUrl": "https://example.com/temp-beauty-refillable.jpg",
+        "imageAlt": "Refillable Luxury - Premium Skincare Vessels",
+        "slug": "refillable-luxury"
+      },
+      {
+        "title": "Inclusive Beauty",
+        "description": "Expanded shade ranges, adaptive packaging, and gender-neutral formulations becoming baseline expectations across all price points.",
+        "source": "Stylist",
+        "imageUrl": "https://example.com/temp-beauty-inclusive.jpg",
+        "imageAlt": "Inclusive Beauty - Diverse Shade Range",
+        "slug": "inclusive-beauty"
+      },
+      {
+        "title": "Fermented Skincare",
+        "description": "Korean-inspired fermentation techniques entering mainstream British beauty, delivering enhanced bioavailability and gentler actives.",
+        "source": "Elle Decoration",
+        "imageUrl": "https://example.com/temp-beauty-fermented.jpg",
+        "imageAlt": "Fermented Skincare - Probiotic Beauty Products",
+        "slug": "fermented-skincare"
+      },
+      {
+        "title": "Waterless Formulations",
+        "description": "Concentrated balms, powders, and solid formats reducing water usage while delivering higher active concentrations and lower shipping weight.",
+        "source": "Pinterest Predicts",
+        "imageUrl": "https://example.com/temp-beauty-waterless.jpg",
+        "imageAlt": "Waterless Formulations - Solid Beauty Products",
+        "slug": "waterless-formulations"
+      }
+    ]
+  },
+  {
+    "id": "emerging",
+    "title": "Emerging Trends",
+    "subtitle": "Gaining traction (12-18 months) \u2022 6 Key Themes",
+    "variant": "default",
+    "trends": [
+      {
+        "title": "Peptide Lip Care",
+        "description": "Peptide-infused lip treatments bridging skincare and colour cosmetics, offering plumping and repair benefits beyond traditional balms.",
+        "source": "Who What Wear",
+        "imageUrl": "https://example.com/temp-beauty-peptide-lip.jpg",
+        "imageAlt": "Peptide Lip Care - Advanced Lip Treatments",
+        "slug": "peptide-lip-care"
+      },
+      {
+        "title": "Blue Light Defence",
+        "description": "Digital screen protection entering daily skincare routines with antioxidant shields and mineral barriers against HEV light damage.",
+        "source": "Mintel",
+        "imageUrl": "https://example.com/temp-beauty-blue-light.jpg",
+        "imageAlt": "Blue Light Defence - Digital Skincare Protection",
+        "slug": "blue-light-defence"
+      },
+      {
+        "title": "Probiotic Body Care",
+        "description": "Microbiome-balancing body washes, lotions, and deodorants extending facial skincare science to full-body wellness routines.",
+        "source": "Coveteur",
+        "imageUrl": "https://example.com/temp-beauty-probiotic.jpg",
+        "imageAlt": "Probiotic Body Care - Microbiome Body Products",
+        "slug": "probiotic-body-care"
+      },
+      {
+        "title": "Mushroom Adaptogens",
+        "description": "Reishi, chaga, and tremella mushroom extracts appearing across serums, moisturisers, and supplements for stress-adaptive skin benefits.",
+        "source": "Dazed Digital",
+        "imageUrl": "https://example.com/temp-beauty-mushroom.jpg",
+        "imageAlt": "Mushroom Adaptogens - Adaptogenic Skincare",
+        "slug": "mushroom-adaptogens"
+      },
+      {
+        "title": "Neuro-beauty",
+        "description": "Products targeting the skin-brain axis with calming neuropeptides and sensorial textures designed to reduce cortisol through application rituals.",
+        "source": "WGSN",
+        "imageUrl": "https://example.com/temp-beauty-neuro.jpg",
+        "imageAlt": "Neuro-beauty - Sensorial Skincare Rituals",
+        "slug": "neuro-beauty"
+      },
+      {
+        "title": "Snail Mucin Revival",
+        "description": "The K-beauty staple experiencing a TikTok-driven resurgence with next-generation formulations and British high-street accessibility.",
+        "source": "Spate",
+        "imageUrl": "https://example.com/temp-beauty-snail.jpg",
+        "imageAlt": "Snail Mucin Revival - K-Beauty Skincare",
+        "slug": "snail-mucin-revival"
+      }
+    ]
+  },
+  {
+    "id": "point-in-time",
+    "title": "Point-in-Time Trends",
+    "subtitle": "Seasonal moments (0-3 months) \u2022 6 Key Themes",
+    "variant": "tinted",
+    "trends": [
+      {
+        "title": "Spring Glow Reset",
+        "description": "Post-winter skin revival routines featuring glycolic peels, vitamin C serums, and illuminating primers for the seasonal complexion refresh.",
+        "source": "Stylist",
+        "imageUrl": "https://example.com/temp-beauty-spring-glow.jpg",
+        "imageAlt": "Spring Glow Reset - Seasonal Skincare",
+        "slug": "spring-glow-reset"
+      },
+      {
+        "title": "Mother\u2019s Day Gift Edit",
+        "description": "Curated beauty gift sets and personalised skincare bundles positioned as premium Mother\u2019s Day gifting options across all retail tiers.",
+        "source": "Elle Decoration",
+        "imageUrl": "https://example.com/temp-beauty-mothers-day.jpg",
+        "imageAlt": "Mother's Day Gift Edit - Beauty Gift Sets",
+        "slug": "mothers-day-gift-edit"
+      },
+      {
+        "title": "Festival Beauty",
+        "description": "Glitter, bold colour, and weatherproof formulations for the spring/summer festival circuit driving impulse purchases and trial.",
+        "source": "Vogue Living",
+        "imageUrl": "https://example.com/temp-beauty-festival.jpg",
+        "imageAlt": "Festival Beauty - Bold Festival Makeup",
+        "slug": "festival-beauty"
+      },
+      {
+        "title": "SPF Season Launch",
+        "description": "Lightweight, cosmetically elegant sunscreens launching for spring with hybrid skincare-SPF formats and tinted mineral options.",
+        "source": "Mintel",
+        "imageUrl": "https://example.com/temp-beauty-spf.jpg",
+        "imageAlt": "SPF Season Launch - Elegant Sun Protection",
+        "slug": "spf-season-launch"
+      },
+      {
+        "title": "Wedding Season Prep",
+        "description": "Bridal skincare programmes, at-home facial devices, and glow-boosting treatments driving a 12-week pre-wedding beauty spending surge.",
+        "source": "Sunday Times Style Magazine",
+        "imageUrl": "https://example.com/temp-beauty-wedding.jpg",
+        "imageAlt": "Wedding Season Prep - Bridal Beauty",
+        "slug": "wedding-season-prep"
+      },
+      {
+        "title": "Bank Holiday Self-Care",
+        "description": "At-home spa moments and luxury bath products positioned for long weekend indulgence, driving mid-tier and premium body care sales.",
+        "source": "Pinterest Predicts",
+        "imageUrl": "https://example.com/temp-beauty-self-care.jpg",
+        "imageAlt": "Bank Holiday Self-Care - Luxury Bath Products",
+        "slug": "bank-holiday-self-care"
+      }
+    ]
+  },
+  {
+    "id": "mindset",
+    "title": "Customer Mindset",
+    "subtitle": "Behavioural shifts \u2022 6 Key Themes",
+    "variant": "mindset",
+    "trends": [
+      {
+        "title": "Skinimalism",
+        "description": "Consumers streamlining routines to 3-4 hero products, prioritising multi-functional formulations over 10-step regimens.",
+        "source": "Mintel",
+        "imageUrl": "https://example.com/temp-beauty-skinimalism.jpg",
+        "imageAlt": "Skinimalism - Minimal Skincare Routine",
+        "slug": "skinimalism",
+        "badge": "Less Is More"
+      },
+      {
+        "title": "Batch Beauty",
+        "description": "Social media-driven group purchasing and subscription box culture creating community-led product discovery and bulk buying behaviours.",
+        "source": "Spate",
+        "imageUrl": "https://example.com/temp-beauty-batch.jpg",
+        "imageAlt": "Batch Beauty - Community Beauty Purchasing",
+        "slug": "batch-beauty",
+        "badge": "Community Commerce"
+      },
+      {
+        "title": "Dopamine Beauty",
+        "description": "Colour-saturated packaging, playful textures, and mood-boosting formulations appealing to Gen Z\u2019s desire for joy-sparking products.",
+        "source": "Dazed Digital",
+        "imageUrl": "https://example.com/temp-beauty-dopamine.jpg",
+        "imageAlt": "Dopamine Beauty - Colourful Playful Products",
+        "slug": "dopamine-beauty",
+        "badge": "Joy-Seeking"
+      },
+      {
+        "title": "Ingredients-First",
+        "description": "Label-literate consumers demanding INCI transparency, clinical percentages, and evidence-based efficacy claims before purchase.",
+        "source": "WGSN",
+        "imageUrl": "https://example.com/temp-beauty-ingredients.jpg",
+        "imageAlt": "Ingredients-First - Clinical Skincare Labels",
+        "slug": "ingredients-first",
+        "badge": "Science-Led"
+      },
+      {
+        "title": "Slow Beauty",
+        "description": "Rejecting fast beauty cycles in favour of heritage brands, timeless formulations, and intentional consumption patterns.",
+        "source": "Coveteur",
+        "imageUrl": "https://example.com/temp-beauty-slow.jpg",
+        "imageAlt": "Slow Beauty - Heritage Beauty Products",
+        "slug": "slow-beauty",
+        "badge": "Intentional Living"
+      },
+      {
+        "title": "Beauty Maximalism",
+        "description": "Counter-trend embracing layered textures, bold self-expression, and experimental beauty as personal identity statements.",
+        "source": "Who What Wear",
+        "imageUrl": "https://example.com/temp-beauty-maximalism.jpg",
+        "imageAlt": "Beauty Maximalism - Bold Expressive Makeup",
+        "slug": "beauty-maximalism",
+        "badge": "Self-Expression"
+      }
+    ]
+  },
+  {
+    "id": "retailer",
+    "title": "Retailer Trends",
+    "subtitle": "Commercial landscape \u2022 6 Key Players",
+    "variant": "retailer",
+    "trends": [
+      {
+        "title": "Space NK",
+        "description": "Expanding prestige beauty curation with enhanced discovery experiences and exclusive brand partnerships positioning as the UK\u2019s premier beauty destination.",
+        "source": "Drapers",
+        "imageUrl": "https://example.com/temp-beauty-space-nk.jpg",
+        "imageAlt": "Space NK - Prestige Beauty Retail",
+        "slug": "space-nk",
+        "quote": "Curated prestige discovery remains the strongest growth lever in UK beauty retail.",
+        "status": "Market Dominant"
+      },
+      {
+        "title": "Boots",
+        "description": "Reinventing the high-street beauty hall with premium skincare zones, in-store consultations, and own-brand clinical ranges.",
+        "source": "Retail Week",
+        "imageUrl": "https://example.com/temp-beauty-boots.jpg",
+        "imageAlt": "Boots - High Street Beauty Innovation",
+        "slug": "boots",
+        "quote": "The beauty hall reinvention is driving footfall recovery and average basket value increases.",
+        "status": "Growth Phase"
+      },
+      {
+        "title": "Sephora UK",
+        "description": "Building UK market share through digital-first strategy, TikTok-viral brand exclusives, and aggressive Gen Z targeting.",
+        "source": "Retail Gazette",
+        "imageUrl": "https://example.com/temp-beauty-sephora.jpg",
+        "imageAlt": "Sephora UK - Digital Beauty Retail",
+        "slug": "sephora-uk",
+        "quote": "Our UK digital engagement rates exceed European benchmarks by a significant margin.",
+        "status": "Emerging Challenger"
+      },
+      {
+        "title": "M&S Beauty",
+        "description": "Elevating the beauty offer with a curated third-party brand edit alongside reformulated own-brand ranges and sustainability commitments.",
+        "source": "The Grocer",
+        "imageUrl": "https://example.com/temp-beauty-ms.jpg",
+        "imageAlt": "M&S Beauty - Elevated Beauty Retail",
+        "slug": "ms-beauty",
+        "quote": "Beauty is now a strategic footfall driver, not a secondary category for our stores.",
+        "status": "Growth Phase"
+      },
+      {
+        "title": "Selfridges",
+        "description": "Leading experiential beauty retail with in-store treatments, brand pop-ups, and sustainability-first merchandising across the beauty hall.",
+        "source": "Drapers",
+        "imageUrl": "https://example.com/temp-beauty-selfridges.jpg",
+        "imageAlt": "Selfridges - Experiential Beauty Retail",
+        "slug": "selfridges",
+        "quote": "The beauty hall must be a destination, not a department \u2014 that\u2019s our strategic north star.",
+        "status": "Market Dominant"
+      },
+      {
+        "title": "Cult Beauty",
+        "description": "Leveraging data-driven product recommendations and ingredient-focused curation to maintain position as the enthusiast\u2019s online destination.",
+        "source": "Retail Gazette",
+        "imageUrl": "https://example.com/temp-beauty-cult.jpg",
+        "imageAlt": "Cult Beauty - Data-Driven Beauty Curation",
+        "slug": "cult-beauty",
+        "quote": "Ingredient-led discovery is outperforming brand-led discovery across every metric.",
+        "status": "Steady State"
+      }
+    ]
+  }
+]

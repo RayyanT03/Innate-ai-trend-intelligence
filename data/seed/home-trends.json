@@ -1,0 +1,300 @@
+[
+  {
+    "id": "sustained",
+    "title": "Sustained Trends",
+    "subtitle": "Core market drivers (3-5 years) \u2022 6 Key Themes",
+    "variant": "default",
+    "trends": [
+      {
+        "title": "Biophilic Design",
+        "description": "Integrating lush indoor foliage to boost mental wellness and air quality through texture and scent.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC1SQassNSIwF22vuP7tibKaiNs6ow3z9loS97e1TQs4Bc09A0awPye7FupblVkC1B8AE4e45uP2TnwhV7bUh1LxCmytLFILRcwDsAcMGHzsyXfVkTsX-McIfKqxzSClsTUv2GFZCD_NCdb-GLVSjYmPBOg8-1IuGogtJdpZhpiX_IfQf5Qj6nhLD4Sqpzv9oYaDWKF3BA7lV37JqJeKjidhOyVfDkBccyQT6aqO-EFA3QTjsSgvLrUSyfkOaX_U85_kNO4lhepaqcw",
+        "imageAlt": "Biophilic Design - Lush Indoor Plants",
+        "slug": "biophilic-design"
+      },
+      {
+        "title": "Crafted Minimalism",
+        "description": "A shift from stark modernism to warm, artisanal textures and handmade ceramic vessels.",
+        "source": "MINTEL",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnf1VOWKJqlHSip3ZlGdWIIIuReDAFTPIs_WJIxDmSVw_DPOOrzhodGQvJpBjyqMntxT73tT2HYhoJnN_vPGtllXn9QE8LvISb55vBxohNAjZ34TXE0SWW8O97xcMhd8pNOqFm0crpVjxs-f3zNwAEODjZQo-ky4rSH7bepCc1e5uMfhb0DcK5XuzFdLAV5VdkHpiUDLZpJsuvU5k-QwqB6_puemiH09g_onvDGNC2cEHSZkymzoqpsapCdrEqI1uzDoETQzvkFVWU",
+        "imageAlt": "Crafted Minimalism - Handmade Ceramics",
+        "slug": "crafted-minimalism"
+      },
+      {
+        "title": "Heritage Revivals",
+        "description": "Nostalgic olfactive profiles reimagined in heavy, antique-style glass for contemporary spaces.",
+        "source": "STYLUS",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB1W5duyRSEsNh0KSOJBbelrfohEIn9URMTWfTDeVe6UbjSDAVYhCEwHXSPWnMb3vHsqLvRXyRkOYhM-ymvf8sm7ZvA3aA16dSUGbqHzH2Y4RvjYgQFdyfcFJxcF320l6sQb-jwqy3o4Mb9Md2JjGLL-N_OmEphHKz3v2h8HrQ192uxJHvMd3XcEUiJ_Z-R2bBHvnIzTdoYxf-EUCPetJ7HioF7EX39DdNdTKDjJ_hB9QpCk8L6fV1PyMy484uhrvlqA705P6FlpDbY",
+        "imageAlt": "Heritage Revivals - Antique Style Perfume Bottles",
+        "slug": "heritage-revivals"
+      },
+      {
+        "title": "Circular Luxury",
+        "description": "High-end refillable glass systems and upcycled materials becoming the standard for prestige scents.",
+        "source": "BEAUTYSTREAMS",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC_G8PFzREGYkSlSoQTIsYHFmW-9kov9jBn-FC_LZF_k9kTbNmDW8S_GaoOad8THWEZ0hJeBZ-q12mzxHOLd6RDqeALEvij2JrSqFKTj6_bfJECyXlswo0ZwKtoF1Q2otEgf5lM5OZ0O8Ol3J5DMiZIqqyOE6ji8TVKK3l84RpghJQdMoGUSFsKJNvuEAjSYxYIKy6jJAe2xWDeEBkMlXsL5iWIjmA9qwRer0wI7fhfWZ7C4_MvoW2AFTSDNU6m6-VHhjrkr_51-5KQ",
+        "imageAlt": "Circular Luxury - Refillable Glass",
+        "slug": "circular-luxury"
+      },
+      {
+        "title": "Quiet Wellness",
+        "description": "Subtle, non-invasive scents designed for calming bedroom environments and nervous system regulation.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnXNAU_d70WED-IEgBKCqx0cCj9N3te0-5sZ2MH__BQprpcflRU3bzxPRikuEmR3jC5aWFYXnO8qo7490ph9d7Hsb6bxVsz9XOWEMoawrlc412tpOaDVZBtvCnCKh-qcGnp6jNc8pZUepy8yy9Dqs4tCKB6w-EtJeyVWumbBnTtVh9dgLzaua_oikfUrIVq6T370xS0QGo_SG_pboLoIoIeL_97KNkUlyQ8C-AQn1dcYUfKjq2z0EiSey_Bq0AvGp8t1uyBgbm-cCO",
+        "imageAlt": "Quiet Wellness - Calming Bedroom Scene",
+        "slug": "quiet-wellness"
+      },
+      {
+        "title": "Material Intelligence",
+        "description": "The evolution of vessel design through mycelium, algae-resins, and breathable smart ceramics.",
+        "source": "EUROMONITOR",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD9RW3nu9acNaSel8z1sL83k8htPl3fs7bJMyiTTvrA7mpS1sjg6Kk4ZBtrf0xdUMyRzxBdEIJ4TK8EQD8S9557BcVl_gxGzOtf-bUlCCOL68DxqCewhU1E-wzliNwZtbuSj2JdS5aZCProEqxu9pDGsvIG24_sZBdHz_fBRnQfouvTf7cH8mtGj_bZyRXopZdUSSBz4T-fSJvQ3cUitOfWRk6A78rMpdB59lGLD_ZV7tCdQX-q2q_cZhNhxllLMBI3gq7LvjTz_Fw6",
+        "imageAlt": "Material Intelligence - Innovative Biomaterials",
+        "slug": "material-intelligence"
+      }
+    ]
+  },
+  {
+    "id": "emerging",
+    "title": "Emerging Trends",
+    "subtitle": "Gaining traction (12-18 months) \u2022 6 Key Themes",
+    "variant": "default",
+    "trends": [
+      {
+        "title": "Tomato Leaf Scents",
+        "description": "The rise of \u201cgarden-to-shelf\u201d fragrances. Savory, green, and hyper-realistic botanical tomato vines.",
+        "source": "MINTEL",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcxOt398kbNKSBqNeUP_4SBNU3xQ3_6y9hLoCcAuhDIA7vSHSp0joyiJryBmqahyLVORe16DITBrowwh4dRcZMvAajwzBatNJXFojWYqgLvCjgA1-FA5E_htCO6TYxeryteEL-7AheRP5kTLH7NERe7BI9Y38PKCdeAMsaT-WXONl_Py-445HfBLar05hgTohmVFSYOrewXMOjvDM4g1O7DDJwDsSnlAs0lh4Ox4poTzgEb4z_bFZ5sQXRvvonJ2Kr37stfNWm-AXj",
+        "imageAlt": "Tomato Leaf Scents - Tomato Vines",
+        "slug": "tomato-leaf-scents"
+      },
+      {
+        "title": "Gothic Florals",
+        "description": "Moody aesthetics featuring smoked woods and dark, bruised petals in opulent settings.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAIRHRyCNLs61HFjBBONHXGom2wfn9KsUEqP2dDj7Bs_otz2I8v0WiEiSJVvNqXaxqZqRd3KG_Ec54TtrkbtEPE00xzcb-AMYGkp3SOJvXcYTZhX1fbDsNMGj1pNH_uxw6gIjsZwtX4J7Zb1CxxHv69HHFQLl_i-vnH9pXLic2utdBQ4Hkh-LV48fikl_Tk3i-EwInBVuOJ7oiDuwbSDBtRpP4iqdfpPYTuZIR2R7lOoQjyTnrOF3HbpkMTPiWKi0HLPyFe9LpssB-9",
+        "imageAlt": "Gothic Florals - Dark Moody Flowers",
+        "slug": "gothic-florals"
+      },
+      {
+        "title": "Concrete Poetics",
+        "description": "Raw architectural concrete vessels paired with mineral scents. Industrial luxury softened by fragrance.",
+        "source": "STYLUS",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD9RW3nu9acNaSel8z1sL83k8htPl3fs7bJMyiTTvrA7mpS1sjg6Kk4ZBtrf0xdUMyRzxBdEIJ4TK8EQD8S9557BcVl_gxGzOtf-bUlCCOL68DxqCewhU1E-wzliNwZtbuSj2JdS5aZCProEqxu9pDGsvIG24_sZBdHz_fBRnQfouvTf7cH8mtGj_bZyRXopZdUSSBz4T-fSJvQ3cUitOfWRk6A78rMpdB59lGLD_ZV7tCdQX-q2q_cZhNhxllLMBI3gq7LvjTz_Fw6",
+        "imageAlt": "Concrete Poetics - Raw Architectural Textures",
+        "slug": "concrete-poetics"
+      },
+      {
+        "title": "Digital Terroir",
+        "description": "Virtual landscape-inspired scents translated into physical spaces. The intersection of gaming and decor.",
+        "source": "HYPEBEAST",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBISKlQK1SYiKkkUGPwTNMZ5B1Xwj0iJHokaidc4PPEgpRSDBcqzuv0GdmO1CZ659GVya-tmzqI3wwTDcCCF4ky1VPae4STzFhRBf27TEarPhAtQSsIQzZd6RUsx0GViMNII7XIS2heEmPiBDZAIK1kCkSVPwW0Z992QTrZcJeXfOA-Y7aG1DdHN_vR9f6yuWjUVGRAHXlMaAh3Zl4_X9onppPz6ISx27EAfDa16HhKb33Pz0hVlOzzK4pgisu4z53Q1G9LQGCPIwof",
+        "imageAlt": "Digital Terroir",
+        "slug": "digital-terroir"
+      },
+      {
+        "title": "Post-Human Bloom",
+        "description": "Synthetic, hyper-vibrant floral notes that challenge traditional naturalistic perceptions of fragrance.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB36rv7drhxGGvD1CTDpFyLgebbH-SyO0LzCfP4jSgFqeajwd0XWtDAThdQoUPh-kUxzO13vC11iaX5nK9cnTeQmh_tPEYfc9nPvcYVyFdKmP6UTXkk81iANiqr7yrbzQZzFeSzlkt7OVqoZoRkenJ1JeEqKPlVNVXInoyp08tCTawrRcc8-YzKc0_-IU6KMVsLhjs4cniDnwWfVn7YD3tCy6xxs8t0lnxhkI_7RTLNR0XChMM7er0AZ85bZJzTQrBds-2eWAr1s8-m",
+        "imageAlt": "Post-Human Bloom",
+        "slug": "post-human-bloom"
+      },
+      {
+        "title": "Synesthetic Scents",
+        "description": "Fragrances developed specifically to accompany soundscapes or specific light frequencies for total immersion.",
+        "source": "MINTEL",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAHqzpVOiQoN9AwoAbJBdYlmxFGR2-bNVJ2dMg-VE1t-CAcoLELoNBVC2-EhXoqaDygMdOXHdZGiv1QbLg2nhhCSH0d1nxMQc4YLkb2tAFPXkX7D88UIEvGxV3tmFevo0LR7K0zO_NZT2ANEcpZBK_zbOoi_F7Lc6wK4YObe4qlOunGh_Bd3eiXrEwNj000woE6jnlgs0xqemkpl8-tkdVMGjMse41pzIy3cJplzBYBk6x--XaHL7W9gdnaqZkC2Q-xqIGSThxkQ9AF",
+        "imageAlt": "Synesthetic Scents",
+        "slug": "synesthetic-scents"
+      }
+    ]
+  },
+  {
+    "id": "point-in-time",
+    "title": "Point-in-Time Trends",
+    "subtitle": "Seasonal & Cultural Moments (0-3 months) \u2022 6 Key Themes",
+    "variant": "tinted",
+    "trends": [
+      {
+        "title": "Lunar New Year",
+        "description": "High-luxe red and gold accents featuring contemporary auspicious motifs and dragon-themed scents.",
+        "source": "VOGUE",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlqvfOPAlsREVrIfCvQxxakGQrN7aIhyK-gr5aQo6P3vreOjr_Qv4J8JSBy3x80C0IpGRT10z8b78K47b9TZLweLwodXzfLe3dpWXoL5JTAFNovTXHsyaxJZqt-DfyQkS51dwg_2QBB60R1gSImz5i-UDatjjwZLshhSyurqXluZZbcohjKkUuyYNhE29IdrHyK35E-B12wjnHgVQg88a1n_UecN_cJBecXbjvclIjoIvHnFaIijrtgq-LhMJeJ1BI9BmfVFzu-lqx",
+        "imageAlt": "Lunar New Year Decor",
+        "slug": "lunar-new-year"
+      },
+      {
+        "title": "Valentine's Gifting",
+        "description": "Self-love focus rather than romantic partners. Premium spa-at-home bundles and ritualistic bath scents.",
+        "source": "MINTEL",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA2_14k9kTwZMqoaGtQ0_mzZqGKLiylw-wjcwn46VhQUWleZAB_YqLdWUGcNaiDg5Qwy6r6xlQtPVQT1E8WM2DGO9wSW1KLogJLyfl_0mSn99sV-dt20fPqW-ZKUFBDIyn0yOJ5zBS1Tpspz3K_TLcDdtHtg22_c5sD1AXKtmLfiAQBcwwjtMruNoDm3OgLHbUo6uRvto1ZInSwnvoDxsJlbtmUkpb31U-hwow2w7sT9Xlt0gJEgd3FQ3GLHqaIrLqHDd03BwRTqVhl",
+        "imageAlt": "Valentine's Gifting",
+        "slug": "valentines-gifting"
+      },
+      {
+        "title": "Solstice Rituals",
+        "description": "Winter nesting and atmospheric lighting. Deep hearth-inspired scents for the darkest days.",
+        "source": "STYLUS",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAHqzpVOiQoN9AwoAbJBdYlmxFGR2-bNVJ2dMg-VE1t-CAcoLELoNBVC2-EhXoqaDygMdOXHdZGiv1QbLg2nhhCSH0d1nxMQc4YLkb2tAFPXkX7D88UIEvGxV3tmFevo0LR7K0zO_NZT2ANEcpZBK_zbOoi_F7Lc6wK4YObe4qlOunGh_Bd3eiXrEwNj000woE6jnlgs0xqemkpl8-tkdVMGjMse41pzIy3cJplzBYBk6x--XaHL7W9gdnaqZkC2Q-xqIGSThxkQ9AF",
+        "imageAlt": "Solstice Rituals",
+        "slug": "solstice-rituals"
+      },
+      {
+        "title": "Spring Refresh",
+        "description": "De-cluttering rituals and ozone-heavy, air-purifying fragrance launches for renewed spaces.",
+        "source": "VOGUE",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC1SQassNSIwF22vuP7tibKaiNs6ow3z9loS97e1TQs4Bc09A0awPye7FupblVkC1B8AE4e45uP2TnwhV7bUh1LxCmytLFILRcwDsAcMGHzsyXfVkTsX-McIfKqxzSClsTUv2GFZCD_NCdb-GLVSjYmPBOg8-1IuGogtJdpZhpiX_IfQf5Qj6nhLD4Sqpzv9oYaDWKF3BA7lV37JqJeKjidhOyVfDkBccyQT6aqO-EFA3QTjsSgvLrUSyfkOaX_U85_kNO4lhepaqcw",
+        "imageAlt": "Spring Refresh",
+        "slug": "spring-refresh"
+      },
+      {
+        "title": "Outdoor Living",
+        "description": "Portable fragrance and luxury garden aesthetics. Citronella reimagined with fine perfume notes.",
+        "source": "HYPEBEAST",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDelMddDy6c0X581wM8WaduVCdqdGHxatBCMqerwDBrx5z6scD7e2MQSsSGWJKzktCxWxOD22uzxOW-uETMQoPdkfXJTiR4JGFxH4JJZaIdaLvisYKti5U-B4yzBGfZwTBCyV-yJJOaZlAJ8OIK9vReada7zcjPvQe8hZV1cQ7bcyUgrSGZqREPgG7-xiW2Wl_bHXkl7xbHZurSytBabjrAZSQ__L1Xy4l_mgsg7C_6OMGyq4WjFXmIDnSyQ77iY0ERh3XLQq32aKTu",
+        "imageAlt": "Outdoor Living",
+        "slug": "outdoor-living"
+      },
+      {
+        "title": "Matriarchal Luxury",
+        "description": "Mother's Day gifting with heritage-driven scents and high emotional resonance packaging.",
+        "source": "MINTEL",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnf1VOWKJqlHSip3ZlGdWIIIuReDAFTPIs_WJIxDmSVw_DPOOrzhodGQvJpBjyqMntxT73tT2HYhoJnN_vPGtllXn9QE8LvISb55vBxohNAjZ34TXE0SWW8O97xcMhd8pNOqFm0crpVjxs-f3zNwAEODjZQo-ky4rSH7bepCc1e5uMfhb0DcK5XuzFdLAV5VdkHpiUDLZpJsuvU5k-QwqB6_puemiH09g_onvDGNC2cEHSZkymzoqpsapCdrEqI1uzDoETQzvkFVWU",
+        "imageAlt": "Matriarchal Luxury",
+        "slug": "matriarchal-luxury"
+      }
+    ]
+  },
+  {
+    "id": "mindset",
+    "title": "Customer Mindset",
+    "subtitle": "Behavioral shifts & Motivations \u2022 6 Key Themes",
+    "variant": "mindset",
+    "trends": [
+      {
+        "title": "The Longevity Era",
+        "description": "Consumers looking for \u201cforever\u201d products. Quality over quantity in home scent investment.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnXNAU_d70WED-IEgBKCqx0cCj9N3te0-5sZ2MH__BQprpcflRU3bzxPRikuEmR3jC5aWFYXnO8qo7490ph9d7Hsb6bxVsz9XOWEMoawrlc412tpOaDVZBtvCnCKh-qcGnp6jNc8pZUepy8yy9Dqs4tCKB6w-EtJeyVWumbBnTtVh9dgLzaua_oikfUrIVq6T370xS0QGo_SG_pboLoIoIeL_97KNkUlyQ8C-AQn1dcYUfKjq2z0EiSey_Bq0AvGp8t1uyBgbm-cCO",
+        "imageAlt": "The Longevity Era",
+        "slug": "the-longevity-era",
+        "badge": "Bio-Optimization"
+      },
+      {
+        "title": "Sensory Escapism",
+        "description": "Functional fragrance designed to trigger specific neuro-emotional states via olfactive science.",
+        "source": "HYPEBEAST",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBISKlQK1SYiKkkUGPwTNMZ5B1Xwj0iJHokaidc4PPEgpRSDBcqzuv0GdmO1CZ659GVya-tmzqI3wwTDcCCF4ky1VPae4STzFhRBf27TEarPhAtQSsIQzZd6RUsx0GViMNII7XIS2heEmPiBDZAIK1kCkSVPwW0Z992QTrZcJeXfOA-Y7aG1DdHN_vR9f6yuWjUVGRAHXlMaAh3Zl4_X9onppPz6ISx27EAfDa16HhKb33Pz0hVlOzzK4pgisu4z53Q1G9LQGCPIwof",
+        "imageAlt": "Sensory Escapism",
+        "slug": "sensory-escapism",
+        "badge": "Neurocuriosity"
+      },
+      {
+        "title": "Joy-Led Curation",
+        "description": "Expressive home scents and maximalist aesthetics that prioritize personal dopamine hits over minimalism.",
+        "source": "TIKTOK PULSE",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDelMddDy6c0X581wM8WaduVCdqdGHxatBCMqerwDBrx5z6scD7e2MQSsSGWJKzktCxWxOD22uzxOW-uETMQoPdkfXJTiR4JGFxH4JJZaIdaLvisYKti5U-B4yzBGfZwTBCyV-yJJOaZlAJ8OIK9vReada7zcjPvQe8hZV1cQ7bcyUgrSGZqREPgG7-xiW2Wl_bHXkl7xbHZurSytBabjrAZSQ__L1Xy4l_mgsg7C_6OMGyq4WjFXmIDnSyQ77iY0ERh3XLQq32aKTu",
+        "imageAlt": "Joy-Led Curation",
+        "slug": "joy-led-curation",
+        "badge": "Emotional Decor"
+      },
+      {
+        "title": "Solitary Sanctuary",
+        "description": "The home as a sensory bunker. Protection-based scent profiles and heavy, grounding textiles.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnf1VOWKJqlHSip3ZlGdWIIIuReDAFTPIs_WJIxDmSVw_DPOOrzhodGQvJpBjyqMntxT73tT2HYhoJnN_vPGtllXn9QE8LvISb55vBxohNAjZ34TXE0SWW8O97xcMhd8pNOqFm0crpVjxs-f3zNwAEODjZQo-ky4rSH7bepCc1e5uMfhb0DcK5XuzFdLAV5VdkHpiUDLZpJsuvU5k-QwqB6_puemiH09g_onvDGNC2cEHSZkymzoqpsapCdrEqI1uzDoETQzvkFVWU",
+        "imageAlt": "Solitary Sanctuary",
+        "slug": "solitary-sanctuary",
+        "badge": "Iso-Heaven"
+      },
+      {
+        "title": "Radical Traceability",
+        "description": "Demand for farm-to-fragrance transparency and ethical labor across the entire supply chain.",
+        "source": "EUROMONITOR",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB1W5duyRSEsNh0KSOJBbelrfohEIn9URMTWfTDeVe6UbjSDAVYhCEwHXSPWnMb3vHsqLvRXyRkOYhM-ymvf8sm7ZvA3aA16dSUGbqHzH2Y4RvjYgQFdyfcFJxcF320l6sQb-jwqy3o4Mb9Md2JjGLL-N_OmEphHKz3v2h8HrQ192uxJHvMd3XcEUiJ_Z-R2bBHvnIzTdoYxf-EUCPetJ7HioF7EX39DdNdTKDjJ_hB9QpCk8L6fV1PyMy484uhrvlqA705P6FlpDbY",
+        "imageAlt": "Radical Traceability",
+        "slug": "radical-traceability",
+        "badge": "Radical Truth"
+      },
+      {
+        "title": "Collective Rituals",
+        "description": "Host-centric fragrances designed for shared spaces and the revival of the formal social ritual.",
+        "source": "WGSN",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAIRHRyCNLs61HFjBBONHXGom2wfn9KsUEqP2dDj7Bs_otz2I8v0WiEiSJVvNqXaxqZqRd3KG_Ec54TtrkbtEPE00xzcb-AMYGkp3SOJvXcYTZhX1fbDsNMGj1pNH_uxw6gIjsZwtX4J7Zb1CxxHv69HHFQLl_i-vnH9pXLic2utdBQ4Hkh-LV48fikl_Tk3i-EwInBVuOJ7oiDuwbSDBtRpP4iqdfpPYTuZIR2R7lOoQjyTnrOF3HbpkMTPiWKi0HLPyFe9LpssB-9",
+        "imageAlt": "Collective Rituals",
+        "slug": "collective-rituals",
+        "badge": "Community Nodes"
+      }
+    ]
+  },
+  {
+    "id": "retailer",
+    "title": "Retailer Trends",
+    "subtitle": "Commercial landscape & Innovation \u2022 6 Key Themes",
+    "variant": "retailer",
+    "trends": [
+      {
+        "title": "Luxury Collaborations",
+        "description": "The democratization of luxury through strategic partnerships with niche perfume houses.",
+        "source": "RETAIL DIVE",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAiKPd30FjbUAuWWplM8yGERS30X1dK82_f6mgVKpYF2tSq84DOoZHxcMiAq2sO1kmgn5MIXwRNbxuzF5uJNi6nrPx-mifdwBI5nc2soxFTxizV0-3ZNJReei-dCoRj2tIZCwJfmnKj3Kuq96mEBLvF9D4JY_1cviPcmJYiNPL4iH2xf8VjtIitlTR6joKJu1FqLP6fZH03JwyuE6QvU3mF-bXmkF_lnPX9E0MvfpiXouoQ8RQocLCs1QAq9dG2bnyLFs0f-gX_oCl3",
+        "imageAlt": "Strategic Collaborations",
+        "slug": "luxury-collaborations",
+        "quote": "The democratization of luxury through strategic partnerships with niche perfume houses.",
+        "status": "Market Dominant"
+      },
+      {
+        "title": "Immersive Pop-ups",
+        "description": "Multisensory temporary retail spaces that prioritize brand storytelling over immediate sales.",
+        "source": "BOF",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCkLVyHLSwyCCGYdJgyPnOdI9xcVA1UsSZMbuJPCgUADyQCa7v-AH563rcSu1l8Ez31rVmArmUaYnmB2wBfxmQeFdUAyAE2ub2eWivJZsk4kKeS3I8idNa1meo2_8Uh7gKZEGY84XSEzJs8DuVV8OCK7OeTTxz7-DFL3bkdo82w-aLHPV51kveByBx2thgdPKdFmMrHT7GQ3tN3u39vdV9gzh10hIhyjoALe4rXFQ3sDkS8ARGBaP_6iOClighScE8_3rILXh7s3FQU",
+        "imageAlt": "Immersive Experience",
+        "slug": "immersive-pop-ups",
+        "quote": "Multisensory temporary retail spaces that prioritize brand storytelling over immediate sales.",
+        "status": "Growth Phase"
+      },
+      {
+        "title": "Circular Retail",
+        "description": "In-store refill stations for premium home fragrances becoming a consumer expectation.",
+        "source": "EDIE",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC_G8PFzREGYkSlSoQTIsYHFmW-9kov9jBn-FC_LZF_k9kTbNmDW8S_GaoOad8THWEZ0hJeBZ-q12mzxHOLd6RDqeALEvij2JrSqFKTj6_bfJECyXlswo0ZwKtoF1Q2otEgf5lM5OZ0O8Ol3J5DMiZIqqyOE6ji8TVKK3l84RpghJQdMoGUSFsKJNvuEAjSYxYIKy6jJAe2xWDeEBkMlXsL5iWIjmA9qwRer0wI7fhfWZ7C4_MvoW2AFTSDNU6m6-VHhjrkr_51-5KQ",
+        "imageAlt": "Full-Loop Circularity",
+        "slug": "circular-retail",
+        "quote": "In-store refill stations for premium home fragrances becoming a consumer expectation.",
+        "status": "Testing Phase"
+      },
+      {
+        "title": "Predictive AI",
+        "description": "Algorithms predicting seasonal scent preferences based on local weather and buyer history.",
+        "source": "FORBES",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD9RW3nu9acNaSel8z1sL83k8htPl3fs7bJMyiTTvrA7mpS1sjg6Kk4ZBtrf0xdUMyRzxBdEIJ4TK8EQD8S9557BcVl_gxGzOtf-bUlCCOL68DxqCewhU1E-wzliNwZtbuSj2JdS5aZCProEqxu9pDGsvIG24_sZBdHz_fBRnQfouvTf7cH8mtGj_bZyRXopZdUSSBz4T-fSJvQ3cUitOfWRk6A78rMpdB59lGLD_ZV7tCdQX-q2q_cZhNhxllLMBI3gq7LvjTz_Fw6",
+        "imageAlt": "AI-Driven Personalization",
+        "slug": "predictive-ai",
+        "quote": "Algorithms predicting seasonal scent preferences based on local weather and buyer history.",
+        "status": "Early Adoption"
+      },
+      {
+        "title": "Niche Anchors",
+        "description": "Department stores pivoting to niche home fragrance as the primary traffic driver.",
+        "source": "BEAUTY IND.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlqvfOPAlsREVrIfCvQxxakGQrN7aIhyK-gr5aQo6P3vreOjr_Qv4J8JSBy3x80C0IpGRT10z8b78K47b9TZLweLwodXzfLe3dpWXoL5JTAFNovTXHsyaxJZqt-DfyQkS51dwg_2QBB60R1gSImz5i-UDatjjwZLshhSyurqXluZZbcohjKkUuyYNhE29IdrHyK35E-B12wjnHgVQg88a1n_UecN_cJBecXbjvclIjoIvHnFaIijrtgq-LhMJeJ1BI9BmfVFzu-lqx",
+        "imageAlt": "Niche-as-Anchor",
+        "slug": "niche-anchors",
+        "quote": "Department stores pivoting to niche home fragrance as the primary traffic driver.",
+        "status": "Shift Detected"
+      },
+      {
+        "title": "Editorial Curation",
+        "description": "Moving away from brand displays to story-led, cross-category lifestyle merchandising.",
+        "source": "GLOSSY",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcxOt398kbNKSBqNeUP_4SBNU3xQ3_6y9hLoCcAuhDIA7vSHSp0joyiJryBmqahyLVORe16DITBrowwh4dRcZMvAajwzBatNJXFojWYqgLvCjgA1-FA5E_htCO6TYxeryteEL-7AheRP5kTLH7NERe7BI9Y38PKCdeAMsaT-WXONl_Py-445HfBLar05hgTohmVFSYOrewXMOjvDM4g1O7DDJwDsSnlAs0lh4Ox4poTzgEb4z_bFZ5sQXRvvonJ2Kr37stfNWm-AXj",
+        "imageAlt": "Editorial Curation",
+        "slug": "editorial-curation",
+        "quote": "Moving away from brand displays to story-led, cross-category lifestyle merchandising.",
+        "status": "Emerging Standard"
+      }
+    ]
+  }
+]

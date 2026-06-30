@@ -1,0 +1,7 @@
+{
+  "request_id": "sample-1w-fast",
+  "label": "Sample one-week refresh",
+  "sources": ["Beauty Matter", "Cowshed"],
+  "profile": "1w_fast",
+  "until_date": "2026-03-12"
+}

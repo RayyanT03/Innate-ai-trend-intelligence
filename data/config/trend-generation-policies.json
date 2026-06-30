@@ -1,0 +1,1284 @@
+{
+  "version": 1,
+  "policies": [
+    {
+      "surface": "hub",
+      "category": "home-overview",
+      "sourceCategory": "home",
+      "sectionKey": "sustained",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 18 },
+      "freshnessMaxAgeDays": 60,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "homeBrands"],
+      "usagePolicySections": ["*"],
+      "blockedSourceNames": ["Dazed Digital", "Coveteur", "The Dieline", "Pantone", "Playbook of Beauty", "Sunday Times Style Magazine", "Mail on Sunday You Magazine", "Wildsmith", "Cosmoprof", "Autumn Fair", "Atlanta Market", "Shoppe Objet", "London Home Fragrance Show"],
+      "minArticleCount": 13,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 4,
+      "articleSelectionLimit": 320,
+      "initialEvidencePerTrend": 5,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": false,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8,
+      "promptVariant": "strict-grounding",
+      "relevanceIncludeTerms": ["home", "interior", "decor", "design", "fragrance", "scent", "candle", "diffuser", "living", "collection", "color", "material", "wellness", "furniture", "lighting", "hosting", "garden", "outdoor", "luxury", "craft", "ritual", "sustainable", "biophilic", "minimalism"],
+      "relevanceExcludeTerms": ["fashion week", "runway", "album", "music", "film", "movie", "television", "tv", "rapper", "actor", "actress", "politics", "election", "war", "k-pop", "makeup", "skincare", "manicure", "body care", "packaging", "expo", "ticket", "directory", "gift guide", "earnings", "acquisition", "funding"],
+      "minimumRelevanceScore": 8,
+      "sourceRules": [
+        {
+          "sourceName": "Architectural Digest",
+          "excludeUrlPatterns": ["/video/"],
+          "excludeTerms": ["lists his", "sells his", "who was", "who is", "rapper", "actor", "actress", "review", "shopping", "mattress"]
+        },
+        {
+          "sourceName": "Country Living",
+          "includeUrlPatterns": ["/home-design/", "/gardening/", "/shopping/antiques"],
+          "excludeTerms": ["tv", "movie", "dog breeds", "food", "recipe", "country living fair"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/report/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Dwell",
+          "includeUrlPatterns": ["/article/"],
+          "includeTerms": ["home", "interior", "design", "garden", "terrace", "living", "wellness"],
+          "excludeTerms": ["beauty", "fashion"]
+        },
+        {
+          "sourceName": "House & Garden",
+          "includeUrlPatterns": ["/gallery/", "/article/"],
+          "excludeTerms": ["celebrity", "shopping"]
+        },
+        {
+          "sourceName": "Homes & Gardens",
+          "includeUrlPatterns": ["/interior-design/", "/house-design/", "/gardens/"],
+          "excludeTerms": ["celebrity", "mattress", "shopping"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "home-overview",
+      "sourceCategory": "home",
+      "sectionKey": "emerging",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["online", "magazines", "tradeShows"],
+      "usagePolicySections": ["design_signals", "lifestyle_signals"],
+      "blockedSourceNames": ["Dazed Digital", "Coveteur", "The Dieline", "Pantone", "Packaging of the World", "Playbook of Beauty", "Sunday Times Style Magazine", "Mail on Sunday You Magazine", "Cosmoprof", "Plum & Ashby", "Maison Flaneur", "Top Drawer", "Aery", "Wildsmith", "Homecourt", "Flamingo Estate", "Floral Street"],
+      "minArticleCount": 28,
+      "minDistinctSources": 6,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 360,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 12,
+      "promptVariant": "cross-source",
+      "relevanceIncludeTerms": ["home", "interior", "decor", "design", "fragrance", "scent", "candle", "diffuser", "living", "retail", "launch", "collection", "palette", "color", "material", "trend", "ritual", "wellness", "furniture", "lighting", "table", "hosting", "garden", "outdoor"],
+      "relevanceExcludeTerms": ["fashion week", "runway", "album", "music", "film", "movie", "television", "tv", "rapper", "actor", "actress", "politics", "election", "war", "k-pop", "makeup", "skincare", "manicure", "beer", "vaporizer", "packaging", "nail", "cosmetic"],
+      "minimumRelevanceScore": 9,
+      "sourceRules": [
+        {
+          "sourceName": "Country Living",
+          "includeUrlPatterns": ["/home-design/", "/gardening/", "/shopping/antiques"],
+          "excludeTerms": ["tv", "movie", "dog breeds", "food", "recipe", "subscribe", "membership", "country living fair"]
+        },
+        {
+          "sourceName": "Dazed Digital",
+          "excludeUrlPatterns": ["/fashion/", "/music/", "/film-tv/", "/beauty/"],
+          "includeTerms": ["interior", "design", "space", "home", "living", "retail", "object"]
+        },
+        {
+          "sourceName": "Architectural Digest",
+          "excludeUrlPatterns": ["/video/"],
+          "excludeTerms": ["lists his", "sells his", "who was", "who is", "rapper", "actor", "actress", "review", "comforter", "comforters", "duvet", "sheet set", "shopping"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Glassette",
+          "includeUrlPatterns": ["/discover/"],
+          "includeTerms": ["home", "interior", "decor", "living", "table", "hosting", "fragrance"],
+          "excludeTerms": ["beauty", "makeup", "skincare"]
+        },
+        {
+          "sourceName": "Collagerie",
+          "includeUrlPatterns": ["/stories/"],
+          "includeTerms": ["home", "interior", "decor", "table", "hosting", "fragrance", "living"],
+          "excludeTerms": ["beauty", "makeup", "fashion"]
+        },
+        {
+          "sourceName": "Habitus",
+          "includeUrlPatterns": ["/projects/", "/articles/"],
+          "includeTerms": ["home", "interior", "design", "living", "architecture", "space"],
+          "excludeTerms": ["beauty", "fashion", "biennale"]
+        },
+        {
+          "sourceName": "Dwell",
+          "includeUrlPatterns": ["/article/"],
+          "includeTerms": ["home", "interior", "design", "garden", "terrace", "living"],
+          "excludeTerms": ["beauty", "fashion"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "home-overview",
+      "sourceCategory": "home",
+      "sectionKey": "point-in-time",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 21,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "homeBrands"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "blockedSourceNames": ["Dazed Digital", "Coveteur", "The Dieline", "Pantone", "Packaging of the World", "Playbook of Beauty", "Sunday Times Style Magazine", "Mail on Sunday You Magazine", "Atlanta Market", "Autumn Fair", "Shoppe Objet", "Cosmoprof", "Plum & Ashby", "Maison Flaneur", "Top Drawer", "Aery", "Wildsmith", "Homecourt", "Flamingo Estate", "Floral Street"],
+      "minArticleCount": 13,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 280,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 12,
+      "promptVariant": "seasonal-signal",
+      "relevanceIncludeTerms": ["spring", "seasonal", "garden", "gardening", "outdoor", "patio", "terrace", "balcony", "hosting", "tablescape", "picnic", "floral", "bloom", "easter", "mother's day", "decor", "interior", "home", "fragrance", "scent", "candle", "diffuser", "antique", "thrift", "vintage", "refresh", "bright", "spring clean"],
+      "relevanceExcludeTerms": ["fashion week", "runway", "album", "music", "film", "movie", "television", "tv", "rapper", "actor", "actress", "politics", "election", "war", "k-pop", "makeup", "skincare", "manicure", "mattress", "body care", "beer", "packaging"],
+      "minimumRelevanceScore": 10,
+      "sourceRules": [
+        {
+          "sourceName": "Country Living",
+          "includeUrlPatterns": ["/home-design/", "/gardening/", "/shopping/antiques"],
+          "excludeTerms": ["tv", "movie", "dog breeds", "food", "recipe"]
+        },
+        {
+          "sourceName": "Dazed Digital",
+          "excludeUrlPatterns": ["/fashion/", "/music/", "/film-tv/", "/beauty/"],
+          "includeTerms": ["interior", "design", "space", "home", "living", "garden", "installation"]
+        },
+        {
+          "sourceName": "Architectural Digest",
+          "excludeUrlPatterns": ["/video/"],
+          "excludeTerms": ["lists his", "sells his", "who was", "who is", "rapper", "actor", "actress", "review", "comforter", "comforters", "duvet", "sheet set", "shopping"]
+        },
+        {
+          "sourceName": "House Beautiful",
+          "includeUrlPatterns": ["/home-design/", "/design-inspiration/", "/room-decorating/"],
+          "excludeUrlPatterns": ["/house-tours/"],
+          "excludeTerms": ["house tour", "house-tours", "celebrity"]
+        },
+        {
+          "sourceName": "Homes & Garden",
+          "includeUrlPatterns": ["/house-design/", "/interior-design/", "/gardens/"],
+          "excludeTerms": ["celebrity", "mattress", "kitchen appliance", "house tour"]
+        },
+        {
+          "sourceName": "Maison Flaneur",
+          "includeUrlPatterns": ["/blogs/flaneur-magazine/"],
+          "includeTerms": ["decor", "interior", "home", "living", "vintage", "antique", "mirror", "spring"],
+          "excludeTerms": ["tablescape", "table setting", "soirée", "summer fruit", "picnic", "outdoor dining"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Shoppe Objet",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["home", "decor", "table", "hosting", "gift", "fragrance", "spring"],
+          "excludeTerms": ["body", "beauty", "makeup", "skincare"]
+        },
+        {
+          "sourceName": "Dwell",
+          "includeUrlPatterns": ["/article/"],
+          "includeTerms": ["spring", "garden", "gardening", "terrace", "outdoor", "patio", "vintage", "antique", "refresh"],
+          "excludeTerms": ["beauty", "fashion"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "home-overview",
+      "sourceCategory": "home",
+      "sectionKey": "mindset",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "homeBrands"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "blockedSourceNames": ["The Dieline", "Packaging of the World", "Pantone", "Playbook of Beauty", "Coveteur", "Dazed Digital", "Woke Waves", "Sunday Times Style Magazine", "Mail on Sunday You Magazine", "Stylist", "Beauty Bay", "Cult Beauty", "Space NK", "Byredo", "Homes and Interiors Scotland", "Wildsmith", "White Rabbit Social"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10,
+      "promptVariant": "strict-grounding",
+      "relevanceIncludeTerms": ["ritual", "wellness", "comfort", "nostalgia", "calm", "cozy", "intentional", "self-expression", "personal", "home", "living", "routine", "fragrance", "scent", "hosting", "home refresh", "simplify", "minimal", "mindful", "neurodivergent", "brain-kind", "whimsy", "grandma", "light", "quiet"],
+      "relevanceExcludeTerms": ["packaging", "beer", "vaporizer", "fashion week", "runway", "music", "celebrity", "politics", "gender equality", "beauty", "skincare", "makeup", "subscribe", "membership", "all access", "fair", "spring", "garden", "gardening", "outdoor", "patio", "terrace", "balcony", "tablescape", "house tour", "bedroom", "bathroom", "kitchen", "best ", "shopping", "mattress", "comforter", "duvet", "sheet set"],
+      "minimumRelevanceScore": 8,
+      "sourceRules": [
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Kinfolk",
+          "includeUrlPatterns": ["/stories/"],
+          "includeTerms": ["home", "living", "ritual", "comfort", "wellness", "space"],
+          "excludeTerms": ["fashion", "beauty", "music", "travel guide", "restaurant", "playlist"]
+        },
+        {
+          "sourceName": "Country Living",
+          "includeUrlPatterns": ["/home-design/decorating-ideas/"],
+          "includeTerms": ["comfort", "nostalgia", "home", "living", "whimsy", "grandma", "cozy"],
+          "excludeTerms": ["tv", "movie", "dog breeds", "food", "recipe", "subscribe", "membership", "country living fair", "design 100"]
+        },
+        {
+          "sourceName": "House Beautiful",
+          "includeUrlPatterns": ["/design-inspiration/", "/room-decorating/"],
+          "includeTerms": ["comfort", "cozy", "living", "mindful", "home", "trend"],
+          "excludeUrlPatterns": ["/house-tours/"],
+          "excludeTerms": ["house-tours", "house tour", "celebrity", "beauty", "screened-in porch"]
+        },
+        {
+          "sourceName": "Elle Decoration",
+          "includeUrlPatterns": ["/inspiration/", "/design/"],
+          "includeTerms": ["nostalgia", "comfort", "calm", "light", "mindful", "vintage", "living"],
+          "excludeTerms": ["kitchen appliance", "fashion", "beauty", "shopping", "best "]
+        },
+        {
+          "sourceName": "House & Garden",
+          "includeUrlPatterns": ["/article/"],
+          "includeTerms": ["comfort", "calm", "living", "wellness", "natural", "vintage"],
+          "excludeTerms": ["celebrity", "fashion", "beauty", "shopping", "best "]
+        },
+        {
+          "sourceName": "Homes & Garden",
+          "includeUrlPatterns": ["/interior-design/"],
+          "includeTerms": ["comfort", "living", "wellness", "home", "trend"],
+          "excludeTerms": ["house-design", "beauty", "celebrity", "shopping", "best ", "mattress"]
+        },
+        {
+          "sourceName": "Collagerie",
+          "includeUrlPatterns": ["/stories/life-and-style/"],
+          "includeTerms": ["comfort", "mood", "living", "ritual", "home", "style"],
+          "excludeTerms": ["travel", "date-night", "restaurants", "fashion week", "book club"]
+        },
+        {
+          "sourceName": "Glassette",
+          "includeUrlPatterns": ["/discover/"],
+          "includeTerms": ["home", "living", "comfort", "mood", "ritual"],
+          "excludeTerms": ["beauty", "makeup", "skincare", "culture drop"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "home-overview",
+      "sourceCategory": "home",
+      "sectionKey": "retailer",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "tradeShows", "homeBrands"],
+      "usagePolicySections": ["retailer_trends"],
+      "blockedSourceNames": ["The Dieline", "Packaging of the World", "Pantone", "Playbook of Beauty", "Coveteur", "Dazed Digital", "Sunday Times Style Magazine", "Mail on Sunday You Magazine", "Stylist", "Country Living", "Kinfolk", "House Beautiful", "House & Garden", "Homes & Garden", "World of Interiors", "Architectural Digest", "White Rabbit Social", "Milan Design Week"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 260,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10,
+      "promptVariant": "strict-grounding",
+      "relevanceIncludeTerms": ["retail", "retailer", "store", "shops", "merchandising", "assortment", "launch", "collection", "range", "trade", "market", "pop-up", "flagship", "ecommerce", "wholesale", "fragrance", "homeware", "expansion", "partnership", "buyer", "brand", "zara home", "anthropologie", "west elm", "liberty london", "arket", "oliver bonas", "wolf and badger"],
+      "relevanceExcludeTerms": ["house tour", "garden", "recipe", "celebrity", "fashion week", "runway", "politics", "beauty", "makeup", "skincare", "mattress", "shower curtain", "wallpaper", "bedroom", "bathroom", "kitchen", "interior design", "travel", "date-night", "book club", "restaurants", "outdoor furniture", "packaging", "materials matter", "showroom"],
+      "minimumRelevanceScore": 9,
+      "sourceRules": [
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/retail/", "/insights/household/"],
+          "excludeUrlPatterns": ["/store/", "/report/", "/insights/beauty-and-personal-care/", "/insights/ingredients-flavours-and-fragrances/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Glassette",
+          "includeUrlPatterns": ["/discover/"],
+          "includeTerms": ["shop", "retail", "buy", "brand", "collection", "launch"],
+          "excludeTerms": ["beauty", "makeup", "skincare", "culture drop", "travel", "guide"]
+        },
+        {
+          "sourceName": "Collagerie",
+          "includeUrlPatterns": ["/stories/"],
+          "includeTerms": ["shop", "retail", "brand", "launch", "collection"],
+          "excludeTerms": ["beauty", "makeup", "skincare", "travel", "book club", "date-night", "restaurants", "fashion week", "masterclass"]
+        },
+        {
+          "sourceName": "Shoppe Objet",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["retail", "brand", "buyer", "home", "fragrance", "launch", "trend"],
+          "excludeTerms": ["beauty", "makeup", "skincare", "body"]
+        },
+        {
+          "sourceName": "Atlanta Market",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["retail", "buyer", "brand", "launch", "home", "fragrance"],
+          "excludeTerms": ["exhibitor directory", "beauty", "makeup", "materials matter", "outdoor furniture", "showroom", "temps", "packaging"]
+        },
+        {
+          "sourceName": "Autumn Fair",
+          "includeUrlPatterns": ["/news/"],
+          "includeTerms": ["retail", "store", "buyer", "brand", "launch", "home", "fragrance"],
+          "excludeTerms": ["marketing strategies", "beauty", "makeup", "skincare", "retail makeover mission", "festive season"]
+        },
+        {
+          "sourceName": "Top Drawer",
+          "includeUrlPatterns": ["/Blog/"],
+          "includeTerms": ["retail", "buyer", "brand", "design-led", "trade show", "launch"],
+          "excludeTerms": ["fashion", "beauty", "skincare", "trend bible"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-overview",
+      "sourceCategory": "beauty",
+      "sectionKey": "sustained",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 18 },
+      "freshnessMaxAgeDays": 60,
+      "defaultSourceGroups": ["agencies", "online", "beautyBrands", "magazines"],
+      "usagePolicySections": ["market_dynamics"],
+      "blockedSourceNames": [
+        "Marie Claire Maison",
+        "Elle Decoration",
+        "Vogue Living",
+        "The Dieline",
+        "Pantone",
+        "Sunday Times Style Magazine",
+        "Playbook of Beauty",
+        "Aery",
+        "Byredo",
+        "Woke Waves"
+      ],
+      "minArticleCount": 18,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 4,
+      "articleSelectionLimit": 240,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": false,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8,
+      "promptVariant": "strict-grounding",
+      "relevanceIncludeTerms": [
+        "beauty",
+        "skincare",
+        "skin barrier",
+        "barrier",
+        "body care",
+        "fragrance",
+        "ingredient",
+        "clinical",
+        "science",
+        "wellness",
+        "ritual",
+        "refill",
+        "sustainable",
+        "inclusive",
+        "longevity"
+      ],
+      "relevanceExcludeTerms": [
+        "home",
+        "interior",
+        "design",
+        "decor",
+        "architecture",
+        "garden",
+        "fashion week",
+        "runway",
+        "celebrity",
+        "politics",
+        "real estate",
+        "campaign",
+        "gift guide",
+        "holiday",
+        "conference",
+        "expo",
+        "ticketing"
+      ],
+      "minimumRelevanceScore": 8,
+      "sourceRules": [
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/beauty-and-personal-care/"],
+          "excludeUrlPatterns": ["/store/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Beauty Matter",
+          "includeUrlPatterns": ["/articles/"],
+          "excludeUrlPatterns": ["/go/"],
+          "includeTerms": ["beauty", "skincare", "wellness", "ingredient", "fragrance", "clinical"],
+          "excludeTerms": ["ticketing", "event", "funding", "acquisition"]
+        },
+        {
+          "sourceName": "Business of Beauty (Business of Fashion)",
+          "includeUrlPatterns": ["/articles/beauty/", "/news/beauty/"],
+          "excludeUrlPatterns": ["/events", "/subscriptions", "/case-studies", "/newsletters"]
+        },
+        {
+          "sourceName": "British Beauty Council",
+          "excludeUrlPatterns": ["/author/"],
+          "includeTerms": ["beauty", "wellness", "science", "consumer", "refill", "routine"],
+          "excludeTerms": ["author", "trade mission", "ticket"]
+        },
+        {
+          "sourceName": "Cult Beauty",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["beauty", "skincare", "barrier", "ingredient", "fragrance", "wellness"],
+          "excludeTerms": ["sale", "discount", "gift guide"]
+        },
+        {
+          "sourceName": "Space NK",
+          "includeUrlPatterns": ["/inside-space/"],
+          "includeTerms": ["beauty", "skincare", "ingredient", "routine", "fragrance"],
+          "excludeTerms": ["gift sets", "shop", "buy now"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-overview",
+      "sourceCategory": "beauty",
+      "sectionKey": "emerging",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "beautyBrands", "tradeShows", "social"],
+      "usagePolicySections": ["brand_signals", "culture_signals"],
+      "blockedSourceNames": ["Elle Decoration", "Marie Claire Maison", "Vogue Living", "Aery", "Maison & Objet", "Wildsmith", "Woke Waves", "Pantone", "The Dieline", "Sunday Times Style Magazine", "Byredo"],
+      "minArticleCount": 26,
+      "minDistinctSources": 6,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 360,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 12,
+      "promptVariant": "cross-source",
+      "relevanceIncludeTerms": ["beauty", "skin", "skincare", "body care", "fragrance", "deodorant", "ingredient", "formula", "wellness", "ritual", "launch", "retail", "trend", "consumer", "brand", "clinical", "makeup"],
+      "relevanceExcludeTerms": ["home tour", "hotel", "interior", "garden", "politics", "war", "sports", "acquire", "acquires", "acquisition", "stake", "raises", "funding", "investment", "invests", "merger", "m&a", "deal", "deals", "earnings", "quarter", "series a", "series b", "conference", "expo", "trade show", "booth", "ticketing"],
+      "minimumRelevanceScore": 7,
+      "sourceRules": [
+        {
+          "sourceName": "Coveteur",
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "body care"],
+          "excludeTerms": ["fashion", "outfit", "dress", "runway"]
+        },
+        {
+          "sourceName": "Dazed Digital",
+          "includeUrlPatterns": ["/beauty/"],
+          "excludeUrlPatterns": ["/fashion/", "/music/", "/film-tv/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance"],
+          "excludeTerms": ["fashion", "runway", "album", "music"]
+        },
+        {
+          "sourceName": "Who What Wear",
+          "includeUrlPatterns": ["/beauty/"],
+          "excludeUrlPatterns": ["/fashion/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance"],
+          "excludeTerms": ["fashion", "style", "outfit", "dress"]
+        },
+        {
+          "sourceName": "Space NK",
+          "includeUrlPatterns": ["/inside-space/"],
+          "excludeTerms": ["gift sets", "shop", "buy now"]
+        },
+        {
+          "sourceName": "Cult Beauty",
+          "includeUrlPatterns": ["/blog/"],
+          "excludeTerms": ["sale", "discount", "gift guide"]
+        },
+        {
+          "sourceName": "Beauty Bay",
+          "includeUrlPatterns": ["/edited/"],
+          "excludeTerms": ["sale", "discount"]
+        },
+        {
+          "sourceName": "Playbook of Beauty",
+          "includeTerms": ["beauty", "skincare", "ingredient", "retail", "fragrance", "body care", "makeup"],
+          "excludeTerms": ["home", "interior", "candle", "gift guide", "mother's day"]
+        },
+        {
+          "sourceName": "Stylist",
+          "includeUrlPatterns": ["/beauty/"],
+          "includeTerms": ["beauty", "skin", "skincare", "makeup", "fragrance", "wellness"],
+          "excludeTerms": ["gender equality", "politics", "fashion", "interior", "home"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/beauty-and-personal-care/"],
+          "excludeUrlPatterns": ["/insights/packaging/"]
+        },
+        {
+          "sourceName": "Beauty Matter",
+          "includeUrlPatterns": ["/articles/"],
+          "excludeUrlPatterns": ["/go/"],
+          "includeTerms": ["beauty", "skin", "retail", "ingredient", "fragrance", "brand"],
+          "excludeTerms": ["ticketing", "event", "acquires", "acquisition", "stake", "raises", "funding", "investment", "future50", "deal", "deals", "series a", "series b", "million"]
+        },
+        {
+          "sourceName": "Cosmetics Business",
+          "includeTerms": ["beauty", "skincare", "ingredient", "actives", "fragrance", "clinical", "phototherapy", "device", "makeup", "gen alpha", "teen", "marine", "sleep"],
+          "excludeTerms": ["acquire", "acquires", "acquisition", "stake", "merger", "raises", "funding", "investment", "deal", "deals", "retail strategy", "annual results", "earnings"]
+        },
+        {
+          "sourceName": "British Beauty Council",
+          "excludeUrlPatterns": ["/author/"],
+          "includeTerms": ["beauty", "commerce", "retail", "recycle", "refill", "ai", "business"],
+          "excludeTerms": ["author", "policy", "jobs", "open letter"]
+        },
+        {
+          "sourceName": "Business of Beauty (Business of Fashion)",
+          "includeUrlPatterns": ["/articles/beauty/", "/news/beauty/"],
+          "excludeUrlPatterns": ["/events", "/subscriptions", "/case-studies", "/newsletters"]
+        },
+        {
+          "sourceName": "Cosmoprof",
+          "includeTerms": ["beauty", "skincare", "ingredient", "actives", "fragrance", "makeup", "device", "trend"],
+          "excludeTerms": ["ticket", "booth", "bologna", "event", "conference", "expo", "awards", "registration"]
+        },
+        {
+          "sourceName": "Pinterest Predicts",
+          "includeTerms": ["beauty", "fragrance", "wellness"],
+          "excludeTerms": ["home", "decor", "interior"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-overview",
+      "sourceCategory": "beauty",
+      "sectionKey": "point-in-time",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 21,
+      "defaultSourceGroups": ["agencies", "online", "beautyBrands", "social"],
+      "usagePolicySections": ["culture_signals"],
+      "blockedSourceNames": ["Elle Decoration", "Marie Claire Maison", "Vogue Living", "The Dieline", "Aery", "Byredo", "Maison & Objet", "Playbook of Beauty", "Wildsmith", "Woke Waves", "Pantone", "Sunday Times Style Magazine", "Beauty Matter", "British Beauty Council", "Beauty Independent", "Business of Beauty (Business of Fashion)", "Cosmetics Business"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 280,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 12,
+      "promptVariant": "seasonal-signal",
+      "relevanceIncludeTerms": ["spring", "seasonal", "spf", "festival", "wedding", "summer", "beauty", "skin", "skincare", "body care", "fragrance", "makeup", "retail", "launch"],
+      "relevanceExcludeTerms": ["home", "interior", "design", "decor", "architecture", "garden", "politics", "war", "sports", "celebrity", "fashion week", "runway", "real estate", "health fitness", "acquire", "acquires", "acquisition", "stake", "closure", "commerce", "strategy", "founder", "annual", "year in review", "retail strategy"],
+      "minimumRelevanceScore": 9,
+      "sourceRules": [
+        {
+          "sourceName": "Coveteur",
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "wedding", "festival", "spring"],
+          "excludeTerms": ["fashion", "outfit", "dress", "runway"]
+        },
+        {
+          "sourceName": "Dazed Digital",
+          "includeUrlPatterns": ["/beauty/"],
+          "excludeUrlPatterns": ["/fashion/", "/music/", "/film-tv/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "spring", "festival"],
+          "excludeTerms": ["fashion", "runway", "album", "music"]
+        },
+        {
+          "sourceName": "Who What Wear",
+          "includeUrlPatterns": ["/beauty/"],
+          "excludeUrlPatterns": ["/fashion/"],
+          "includeTerms": ["beauty", "skin", "makeup", "wedding", "spring", "spf"],
+          "excludeTerms": ["fashion", "style", "outfit", "dress"]
+        },
+        {
+          "sourceName": "Space NK",
+          "includeUrlPatterns": ["/inside-space/"],
+          "excludeTerms": ["gift sets", "shop", "buy now"]
+        },
+        {
+          "sourceName": "Cult Beauty",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["spring", "spf", "beauty", "skin", "makeup", "wedding"],
+          "excludeTerms": ["sale", "discount", "gift guide"]
+        },
+        {
+          "sourceName": "Beauty Bay",
+          "includeUrlPatterns": ["/edited/"],
+          "includeTerms": ["spring", "festival", "beauty", "makeup"],
+          "excludeTerms": ["sale", "discount", "valentine", "holiday"]
+        },
+        {
+          "sourceName": "Stylist",
+          "includeUrlPatterns": ["/beauty/"],
+          "includeTerms": ["beauty", "skin", "skincare", "makeup", "fragrance", "spf", "spring", "festival", "wedding"],
+          "excludeTerms": ["gender equality", "politics", "fashion", "interior", "home"]
+        },
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/beauty-and-personal-care/"],
+          "excludeUrlPatterns": ["/insights/packaging/"]
+        },
+        {
+          "sourceName": "Pinterest Predicts",
+          "includeTerms": ["beauty", "fragrance", "wellness", "spring"],
+          "excludeTerms": ["home", "decor", "interior"]
+        },
+        {
+          "sourceName": "Cosmetics Business",
+          "includeTerms": ["spf", "sun", "wedding", "bridal", "festival", "makeup", "nail", "k-beauty", "ingredient", "spring"],
+          "excludeTerms": ["acquire", "acquires", "acquisition", "closure", "commerce", "retail strategy", "annual", "year in review"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-overview",
+      "sourceCategory": "beauty",
+      "sectionKey": "mindset",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "beautyBrands", "social"],
+      "usagePolicySections": ["culture_signals"],
+      "blockedSourceNames": ["Marie Claire Maison", "Elle Decoration", "Vogue Living", "Pantone", "The Dieline", "Playbook of Beauty", "Woke Waves", "Sunday Times Style Magazine", "Byredo", "Aery", "Dazed Digital", "Beauty Independent", "Cosmetics Business"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 320,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10,
+      "promptVariant": "strict-grounding",
+      "relevanceIncludeTerms": ["personalisation", "personalization", "ingredient", "science", "ritual", "wellness", "minimal", "skin", "skincare", "beauty", "fragrance", "body care", "algorithm", "consumer", "routine", "refill", "barrier", "spf"],
+      "relevanceExcludeTerms": ["home", "interior", "design", "decor", "architecture", "garden", "fashion week", "runway", "celebrity", "politics", "gender equality", "interview", "street style", "real estate", "commerce", "retail strategy", "merger", "acquisition"],
+      "minimumRelevanceScore": 11,
+      "sourceRules": [
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/beauty-and-personal-care/"],
+          "excludeUrlPatterns": ["/insights/packaging/", "/store/"]
+        },
+        {
+          "sourceName": "Beauty Matter",
+          "includeUrlPatterns": ["/articles/"],
+          "excludeUrlPatterns": ["/go/"],
+          "includeTerms": ["beauty", "skin", "skincare", "ingredient", "consumer", "fragrance", "wellness", "ritual"],
+          "excludeTerms": ["ticketing", "event", "commerce", "retail strategy", "acquisition"]
+        },
+        {
+          "sourceName": "British Beauty Council",
+          "excludeUrlPatterns": ["/author/"],
+          "includeTerms": ["beauty", "consumer", "ai", "refill", "routine", "wellness"],
+          "excludeTerms": ["author", "commerce", "retail strategy", "trade mission"]
+        },
+        {
+          "sourceName": "Coveteur",
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "routine", "personalization"],
+          "excludeTerms": ["fashion", "outfit", "dress", "runway"]
+        },
+        {
+          "sourceName": "Who What Wear",
+          "includeUrlPatterns": ["/beauty/"],
+          "excludeUrlPatterns": ["/fashion/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "routine", "minimal"],
+          "excludeTerms": ["fashion", "style", "outfit", "dress"]
+        },
+        {
+          "sourceName": "Space NK",
+          "includeUrlPatterns": ["/inside-space/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "routine", "ingredient"],
+          "excludeTerms": ["gift sets", "shop", "buy now"]
+        },
+        {
+          "sourceName": "Cult Beauty",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["beauty", "skin", "makeup", "fragrance", "ingredient", "routine"],
+          "excludeTerms": ["sale", "discount", "gift guide"]
+        },
+        {
+          "sourceName": "Pinterest Predicts",
+          "includeTerms": ["beauty", "fragrance", "routine", "wellness", "minimal", "self-care"],
+          "excludeTerms": ["home", "decor", "interior"]
+        },
+        {
+          "sourceName": "Spate",
+          "includeTerms": ["beauty", "skincare", "fragrance", "consumer", "routine", "ingredient"],
+          "excludeTerms": ["home", "decor", "interior"]
+        }
+      ]
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-overview",
+      "sourceCategory": "beauty",
+      "sectionKey": "retailer",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["online", "beautyBrands", "tradeShows"],
+      "usagePolicySections": ["brand_signals"],
+      "blockedSourceNames": ["Marie Claire Maison", "Elle Decoration", "Vogue Living", "Pantone", "The Dieline", "Playbook of Beauty", "Woke Waves", "Sunday Times Style Magazine", "Byredo", "Aery", "Dazed Digital", "Coveteur"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 3,
+      "articleSelectionLimit": 260,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10,
+      "promptVariant": "cross-source",
+      "relevanceIncludeTerms": ["retail", "retailer", "store", "launch", "assortment", "merchandising", "brand", "commerce", "shop", "ecommerce", "expansion", "pop-up", "flagship", "beauty", "skincare", "fragrance", "space nk", "boots", "sephora", "selfridges", "cult beauty", "lookfantastic"],
+      "relevanceExcludeTerms": ["home", "interior", "design", "decor", "architecture", "garden", "fashion week", "runway", "celebrity", "politics", "campaign", "ambassador", "gift guide", "target", "ulta"],
+      "minimumRelevanceScore": 12,
+      "sourceRules": [
+        {
+          "sourceName": "Mintel",
+          "includeUrlPatterns": ["/insights/beauty-and-personal-care/"],
+          "excludeUrlPatterns": ["/store/", "/insights/packaging/"]
+        },
+        {
+          "sourceName": "Beauty Matter",
+          "includeUrlPatterns": ["/articles/"],
+          "excludeUrlPatterns": ["/go/"],
+          "includeTerms": ["beauty", "retail", "store", "brand", "commerce", "pop-up", "assortment"],
+          "excludeTerms": ["ticketing", "event"]
+        },
+        {
+          "sourceName": "British Beauty Council",
+          "excludeUrlPatterns": ["/author/"],
+          "includeTerms": ["beauty", "commerce", "retail", "business", "shop", "ai"],
+          "excludeTerms": ["author"]
+        },
+        {
+          "sourceName": "Business of Beauty (Business of Fashion)",
+          "includeUrlPatterns": ["/articles/beauty/", "/news/beauty/"],
+          "excludeUrlPatterns": ["/events", "/subscriptions", "/case-studies", "/newsletters"]
+        },
+        {
+          "sourceName": "Cosmoprof",
+          "includeUrlPatterns": ["/media-room/news/"],
+          "includeTerms": ["beauty", "retail", "store", "experience", "commerce", "innovation"],
+          "excludeTerms": ["social", "mastro"]
+        },
+        {
+          "sourceName": "Space NK",
+          "includeUrlPatterns": ["/inside-space/"],
+          "includeTerms": ["launch", "retail", "beauty", "brand", "store"],
+          "excludeTerms": ["gift sets", "shop", "buy now"]
+        },
+        {
+          "sourceName": "Cult Beauty",
+          "includeUrlPatterns": ["/blog/"],
+          "includeTerms": ["beauty", "retail", "launch", "brand", "ingredient", "trend"],
+          "excludeTerms": ["sale", "discount", "gift guide"]
+        },
+        {
+          "sourceName": "Beauty Bay",
+          "includeUrlPatterns": ["/edited/"],
+          "includeTerms": ["beauty", "launch", "trend", "brand", "retail"],
+          "excludeTerms": ["sale", "discount"]
+        }
+      ]
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "proofPoints",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "marketDynamics",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "tradeShows", "social"],
+      "usagePolicySections": ["market_dynamics"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 240,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "palette",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["magazines", "homeBrands", "tradeShows", "social"],
+      "usagePolicySections": ["design_signals"],
+      "minArticleCount": 14,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 200,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "fragranceTrends",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["online", "magazines", "homeBrands", "beautyBrands"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 18,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "designSignals",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["magazines", "homeBrands", "tradeShows", "social"],
+      "usagePolicySections": ["design_signals"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "lifestyle",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "magazines", "social"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "newsMedia",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "magazines"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "retailerObservations",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["online", "magazines", "homeBrands"],
+      "usagePolicySections": ["retailer_trends"],
+      "minArticleCount": 14,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 200,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "tradeShows",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 60,
+      "defaultSourceGroups": ["tradeShows", "magazines"],
+      "usagePolicySections": ["design_signals"],
+      "minArticleCount": 10,
+      "minDistinctSources": 3,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 180,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 6
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "socialTrends",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 21,
+      "defaultSourceGroups": ["social", "online", "agencies"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 12,
+      "minDistinctSources": 3,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 180,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 6
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "socialGallery",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 21,
+      "defaultSourceGroups": ["social", "magazines", "homeBrands"],
+      "usagePolicySections": ["lifestyle_signals"],
+      "minArticleCount": 12,
+      "minDistinctSources": 3,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 180,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 6
+    },
+    {
+      "surface": "deep-dive",
+      "category": "home",
+      "sourceCategory": "home",
+      "sectionKey": "strategicSoWhat",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "homeBrands", "tradeShows", "social"],
+      "usagePolicySections": ["*"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 240,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "stats",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines"],
+      "usagePolicySections": ["market_dynamics"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "intelligence",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines"],
+      "usagePolicySections": ["market_dynamics"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "ingredients",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "beautyBrands"],
+      "usagePolicySections": ["market_dynamics"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "academicReports",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines"],
+      "usagePolicySections": ["market_dynamics"],
+      "minArticleCount": 14,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 200,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "pressPulse",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "beautyBrands"],
+      "usagePolicySections": ["culture_signals"],
+      "minArticleCount": 16,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 220,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "socialPulse",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 21,
+      "defaultSourceGroups": ["social", "agencies", "online", "beautyBrands"],
+      "usagePolicySections": ["culture_signals"],
+      "minArticleCount": 12,
+      "minDistinctSources": 3,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 180,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 6
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "retailAudit",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 6 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["online", "magazines", "beautyBrands"],
+      "usagePolicySections": ["brand_signals"],
+      "minArticleCount": 14,
+      "minDistinctSources": 4,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 200,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 8
+    },
+    {
+      "surface": "deep-dive",
+      "category": "beauty",
+      "sourceCategory": "beauty",
+      "sectionKey": "strategicSoWhat",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "beautyBrands", "tradeShows", "social"],
+      "usagePolicySections": ["*"],
+      "minArticleCount": 18,
+      "minDistinctSources": 5,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 240,
+      "initialEvidencePerTrend": 4,
+      "finalEvidencePerTrend": 6,
+      "autoRefreshOnInsufficient": true,
+      "refreshProfile": "3m_append",
+      "refreshMaxSources": 10
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-skin-body",
+      "sourceCategory": "beauty",
+      "sectionKey": "skin-uk-structural",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 12 },
+      "freshnessMaxAgeDays": 45,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "beautyBrands"],
+      "usagePolicySections": ["*"],
+      "blockedSourceNames": [],
+      "minArticleCount": 0,
+      "minDistinctSources": 0,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 0,
+      "initialEvidencePerTrend": 3,
+      "finalEvidencePerTrend": 5,
+      "autoRefreshOnInsufficient": false,
+      "refreshProfile": "none",
+      "refreshMaxSources": 0,
+      "promptVariant": "strict-grounding"
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-skin-body",
+      "sourceCategory": "beauty",
+      "sectionKey": "skin-emerging",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 3 },
+      "freshnessMaxAgeDays": 30,
+      "defaultSourceGroups": ["agencies", "online", "magazines", "beautyBrands"],
+      "usagePolicySections": ["*"],
+      "blockedSourceNames": [],
+      "minArticleCount": 0,
+      "minDistinctSources": 0,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 0,
+      "initialEvidencePerTrend": 3,
+      "finalEvidencePerTrend": 5,
+      "autoRefreshOnInsufficient": false,
+      "refreshProfile": "none",
+      "refreshMaxSources": 0,
+      "promptVariant": "strict-grounding"
+    },
+    {
+      "surface": "hub",
+      "category": "beauty-skin-body",
+      "sourceCategory": "beauty",
+      "sectionKey": "skin-social",
+      "retrievalMode": "scraped",
+      "lookback": { "unit": "month", "value": 1 },
+      "freshnessMaxAgeDays": 14,
+      "defaultSourceGroups": ["social", "online", "magazines"],
+      "usagePolicySections": ["*"],
+      "blockedSourceNames": [],
+      "minArticleCount": 0,
+      "minDistinctSources": 0,
+      "minCitationsPerTrend": 2,
+      "articleSelectionLimit": 0,
+      "initialEvidencePerTrend": 3,
+      "finalEvidencePerTrend": 5,
+      "autoRefreshOnInsufficient": false,
+      "refreshProfile": "none",
+      "refreshMaxSources": 0,
+      "promptVariant": "strict-grounding"
+    }
+  ]
+}

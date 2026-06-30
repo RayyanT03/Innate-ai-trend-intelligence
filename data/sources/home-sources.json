@@ -1,0 +1,79 @@
+{
+  "agencies": [
+    "WGSN",
+    "Trend Bible",
+    "The Future Laboratory",
+    "Future Snoops",
+    "Scentmate",
+    "Who What Wear"
+  ],
+  "online": [
+    "Mintel",
+    "Pinterest Predicts",
+    "Glassette",
+    "Collagerie",
+    "White Rabbit Social",
+    "Pantone",
+    "Home Accents Today",
+    "Sight Unseen",
+    "Yellowtrace"
+  ],
+  "magazines": [
+    "Elle Decoration",
+    "Vogue Living",
+    "Living Etc",
+    "Homes & Gardens",
+    "House & Garden",
+    "House Beautiful",
+    "Country Living",
+    "Wallpaper*",
+    "Dezeen",
+    "Ideal Home",
+    "World of Interiors",
+    "Architectural Digest",
+    "Habitus",
+    "Dwell",
+    "Kinfolk",
+    "Homes and Interiors Scotland",
+    "Marie Claire Maison"
+  ],
+  "homeBrands": [
+    "Anthropologie",
+    "Liberty London",
+    "Oliver Bonas",
+    "West Elm",
+    "Wolf & Badger",
+    "Sezane",
+    "H&M Home",
+    "Arket",
+    "Zara Home",
+    "Kinfill",
+    "Daylesford Organic",
+    "Homecourt",
+    "Flamingo Estate",
+    "Plum & Ashby",
+    "WXY",
+    "Paddywax",
+    "Loewe",
+    "Mango",
+    "Maison Flaneur",
+    "&HALT"
+  ],
+  "tradeShows": [
+    "Ambiente",
+    "Maison & Objet",
+    "Shoppe Objet",
+    "Milan Design Week",
+    "Autumn Fair",
+    "Top Drawer",
+    "London Home Fragrance Show",
+    "Atlanta Market"
+  ],
+  "social": [
+    "Instagram",
+    "TikTok",
+    "Pinterest",
+    "Spate",
+    "Reddit"
+  ]
+}

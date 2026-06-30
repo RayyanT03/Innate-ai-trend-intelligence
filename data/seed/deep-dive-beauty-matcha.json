@@ -1,0 +1,271 @@
+{
+  "slug": "matcha-deodorant",
+  "category": "Beauty",
+  "trendLabel": "Emerging Trend",
+  "title": "Matcha Deodorant",
+  "heroDescription": "Matcha is transcending its beverage origins to become the primary catalyst in the \"active skin treatment\" deodorant category.",
+  "heroImageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBLmWz0AmkAePRZTkX0Yi4BwaQJ6lQZ8j6ydfYcKGkMBvbwlyOIb3lG3Zz7nKUN0Iq09gm89Mq_OEDcSnGpPNSDyS6i_zq0W9XSQ-oaNBrC-R8gZsnvFwsllzSU1uEyTbbCAC6O2LNOx-4IcTVq_Fn9fMRetBHGc6u0og-SAWPgSjAsiJBkw7aTN4rNgRklbdCNVigvv94O_JhMGmzYYTwwlvyZbXaxeBnj7G7QZpsApT7XDyFj4LlNvlFaVlP5OzFPaOvezlCstoMq",
+  "heroImageAlt": "Portrait of a woman",
+  "heroQuote": "\"Uji sourcing is becoming the 'Champagne' designation of the beauty world.\"",
+  "heroTimestamp": "Last Updated: Nov 01, 2023 08:30 AM",
+  "stats": {
+    "title": "Stats Dashboard",
+    "timestamp": "Last Updated: Oct 24, 2023 09:15 AM",
+    "items": [
+      {
+        "value": "20%",
+        "label": "Gen Z Adoption Rate",
+        "trendIcon": "trending_up",
+        "chartType": "progress",
+        "progressWidth": "20%"
+      },
+      {
+        "value": "$1.8B",
+        "label": "Market Proj. 2027",
+        "chartType": "bar",
+        "barHeights": ["h-1/4", "h-2/4", "h-3/4", "h-full"]
+      },
+      {
+        "value": "+124%",
+        "label": "Social Sentiment YOY",
+        "chartType": "line",
+        "svgPath": "M0 35 L20 30 L40 38 L60 20 L80 15 L100 5"
+      }
+    ]
+  },
+  "intelligence": {
+    "sectionLabel": "Consolidated Reports",
+    "title": "Industry Intelligence",
+    "sourceLabels": "Mintel \u2022 WGSN \u2022 Euromonitor",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "reports": [
+      {
+        "source": "Mintel",
+        "sourceLabel": "Global Market Review",
+        "borderColor": "border-t-primary",
+        "badgeBg": "bg-primary",
+        "badgeText": "text-white",
+        "title": "Consumer Behavior Shift",
+        "description": "\"45% of consumers now look for skincare-grade ingredients in their deodorant. Matcha is perceived as a 'super-ingredient' that offers detoxifying benefits.\"",
+        "correlation": "High Correlation",
+        "period": "Q3 2024"
+      },
+      {
+        "source": "WGSN",
+        "sourceLabel": "Trend Forecast",
+        "borderColor": "border-t-accent-mint",
+        "badgeBg": "bg-accent-mint",
+        "badgeText": "text-primary",
+        "title": "The 'Green' Aesthetic Peak",
+        "description": "\"Projected peak saturation for 'Edible Beauty' crossover will hit in Q3 2025. Brands leveraging traditional Uji sourcing will command a premium.\"",
+        "correlation": "Strategic Priority",
+        "period": "2025 Forecast"
+      },
+      {
+        "source": "Euromonitor",
+        "sourceLabel": "Data Intelligence",
+        "borderColor": "border-t-gray-800",
+        "badgeBg": "bg-black",
+        "badgeText": "text-white",
+        "title": "Global Volume Analysis",
+        "description": "\"Natural deodorant segment has outpaced traditional antiperspirants by 12% CAGR. Matcha SKU launches grew by 124% YoY.\"",
+        "correlation": "Market Outlier",
+        "period": "FY 2024"
+      }
+    ]
+  },
+  "ingredients": {
+    "timestamp": "Last Updated: Oct 30, 2023 04:00 PM",
+    "data": {
+      "title": "Ingredient Spotlight",
+      "metricLabel": "Metric: Consumer Sentiment Index",
+      "category": "Category: Body Care Additives",
+      "rows": [
+        {
+          "label": "Matcha usage up 45%",
+          "value": "High",
+          "indented": false,
+          "italic": false
+        },
+        {
+          "label": "Synergy with Vitamin C",
+          "value": "Active",
+          "indented": false,
+          "italic": false
+        },
+        {
+          "label": "Uji-Kyoto Sourcing Demand",
+          "value": "+62%",
+          "indented": false,
+          "italic": false
+        },
+        {
+          "label": "Antioxidant search volume",
+          "value": "88%",
+          "indented": true,
+          "italic": true
+        },
+        {
+          "label": "Chlorophyll-based odor control",
+          "value": "+114%",
+          "indented": true,
+          "italic": true
+        },
+        {
+          "label": "Demand for 'Food-Grade' Purity",
+          "value": "Peak",
+          "indented": false,
+          "italic": false
+        }
+      ],
+      "footerNote": "*The Growth Value represents the relative increase in product launches and social mentions compared to the previous fiscal year.",
+      "footerLabel": "THE BRAND INSIGHTS GROUP / 2024 FORMULATION DATABASE"
+    }
+  },
+  "academicReports": {
+    "title": "Academic Reports",
+    "subtitle": "Scientific Peer Review",
+    "timestamp": "Last Updated: Oct 29, 2023 09:45 AM",
+    "entries": [
+      {
+        "journal": "J. DERM. SCIENCE",
+        "volume": "Vol 42",
+        "title": "\"Camellia Sinensis in Microbiome Modulation\"",
+        "abstract": "Abstract: Topical application of high-grade matcha indicates reduction in Corynebacterium..."
+      },
+      {
+        "journal": "INT. J. DERMATOLOGY",
+        "volume": "Vol 28",
+        "title": "\"Efficacy of Catechins in Transdermal Delivery\"",
+        "abstract": "The synergetic effect of L-Theanine demonstrates a 30% reduction in inflammation markers..."
+      }
+    ]
+  },
+  "pressPulse": {
+    "title": "Press & Fashion Pulse",
+    "sourceLabel": "High-Fashion Media Tracking",
+    "timestamp": "Last Updated: Oct 31, 2023 11:30 AM",
+    "items": [
+      {
+        "publication": "VOGUE",
+        "publicationFont": "font-vogue",
+        "headline": "\"Matcha is the new Rose: Why scent seekers are going green.\"",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDaN5fbKJBqC_jWSWtJ4ClOfRilgs54F8qlFxD90losnE-8bUnikH7HLHqMReW9vfAmP20BReKoLIYbT_tT9s_RRuvkFDQPu7YPOetvOg0cAVDocDCqO10E1rdlZ_Kc3DNAJNDjfKOcLGq2HlFYZFTNGGz0XG_8cqmL67mfTNXtW1qdBkGxDiApPo2GRt-AAe5pWcEK9q4cJ-dsYQdD7Wugw_91LgVMai7KPIF1HxcXaC2ijjYxJYVN3-d3A-4fLVf5FzX32rvPjKS1",
+        "imageAlt": "Vogue fashion editorial",
+        "linkText": "Read Archive"
+      },
+      {
+        "publication": "BAZAAR",
+        "publicationFont": "font-bazaar",
+        "headline": "\"From tea house to dressing table. The super-ingredient taking over body care.\"",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAqKSZLUzQEm73WDoo1_YMR-C4asLnNtCz4hICX3-aj6oq_QAtNmjCoRGL3tPvU1Xh78LSgS03xph6ubBJiNUwr0LMvjZ21ELnAoZjebYXkmycrSsioBLsPnetdqLPkV8bij7A9CvGS9mbg7MfNv7GT1STBwA5W4qe49Op5jIcFEoB98c1WxV1xvc-rWZ5LwrmUTaDBeWaQZ70emfUWSzEKLW9paWyxEaHsnO79s3vZafD8TU4ZjfDRawFOpvB1DnUYZ07f7TJ01bvj",
+        "imageAlt": "Bazaar skincare",
+        "linkText": "Read Archive"
+      },
+      {
+        "publication": "ELLE",
+        "publicationFont": "font-display",
+        "headline": "\"Eco-luxury meets efficiency. Matcha is the antioxidant hero your skin deserves.\"",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBLmWz0AmkAePRZTkX0Yi4BwaQJ6lQZ8j6ydfYcKGkMBvbwlyOIb3lG3Zz7nKUN0Iq09gm89Mq_OEDcSnGpPNSDyS6i_zq0W9XSQ-oaNBrC-R8gZsnvFwsllzSU1uEyTbbCAC6O2LNOx-4IcTVq_Fn9fMRetBHGc6u0og-SAWPgSjAsiJBkw7aTN4rNgRklbdCNVigvv94O_JhMGmzYYTwwlvyZbXaxeBnj7G7QZpsApT7XDyFj4LlNvlFaVlP5OzFPaOvezlCstoMq",
+        "imageAlt": "High-fashion makeup",
+        "linkText": "Read Archive"
+      }
+    ],
+    "editorial": {
+      "title": "\"The Green Rush\"",
+      "description": "Fashion editors are pivoting towards 'edible' efficacy, citing matcha as the defining scent profile of the S/S 2025 season.",
+      "sentimentText": "Media Sentiment: 88% Positive"
+    }
+  },
+  "socialPulse": {
+    "title": "Social Pulse",
+    "subtitle": "Sentiment Analysis & Real-time Cultural Impact",
+    "timestamp": "Updated: Today 11:15 AM",
+    "instagram": {
+      "images": [
+        {
+          "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCUQrYjyO1IRAB-uEu64Wbo65J9Cctju5nKHvg7nYxNAY0TyODroxolNz9NuIhZIdUuUdx8g2bHUVbB4yY66twIga3k_6RgqxJBCE_nJnNzgVTxxP90iYTYJGBk4jowwLyHxJodSqp4Py8iGAnc4OmeRSvXS0GBY83aoECH4SiNFzh1gcQpepKjbJmfqbDPrPuBze3WYcUetr_HguRJb1D-imGMnjWXAKRTR1Ex39UpCOc71Uqt6xZ-W4tvPzZyG9V-zZ81mdWAt9Cq",
+          "alt": "IG Content"
+        },
+        {
+          "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuB6rhl_uoDVncmHG54hw5CB7wN6rlfMdQNRnuT7mu-jw8tqFzm-UnlhdroBrQzzrwJUcZxiI37j_zFrhc8K0QzDu5FjFUGyAm3CutHUvgvKm_pfRzCpzHWGOiXlIXN_V2TBNon0Low7vnrtjfK1FZQgxXOILrKVShF-fzy_Qb65P5pjWkTOHn0hzYDU_q-j23O1yR9gFppgUO3pIgflIPui4KeUEN_vmOKWSkmve5-LdSHmZa09WRMifurWm71CfbfBmV6Wql_0ihim",
+          "alt": "IG Content"
+        },
+        {
+          "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDjmiqSHl6tlz08XThfcJtUj4I7FYkUDSA2DqJroxs_Mj54R7sKcrQXC7dNU7pBv2iKSDqWtBpq7M646zw36IKiOlh2Wg1cXaw8rV4hfbroledCurDR42KCBjepsl4iEf6An-yG2QEPWqHssaT6qIXxv8d4mz-Xxp9AE6JQiG85g-1rHnE46dU9Yl0t2IhgNO0EE3G4kMRU3YG2Ng_X6Xv8uxZgTryjdfKk3KD3-uO9rwPDYZShEIBguVasz6Dgi0y8WHi6Zh_fA-yp",
+          "alt": "IG Content"
+        }
+      ],
+      "hashtagPlaceholder": "#matcha-aesthetic",
+      "caption": "Peak performance: High-aesthetic lifestyle shots with minimal packaging."
+    },
+    "tiktok": {
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDbs7qmUBD1MgESe5z8akQn2GvPrDXYfuQbBQ61F93OVFznzr0QpXMjS9xu9wg34pLgiHgvH1ynh8M4DR5Ypgj3qT-rHz-q_C7W12AeAefxXbQ8GJpeGrlbrSpoW1590lbj_I_gI1pmam4sbxDB98pNTDZkjEY6SHukQosEFPMEsmXjg8FDRloSfAjxN67EWz8k5yjEosVc7he9Rswfr4wvQnUS6belfQmA5mzfnGsFkhwaj9qEwRjqNR20BV_0Q0xlTFypPEfFTQ3X",
+      "imageAlt": "TikTok Content",
+      "username": "@ceremonial_glow",
+      "stats": "1.2M views \u2022 \"The Switch\" challenge"
+    },
+    "reddit": {
+      "threads": [
+        {
+          "subreddit": "r/SkincareAddicts",
+          "timeAgo": "4h ago",
+          "title": "\"Has anyone tried the Uji-matcha deodorant bar? My armpits have never been calmer.\"",
+          "upvotes": "+452 Upvotes",
+          "comments": "89 Comments"
+        },
+        {
+          "subreddit": "r/CleanBeauty",
+          "timeAgo": "1d ago",
+          "title": "\"Matcha vs. Charcoal for odor control? My scientific breakdown.\"",
+          "upvotes": "+1.2k Upvotes",
+          "comments": "234 Comments"
+        }
+      ]
+    }
+  },
+  "retailAudit": {
+    "title": "Field Research: Retail Audit",
+    "subtitle": "Global Store Visits 2024",
+    "timestamp": "Last Updated: Oct 24, 2023 02:30 PM",
+    "cards": [
+      {
+        "label": "Uji Supermarket Slot",
+        "rotation": "rotate-1"
+      },
+      {
+        "label": "London Boutique Shelf",
+        "rotation": "-rotate-2"
+      },
+      {
+        "label": "Visual Merchandising",
+        "rotation": "rotate-3"
+      },
+      {
+        "label": "Competitor Cross-check",
+        "rotation": "-rotate-1"
+      }
+    ],
+    "fieldNotesTitle": "Field Observations"
+  },
+  "strategicSoWhat": {
+    "title": "So What?",
+    "description": "For the brand's clients, Matcha Deodorant represents the intersection of two powerhouse trends: The Skinification of Body and The Ritualization of Routine.",
+    "takeawaysTitle": "Strategic Takeaways",
+    "takeaways": [
+      {
+        "number": "01",
+        "text": "Prioritize 'Ceremonial Grade' in marketing copy."
+      },
+      {
+        "number": "02",
+        "text": "Focus on post-shave microbiome health."
+      },
+      {
+        "number": "03",
+        "text": "Refillable, zero-plastic hardware is non-negotiable."
+      }
+    ],
+    "timestamp": "Finalized: Nov 01, 2023"
+  }
+}

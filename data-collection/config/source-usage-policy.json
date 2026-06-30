@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "policies": [
+    {
+      "source_name": "Beauty Matter",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 5
+    },
+    {
+      "source_name": "Beauty Matter",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Beauty Independent",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Business of Beauty (Business of Fashion)",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 5
+    },
+    {
+      "source_name": "Business of Beauty (Business of Fashion)",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 5
+    },
+    {
+      "source_name": "Beauty Matter",
+      "surface": "home",
+      "section": "retailer_trends",
+      "weight": 0
+    },
+    {
+      "source_name": "British Beauty Council",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 4
+    },
+    {
+      "source_name": "British Beauty Council",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Beauty Bay",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Beauty Bay",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 5
+    },
+    {
+      "source_name": "Cosmetics Business",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 4
+    },
+    {
+      "source_name": "Cosmetics Business",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Coveteur",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Cult Beauty",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Cult Beauty",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 5
+    },
+    {
+      "source_name": "Cowshed",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 2
+    },
+    {
+      "source_name": "Dazed Digital",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Dwell",
+      "surface": "home",
+      "section": "design_signals",
+      "weight": 5
+    },
+    {
+      "source_name": "Dwell",
+      "surface": "home",
+      "section": "retailer_trends",
+      "weight": 2
+    },
+    {
+      "source_name": "Mintel",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 5
+    },
+    {
+      "source_name": "Mintel",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Selfridges",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Space NK",
+      "surface": "beauty",
+      "section": "brand_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Space NK",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Stylist",
+      "surface": "home",
+      "section": "lifestyle_signals",
+      "weight": 3
+    },
+    {
+      "source_name": "Stylist",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "Who What Wear",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 4
+    },
+    {
+      "source_name": "WGSN",
+      "surface": "beauty",
+      "section": "market_dynamics",
+      "weight": 5
+    },
+    {
+      "source_name": "WGSN",
+      "surface": "beauty",
+      "section": "culture_signals",
+      "weight": 4
+    }
+  ]
+}

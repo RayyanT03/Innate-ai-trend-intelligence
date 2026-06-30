@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "source_name": "Beauty Matter",
+      "targets": [
+        {
+          "id": "articles-main",
+          "label": "Main articles listing",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://beautymatter.com/articles",
+          "fetch_mode": "playwright_preferred",
+          "pagination_max_pages": 60,
+          "extract_only_article_cards": true,
+          "include_url_patterns": [
+            "^https://beautymatter\\.com/articles/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/articles/(?:tag|group):"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "British Beauty Council",
+      "targets": [
+        {
+          "id": "beauty-news",
+          "label": "Beauty news",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://britishbeautycouncil.com/british-beauty-news/",
+          "fetch_mode": "http_preferred",
+          "pagination_max_pages": 18,
+          "include_url_patterns": [
+            "^https://britishbeautycouncil\\.com/[a-z0-9][a-z0-9-]{10,}/?$",
+            "^https://britishbeautycouncil\\.com/a-beauty-industry-that-looks-like-you/[a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/author/[a-z0-9-]+/?$",
+            "/british-beauty-news/?(?:\\?sf_paged=\\d+)?$"
+          ],
+          "pagination_patterns": [
+            "/british-beauty-news/?\\?sf_paged=\\d{1,2}$"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Coveteur",
+      "targets": [
+        {
+          "id": "beauty-listing",
+          "label": "Beauty listing",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://coveteur.com/beauty/",
+          "fetch_mode": "playwright_required",
+          "load_more_selector": ".next-page-wrapper.action-btn",
+          "load_more_max_clicks": 8,
+          "include_url_patterns": [
+            "^https://coveteur\\.com/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/(closet|fashion|beauty|living|author|about-us|editorial-policy|commerce-policy|privacy-policy|terms-of-use|dns)(/|$)",
+            "/st/"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Cowshed",
+      "targets": [
+        {
+          "id": "shopify-news",
+          "label": "Shopify news blog",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://www.cowshed.com/blogs/news",
+          "fetch_mode": "http_preferred",
+          "shopify_blog_feeds": true,
+          "include_url_patterns": [
+            "/blogs/news/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/blogs/news/(?:tagged|page)(?:/|$)"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Dwell",
+      "targets": [
+        {
+          "id": "magazine-home",
+          "label": "Magazine home",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://www.dwell.com/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.dwell\\.com/article/[a-z0-9-]+/?$",
+            "^https://www\\.dwell\\.com/collection/[a-z0-9-]+/[a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/shop/",
+            "/profile/",
+            "/signup",
+            "/newsletter"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Mintel",
+      "targets": [
+        {
+          "id": "beauty-articles",
+          "label": "Beauty topic page with public article cards",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://www.mintel.com/insights/beauty-and-personal-care/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/beauty-and-personal-care/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/beauty-and-personal-care/(?:bath-and-bodycare|beauty-retail|beauty-technology|cosmetics|mens-grooming|skincare)/?$"
+          ],
+          "required_anchor_text_patterns": [
+            "^read more$"
+          ],
+          "exclude_anchor_text_patterns": [
+            "^listen now$"
+          ]
+        },
+        {
+          "id": "beauty-download-summaries",
+          "label": "Beauty topic page with public download/form summary cards",
+          "kind": "listing",
+          "active": true,
+          "priority": 2,
+          "url": "https://www.mintel.com/insights/beauty-and-personal-care/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/beauty-and-personal-care/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/beauty-and-personal-care/(?:bath-and-bodycare|beauty-retail|beauty-technology|cosmetics|mens-grooming|skincare)/?$"
+          ],
+          "required_anchor_text_patterns": [
+            "^download$"
+          ],
+          "exclude_anchor_text_patterns": [
+            "^listen now$"
+          ],
+          "candidate_seed_urls": [
+            "https://www.mintel.com/insights/beauty-and-personal-care/future-of-fragrance-2025/",
+            "https://www.mintel.com/insights/beauty-and-personal-care/beauty-trends/",
+            "https://www.mintel.com/insights/beauty-and-personal-care/whats-next-in-k-beauty/"
+          ]
+        },
+        {
+          "id": "home-articles",
+          "label": "Retail and household insight articles for Home coverage",
+          "kind": "listing",
+          "active": true,
+          "priority": 3,
+          "url": "https://www.mintel.com/insights/retail/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/retail/[a-z0-9][a-z0-9-]+/?$",
+            "^https://www\\.mintel\\.com/insights/household/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/retail/(?:ecommerce|fashion-retail|in-store-retail)/?$",
+            "^https://www\\.mintel\\.com/insights/household/(?:aircare|household-care|pets)/?$"
+          ],
+          "candidate_seed_urls": [
+            "https://www.mintel.com/insights/retail/consumer-gifting-behaviour-and-seasonal-retail-trends/",
+            "https://www.mintel.com/insights/retail/wellness-winning-retail-strategy",
+            "https://www.mintel.com/insights/retail/three-predictions-for-uk-consumer-spending-in-2026/",
+            "https://www.mintel.com/insights/retail/festive-2024-what-happened-whats-next/"
+          ]
+        },
+        {
+          "id": "packaging-articles",
+          "label": "Packaging topic page with public article cards",
+          "kind": "listing",
+          "active": true,
+          "priority": 4,
+          "url": "https://www.mintel.com/insights/packaging/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/packaging/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/packaging/(?:food-packaging|sustainable-packaging)/?$"
+          ],
+          "required_anchor_text_patterns": [
+            "^read more$"
+          ],
+          "exclude_anchor_text_patterns": [
+            "^listen now$"
+          ],
+          "candidate_seed_urls": [
+            "https://www.mintel.com/insights/packaging/the-future-of-beauty-packaging/"
+          ]
+        },
+        {
+          "id": "packaging-download-summaries",
+          "label": "Packaging topic page with public download/form summary cards",
+          "kind": "listing",
+          "active": true,
+          "priority": 5,
+          "url": "https://www.mintel.com/insights/packaging/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/packaging/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/insights/packaging/(?:food-packaging|sustainable-packaging)/?$"
+          ],
+          "required_anchor_text_patterns": [
+            "^download$"
+          ],
+          "exclude_anchor_text_patterns": [
+            "^listen now$"
+          ],
+          "candidate_seed_urls": [
+            "https://www.mintel.com/insights/packaging/global-packaging-trends/"
+          ]
+        },
+        {
+          "id": "press-releases",
+          "label": "Mintel press centre pages with article-like public text",
+          "kind": "listing",
+          "active": true,
+          "priority": 6,
+          "url": "https://www.mintel.com/press-centre/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.mintel\\.com/press-centre/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "^https://www\\.mintel\\.com/press-centre/?$"
+          ],
+          "candidate_seed_urls": [
+            "https://www.mintel.com/press-centre/fragrance-trends-2025-gen-z-gen-alpha-social-media-sampling/",
+            "https://www.mintel.com/press-centre/mintel-announces-global-beauty-and-personal-care-trends-for-2025/"
+          ]
+        },
+        {
+          "id": "store-report-summaries",
+          "label": "Mintel Store report pages with public summary text",
+          "kind": "listing",
+          "active": true,
+          "priority": 7,
+          "url": "https://store.mintel.com/industries/beauty-personal-care",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://store\\.mintel\\.com/report/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "candidate_seed_urls": [
+            "https://store.mintel.com/report/uk-fragrances-market-report-2024",
+            "https://store.mintel.com/report/uk-facial-skincare-format-and-ingredient-trends-market-report",
+            "https://store.mintel.com/report/the-future-of-mens-grooming",
+            "https://store.mintel.com/report/uk-gifting-in-bpc-market-report"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Pantone",
+      "targets": [
+        {
+          "id": "press-releases",
+          "label": "Pantone press releases",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://www.pantone.com/uk/en/articles/press-releases",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.pantone\\.com/uk/en/articles/press-releases/[a-z0-9][a-z0-9-]+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/email-signup",
+            "\\$\\{[^}]+\\}",
+            "%7B[^%]+%7D"
+          ],
+          "sitemap_date_feeds": [
+            "https://www.pantone.com/sitemaps/blog_products_pages_sitemap_uk_en.xml"
+          ],
+          "required_anchor_text_patterns": [
+            "^read full article\\s*>?$"
+          ]
+        }
+      ]
+    },
+    {
+      "source_name": "Stylist",
+      "targets": [
+        {
+          "id": "main-home",
+          "label": "Main home",
+          "kind": "listing",
+          "active": true,
+          "priority": 1,
+          "url": "https://www.stylist.co.uk/",
+          "fetch_mode": "http_preferred",
+          "include_url_patterns": [
+            "^https://www\\.stylist\\.co\\.uk/[a-z0-9-]+/\\d+/?$"
+          ],
+          "exclude_url_patterns": [
+            "/author/",
+            "/events/",
+            "/subscribe",
+            "/premium"
+          ]
+        }
+      ]
+    }
+  ]
+}

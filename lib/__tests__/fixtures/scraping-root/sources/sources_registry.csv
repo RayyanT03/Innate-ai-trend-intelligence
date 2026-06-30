@@ -1,0 +1,3 @@
+source_name,in_home_sources,in_beauty_sources,home_groups,beauty_groups,requires_login,canonical_url,last_reviewed_utc,last_content_update_utc,notes
+Test Source One,yes,no,online,,no,https://one.example.com,2026-06-01,2026-06-01,
+Test Source Two,no,yes,,beautyBrands,no,https://two.example.com,2026-06-01,2026-06-01,

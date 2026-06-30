@@ -1,0 +1,23 @@
+source_name,reason,added_utc,review_after_utc,active
+Anthropologie,repeated captcha/access denied across article and product probes,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+West Elm,repeated 403/restricted access with zero candidate links,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+& Other Stories,repeated blocked with zero article/product yield,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Aesop,repeated anti-bot interstitial with zero yield,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+&HALT,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Ajen,repeated fetch failure on canonical host,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Arket,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Ffern,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+H&M Home,repeated timeout/failure in strict collector,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Ilia,repeated fetch failure on current canonical host,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Mango,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Massimo Dutti,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Packaging of the World,repeated redirect/block failure in strict collector,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Pantone,repeated no-candidate failure on canonical path,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Pinterest Predicts,repeated no-candidate failure on current path,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Reddit,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Sephora UK,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Sezane,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Zara Home,repeated 403 hard block,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Instagram,special-handling source with repeated strict-mode failure,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+Pinterest,special-handling source with repeated strict-mode failure,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes
+TikTok,special-handling source with repeated strict-mode failure,2026-03-06T03:10:00Z,2026-04-06T00:00:00Z,yes

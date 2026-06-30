@@ -1,0 +1,22 @@
+source_name,priority_track,priority_level,playwright_required,canonical_target,notes,active
+Beauty Independent,beauty,P0,yes,https://www.beautyindependent.com/,client-critical beauty source,yes
+Beauty Matter,beauty,P0,yes,https://beautymatter.com/articles,client-critical beauty source,yes
+British Beauty Council,beauty,P0,yes,https://britishbeautycouncil.com/british-beauty-news/,client-critical beauty source,yes
+Business of Beauty (Business of Fashion),beauty,P0,yes,https://www.businessoffashion.com/topics/beauty/,client-critical beauty source,yes
+CTPA,beauty,P0,yes,https://www.ctpa.org.uk/news,client-requested beauty ingredient source,yes
+Cosmetics Business,beauty,P0,yes,https://www.cosmeticsbusiness.com/,client-critical beauty source,yes
+Global Cosmetics Industry,beauty,P0,yes,https://www.gcimagazine.com/,client-critical beauty source,yes
+Glossy,beauty,P0,yes,https://www.glossy.co/beauty/,client-critical beauty source,yes
+Happi,beauty,P0,yes,https://www.happi.com/breaking-news/,client-requested beauty industry-intelligence source,yes
+Industry.Beauty,beauty,P0,yes,https://theindustry.beauty/,client-requested beauty priority source,yes
+Mintel,beauty,P0,yes,https://www.mintel.com/insights/beauty-and-personal-care,client-critical beauty source,yes
+Nielsen,beauty,P0,yes,https://www.nielsen.com/insights/,client-critical beauty source,yes
+WGSN,beauty,P0,yes,https://www.wgsn.com/en/blog,client-critical beauty source,yes
+Coveteur,home,P0,yes,https://coveteur.com/living/,client-critical home source retargeted to living coverage,yes
+Scentmate,home,P0,yes,https://www.scentmate.com/blog,client-critical home source,yes
+Mintel,home,P0,yes,https://www.mintel.com/insights/retail/,client-critical home source,yes
+Pinterest Predicts,home,P0,yes,https://business.pinterest.com/en-gb/pinterest-predicts/,client-critical home source,yes
+The Dieline,home,P0,yes,https://thedieline.com/,client-critical home source,yes
+Packaging of the World,home,P0,yes,https://packagingoftheworld.com/category/home-living/home-fragrance,client-critical home source,yes
+Pantone,home,P0,yes,https://www.pantone.com/uk/en/articles/press-releases,client-critical home source,yes
+WGSN,home,P0,yes,https://www.wgsn.com/en/blog,client-requested cross-category home source,yes

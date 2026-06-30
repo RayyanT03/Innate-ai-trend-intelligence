@@ -1,0 +1,99 @@
+{
+  "slug": "trend-slug-here",
+  "category": "Beauty",
+  "trendLabel": "Emerging Trend",
+  "title": "Trend Name Here",
+  "heroDescription": "One-paragraph description of the trend.",
+  "heroImageUrl": "https://placeholder.co/800x600",
+  "heroImageAlt": "Image description",
+  "heroQuote": "\"A compelling industry quote.\"",
+  "heroTimestamp": "Last Updated: Nov 01, 2023 08:30 AM",
+  "stats": {
+    "title": "Stats Dashboard",
+    "timestamp": "Last Updated: Oct 24, 2023 09:15 AM",
+    "items": [
+      {"value": "20%", "label": "Gen Z Adoption Rate", "trendIcon": "trending_up", "chartType": "progress", "progressWidth": "20%"},
+      {"value": "$1.8B", "label": "Market Proj. 2027", "chartType": "bar", "barHeights": ["h-1/4", "h-2/4", "h-3/4", "h-full"]},
+      {"value": "+124%", "label": "Social Sentiment YOY", "chartType": "line", "svgPath": "M0 35 L20 30 L40 38 L60 20 L80 15 L100 5"}
+    ]
+  },
+  "intelligence": {
+    "sectionLabel": "Consolidated Reports",
+    "title": "Industry Intelligence",
+    "sourceLabels": "Mintel \u2022 WGSN \u2022 Euromonitor",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "reports": [
+      {"source": "Mintel", "sourceLabel": "Global Market Review", "borderColor": "border-t-primary", "badgeBg": "bg-primary", "badgeText": "text-white", "title": "Report Title", "description": "Description with data.", "correlation": "High Correlation", "period": "Q3 2024"},
+      {"source": "WGSN", "sourceLabel": "Trend Forecast", "borderColor": "border-t-accent-mint", "badgeBg": "bg-accent-mint", "badgeText": "text-primary", "title": "Title", "description": "Description.", "correlation": "Moderate Correlation", "period": "Q4 2024"},
+      {"source": "Euromonitor", "sourceLabel": "Market Intelligence", "borderColor": "border-t-clay", "badgeBg": "bg-clay", "badgeText": "text-white", "title": "Title", "description": "Description.", "correlation": "Strong Signal", "period": "2024"}
+    ]
+  },
+  "ingredients": {
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "data": {
+      "title": "Ingredient Spotlight",
+      "metricLabel": "Per Application",
+      "category": "Active Ingredients",
+      "rows": [
+        {"label": "Total Active Compounds", "value": "12"},
+        {"label": "Key Compound", "value": "85mg", "indented": true},
+        {"label": "Secondary Compound", "value": "40mg", "indented": true, "italic": true}
+      ],
+      "footerNote": "Source note here",
+      "footerLabel": "Verified by Lab"
+    }
+  },
+  "academicReports": {
+    "title": "Academic Reports",
+    "subtitle": "Peer-reviewed research",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "entries": [
+      {"journal": "Journal of Cosmetic Science", "volume": "Vol. 74, Issue 3", "title": "Paper Title", "abstract": "Abstract text."},
+      {"journal": "International Journal of Dermatology", "volume": "Vol. 62, Issue 8", "title": "Paper Title", "abstract": "Abstract."}
+    ]
+  },
+  "pressPulse": {
+    "title": "Press & Fashion Pulse",
+    "sourceLabel": "Editorial Coverage",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "items": [
+      {"publication": "VOGUE", "publicationFont": "font-vogue", "headline": "Headline text", "imageUrl": "https://placeholder.co/400x300", "imageAlt": "Alt text", "linkText": "Read Feature"},
+      {"publication": "ALLURE", "publicationFont": "font-bazaar", "headline": "Headline", "imageUrl": "https://placeholder.co/400x300", "imageAlt": "Alt", "linkText": "Full Story"},
+      {"publication": "HARPER'S BAZAAR", "publicationFont": "font-bazaar", "headline": "Headline", "imageUrl": "https://placeholder.co/400x300", "imageAlt": "Alt", "linkText": "Continue"}
+    ],
+    "editorial": {"title": "Editorial Summary", "description": "Summary of press coverage.", "sentimentText": "Overwhelmingly Positive"}
+  },
+  "socialPulse": {
+    "title": "Social Pulse",
+    "subtitle": "Platform-specific engagement",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "instagram": {"images": [{"url": "https://placeholder.co/300x300", "alt": "Post 1"}], "hashtagPlaceholder": "#TrendHashtag", "caption": "Caption text."},
+    "tiktok": {"imageUrl": "https://placeholder.co/300x400", "imageAlt": "TikTok screenshot", "username": "@creator", "stats": "2.1M views"},
+    "reddit": {"threads": [
+      {"subreddit": "r/SkincareAddiction", "timeAgo": "2 days ago", "title": "Thread title", "upvotes": "1.2k", "comments": "234"}
+    ]}
+  },
+  "retailAudit": {
+    "title": "Retail Audit",
+    "subtitle": "Field observations",
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM",
+    "cards": [
+      {"label": "Sephora", "rotation": "-rotate-2"},
+      {"label": "Ulta", "rotation": "rotate-1"},
+      {"label": "Target", "rotation": "-rotate-1"},
+      {"label": "Whole Foods", "rotation": "rotate-2"}
+    ],
+    "fieldNotesTitle": "Field Notes"
+  },
+  "strategicSoWhat": {
+    "title": "The Strategic 'So What?'",
+    "description": "Summary of strategic implications for the brand.",
+    "takeawaysTitle": "Key Takeaways",
+    "takeaways": [
+      {"number": "01", "text": "First strategic recommendation."},
+      {"number": "02", "text": "Second recommendation."},
+      {"number": "03", "text": "Third recommendation."}
+    ],
+    "timestamp": "Last Updated: Oct 31, 2023 09:15 AM"
+  }
+}

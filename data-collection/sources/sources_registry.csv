@@ -1,0 +1,139 @@
+source_name,in_home_sources,in_beauty_sources,home_groups,beauty_groups,requires_login,canonical_url,last_reviewed_utc,last_content_update_utc,notes
+& Other Stories,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+&HALT,yes,yes,homeBrands,homeBrands,unknown,,,,
+Aery,yes,yes,beautyBrands,beautyBrands,unknown,https://www.aeryliving.com/blogs/news,2026-03-05T03:51:26Z,,canonical override to editorial listing path
+Aesop,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Ajen,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Ambiente,yes,no,tradeShows,,unknown,https://ambiente.messefrankfurt.com/frankfurt/en/themen-events/trends.html,2026-03-21T00:00:00Z,,client-requested home trade-show source; canonical moved from ambientedirect fallback to official trends coverage page pending fresh probe
+Anthropologie,yes,no,homeBrands,,unknown,https://www.anthropologie.com/stories,,,
+Architectural Digest,yes,no,magazines,,unknown,https://www.architecturaldigest.com/,,,
+Arket,yes,no,homeBrands,,unknown,,,,
+Atlanta Market,yes,no,tradeShows,,unknown,https://info.atlantamarket.com/blog,2026-03-05T04:24:07Z,,canonical override to editorial blog path
+Autumn Fair,yes,no,tradeShows,,unknown,,,,
+Bamford,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Beauty Independent,no,yes,,online,unknown,https://www.beautyindependent.com/,2026-03-06T07:15:00Z,,client-priority beauty source canonical
+Beauty Matter,no,yes,,online,unknown,https://beautymatter.com/articles,2026-03-08T03:50:00Z,,client-priority beauty source canonical (articles listing)
+Beauty Bay,yes,yes,beautyBrands,beautyBrands,unknown,https://www.beautybay.com/edited/,2026-03-05T03:50:41Z,,canonical override to editorial listing path
+Boy Smells,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+British Beauty Council,no,yes,,online,unknown,https://britishbeautycouncil.com/british-beauty-news/,2026-03-08T03:50:00Z,,client-priority beauty source canonical (news listing)
+Business of Beauty (Business of Fashion),no,yes,,online,unknown,https://www.businessoffashion.com/topics/beauty/,2026-03-08T03:50:00Z,,client-priority beauty source canonical (topics listing)
+Byredo,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Collagerie,yes,no,online,,unknown,,,,
+CEW,no,yes,,online,yes,https://cew.org/news-insights/?_type=beauty_news,2026-05-12T18:31:14Z,,authenticated Salesforce and WordPress CEW beauty news source; reports target requires live entitlement verification
+CTPA,no,yes,,online,unknown,https://www.ctpa.org.uk/news,2026-03-16T00:00:00Z,,client-requested beauty ingredient source canonical
+Cosmetics Business,no,yes,,online,unknown,https://www.cosmeticsbusiness.com/,2026-03-06T07:15:00Z,,client-priority beauty source canonical
+Cosmoprof,yes,yes,tradeShows,tradeShows,unknown,,,,
+Country Living,yes,no,magazines,,unknown,https://www.countryliving.com/,2026-03-12T02:13:00Z,,canonical set to section root with Hearst article-pattern adapter for strict article-mode coverage
+Coveteur,yes,yes,agencies,agencies,unknown,https://coveteur.com/living/,2026-03-21T01:00:00Z,,client-priority home canonical path retargeted to living listing; beauty listing preserved as secondary config target
+Cowshed,yes,yes,beautyBrands,beautyBrands,unknown,https://www.cowshed.com/blogs/news,,,
+Cult Beauty,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Daylesford Organic,yes,no,homeBrands,,unknown,,,,
+Dazed Digital,yes,yes,agencies,agencies,unknown,https://www.dazeddigital.com/,,,
+Diptyque,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Drapers,yes,no,online,,unknown,https://www.drapersonline.com/,2026-03-21T00:00:00Z,,client-requested home retail-updates source pending target probe
+Dwell,yes,no,magazines,,no,https://www.dwell.com,2026-03-05T01:45:40Z,,pilot source for initial collector validation
+e.l.f. Cosmetics,yes,yes,beautyBrands,beautyBrands,unknown,https://www.elfcosmetics.com/elf-discovery,2026-03-11T03:17:00Z,,canonical scoped to elf-discovery; commerce-dominant under strict article collection
+Earl of East,yes,yes,beautyBrands,beautyBrands,unknown,https://www.earlofeast.com/blogs/journal,,,
+Elle Decoration,yes,yes,magazines,magazines,unknown,https://www.elledecoration.co.uk/,2026-03-21T00:00:00Z,,client-requested home interior source pending target probe
+Euromonitor,yes,no,online,,unknown,https://www.euromonitor.com/industry/home-products,2026-03-21T00:00:00Z,,client-requested home consumer-data source pending target probe
+Fenty Beauty,yes,yes,beautyBrands,beautyBrands,unknown,https://fentybeauty.com/blogs/the-fenty-blog,,,
+Ffern,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Flamingo Estate,yes,yes,homeBrands,homeBrands,unknown,,,,
+Floral Street,yes,yes,homeBrands,homeBrands,unknown,https://us.floralstreet.com/blogs/journal,2026-03-12T01:20:00Z,,canonical scoped to Shopify journal listing path
+Fragrance Foundation,yes,no,online,,unknown,https://www.fragrancefoundation.org.uk/,2026-03-21T00:00:00Z,,client-requested home fragrance source pending target probe
+Future Snoops,yes,no,online,,unknown,https://www.futuresnoops.com/en,2026-03-21T00:00:00Z,,client-requested home lifestyle-trends source pending target probe
+Glassette,yes,no,online,,unknown,https://www.glassette.com/discover,2026-03-12T01:49:00Z,,canonical scoped to discover editorial listing path
+Global Cosmetics Industry,no,yes,,online,unknown,https://www.gcimagazine.com/,2026-03-06T07:15:00Z,,client-priority beauty source canonical
+Glossier,yes,yes,beautyBrands,beautyBrands,unknown,https://www.glossier.com/blogs/company-blog,,,
+Glossy,no,yes,,online,unknown,https://www.glossy.co/beauty/,2026-03-06T07:15:00Z,,client-priority beauty source canonical
+Grown Alchemist,yes,yes,beautyBrands,beautyBrands,unknown,https://grownalchemist.com/blogs/news,,,
+H&M Home,yes,no,homeBrands,,unknown,,,,
+Habitus,yes,no,magazines,,unknown,,,,
+Happi,no,yes,,online,unknown,https://www.happi.com/breaking-news/,2026-03-16T00:00:00Z,,client-requested beauty industry-intelligence source canonical
+Homecourt,yes,yes,homeBrands,homeBrands,unknown,https://homecourt.co/blogs/news,2026-03-11T03:51:00Z,,canonical scoped to blog/news listing for strict dated article checks
+Homes & Garden,yes,no,magazines,,unknown,https://www.homesandgardens.com/,2026-03-12T02:15:00Z,,canonical set to editorial homepage with strict section-path adapter for article-mode coverage
+Homes and Interiors Scotland,yes,no,magazines,,unknown,,,,
+House & Garden,yes,no,magazines,,unknown,https://www.houseandgarden.co.uk/,,,
+House Beautiful,yes,no,magazines,,unknown,https://www.housebeautiful.com/,2026-03-12T01:55:00Z,,canonical confirmed and adapter constrained to article/gallery URL families
+Huxley,yes,yes,beautyBrands,beautyBrands,unknown,https://huxley.co.kr/en/board/free/list.html?board_no=1,2026-03-06T03:10:00Z,,canonical override to beauty brand notice listing path
+Ilia,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Industry.Beauty,no,yes,,online,unknown,https://theindustry.beauty/,2026-03-16T00:00:00Z,,client-requested beauty priority source canonical
+Instagram,yes,yes,social,social,unknown,,,,
+Jo Malone,yes,yes,beautyBrands,beautyBrands,unknown,https://www.jomalone.co.uk/our-stories,,,
+Kinfill,yes,no,homeBrands,,unknown,,,,
+Kinfolk,yes,no,magazines,,unknown,,,,
+Kantar,yes,no,online,,unknown,https://www.kantar.com/solutions/signal-intelligence/consumer-and-shopper-behaviour,2026-03-21T00:00:00Z,,client-requested home consumer-data source pending target probe
+Kit.sch,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Kosas,yes,yes,beautyBrands,beautyBrands,unknown,https://kosas.com/blogs/news,2026-03-12T01:39:00Z,,canonical scoped to Shopify blog path for strict article-mode validation
+L:A Bruket,yes,yes,beautyBrands,beautyBrands,unknown,https://www.labruket.com/en-us/blogs/stories,2026-03-12T02:17:00Z,,canonical scoped to stories blog; current dated editorial entries are pre-window
+Le Labo,yes,yes,beautyBrands,beautyBrands,unknown,https://www.lelabofragrances.com/,2026-03-05T07:00:00Z,,canonical corrected from lelabo.com (connection reset)
+Liberty London,yes,no,homeBrands,,unknown,,,,
+Living Etc,yes,no,magazines,,unknown,https://www.livingetc.com/,2026-03-21T00:00:00Z,,client-requested home interior source pending target probe
+London Packaging Week,yes,no,tradeShows,,unknown,https://www.londonpackagingweek.com/industry-news/,2026-03-21T00:00:00Z,,client-requested home packaging source pending target probe
+Loewe,yes,yes,beautyBrands|homeBrands,beautyBrands,unknown,https://craftprize.loewe.com/en/craftprize2026,,,
+London Home Fragrance Show,yes,no,tradeShows,,unknown,https://www.londonhomefragranceshow.com/londonhomefragranceshow/en/db.nsf/home?readform,2026-03-06T03:10:00Z,,canonical override to www db.nsf path to avoid non-www certificate mismatch
+Lush,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Luxe Pack,yes,yes,tradeShows,tradeShows,unknown,,,,
+Mail on Sunday You Magazine,yes,no,magazines,,unknown,https://www.mailplus.co.uk/you,,,
+Maison & Objet,yes,yes,tradeShows,tradeShows,unknown,https://www.maison-objet.com/en/paris/magazine/deco-trends,2026-03-21T00:00:00Z,,client-requested home trade-show trends source; canonical narrowed from event root to deco-trends magazine
+Maison Flaneur,yes,no,homeBrands,,unknown,,,,
+Mango,yes,no,homeBrands,,unknown,,,,
+Marie Claire Maison,yes,yes,magazines,magazines,unknown,https://www.marieclaire.fr/maison/,2026-03-05T07:00:00Z,,canonical corrected from marieclairemaison.com (tls failure)
+Massimo Dutti,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Meraki,yes,yes,beautyBrands,beautyBrands,unknown,https://housedoctor.com/blogs/meraki-guides,2026-03-11T04:40:00Z,,canonical corrected from Cisco networking domain to Meraki brand guides listing on housedoctor.com
+Milan Design Week,yes,no,tradeShows,,unknown,https://www.milanodesignweek.co/,2026-03-05T21:46:00Z,,canonical corrected from milandesignweek.com (old domain times out)
+Mintel,yes,yes,online,online,unknown,https://www.mintel.com/insights/beauty-and-personal-care,2026-03-06T07:15:00Z,,client-priority canonical to beauty insights hub
+Necessaire,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Nielsen,no,yes,,online,unknown,https://www.nielsen.com/insights/,2026-03-06T07:15:00Z,,client-priority beauty source canonical
+Norfolk Natural Living,yes,yes,beautyBrands,beautyBrands,unknown,https://www.norfolknaturalliving.com/blogs/journal,2026-03-05T07:00:00Z,,canonical override to editorial journal listing path
+NYX,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Oliver Bonas,yes,no,homeBrands,,unknown,https://www.oliverbonas.com/inspiration,2026-03-12T01:30:00Z,,canonical scoped to inspiration hub for strict article-mode checks
+Ouai,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Packaging of the World,yes,no,online,,unknown,https://packagingoftheworld.com/category/home-living/home-fragrance,2026-03-07T07:10:00Z,,client-priority home canonical path; adapter uses Playwright forced listing + relative-date support
+Paddywax,yes,no,homeBrands,,unknown,https://paddywax.com/blogs/weekender,,,
+Pantone,yes,yes,online,online,unknown,https://www.pantone.com/uk/en/articles/press-releases,2026-03-13T00:00:00Z,,client-priority home canonical path corrected to live press release listing
+Perfumer H,yes,yes,beautyBrands,beautyBrands,unknown,https://www.perfumerh.com/en-us/blogs/news,2026-03-11T03:36:00Z,,canonical scoped to blogs/news; journal links are mostly non-editorial or test under strict 12m article mode
+Phlur,yes,yes,beautyBrands,beautyBrands,unknown,https://phlur.com/blogs/perfumery-dictionary,2026-03-12T01:52:00Z,,canonical scoped to perfumery-dictionary editorial blog path
+Pinterest,yes,yes,social,social,unknown,https://uk.pinterest.com/,2026-03-21T00:00:00Z,,client-requested home image-gallery source pending target probe
+Pinterest Predicts,yes,yes,online,online,unknown,https://business.pinterest.com/en-gb/pinterest-predicts/,2026-03-06T07:15:00Z,,client-priority home canonical path
+Playbook of Beauty,yes,yes,agencies,agencies,unknown,,,,
+Plum & Ashby,yes,no,homeBrands,,unknown,https://plumandashby.co.uk/blogs/plum-ashby,2026-03-11T04:21:00Z,,canonical narrowed to Shopify editorial blog listing
+Power House,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Rare Beauty,yes,yes,beautyBrands,beautyBrands,unknown,https://www.rarebeauty.com/blogs/news,2026-03-11T03:47:00Z,,canonical scoped to blogs/news; no dated article output under strict 12m mode
+Reddit,yes,yes,social,social,unknown,,,,
+Refy,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Retail Week,yes,no,online,,unknown,https://www.retail-week.com/sectors/home-and-diy,2026-03-21T00:00:00Z,,client-requested home retail-updates source pending target probe
+Rowse,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Saie Beauty,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Salone del Mobile,yes,no,tradeShows,,unknown,https://www.salonemilano.it/en/design-stories/stories,2026-03-23T00:00:00Z,,client-requested home trade-show source retargeted to public Design Stories editorial archive after live Playwright exploration
+Salt & Stone,yes,yes,homeBrands,homeBrands,unknown,,,,
+Saltair,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Scentmate,yes,yes,agencies,agencies,unknown,https://www.scentmate.com/blog,2026-03-08T03:50:00Z,,client-priority home canonical path (blog listing)
+Selfridges,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Sephora UK,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Sezane,yes,no,homeBrands,,unknown,,,,
+Shoppe Objet,yes,no,tradeShows,,unknown,https://shoppeobject.com/blog,,,
+Sight Unseen,yes,no,magazines,,unknown,https://www.sightunseen.com/,2026-03-21T00:00:00Z,,client-requested home interior source pending target probe
+Space NK,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Spate,yes,yes,social,social,unknown,https://www.spate.nyc/resources/case-studies,2026-03-12T02:30:00Z,,canonical scoped to resources case-studies listing for strict article-mode collection
+Stylist,yes,yes,magazines,magazines,unknown,https://www.stylist.co.uk/,2026-03-12T02:21:00Z,,canonical confirmed; strict adapter uses numeric-id article URLs only
+Sunday Times Style Magazine,yes,yes,magazines,magazines,unknown,https://www.thetimes.com/life-style,2026-03-05T03:22:27Z,,canonical override to life-style section
+The Dieline,yes,yes,online,online,unknown,https://thedieline.com/,2026-03-08T03:50:00Z,,client-priority home canonical path
+TikTok,yes,yes,social,social,unknown,,,,
+Top Drawer,yes,no,tradeShows,,unknown,https://www.topdrawer.co.uk/Blog,2026-03-05T03:18:51Z,,canonical override to editorial blog path
+TrendBible,yes,no,online,,unknown,https://www.trendbible.com/,2026-03-21T00:00:00Z,,client-requested home lifestyle-trends source pending target probe
+Urban Apothecary,yes,yes,beautyBrands,beautyBrands,unknown,https://urbanapothecarylondon.com/blogs/news.atom,2026-03-06T03:10:00Z,,canonical override to atom feed for deterministic dated entries
+Violette FR,yes,yes,beautyBrands,beautyBrands,unknown,https://www.violettefr.com/,2026-03-12T02:00:00Z,,canonical confirmed; no collectible dated editorial blog surface found under strict article model
+Vogue Living,yes,yes,magazines,magazines,unknown,https://www.vogue.com/living/homes,2026-03-21T00:00:00Z,,client-requested home deep-dive source; canonical narrowed to homes coverage page
+Vyrao,yes,yes,beautyBrands,beautyBrands,unknown,https://vyrao.com/en-us/blogs/news,2026-03-12T02:01:00Z,,canonical scoped to Shopify news blog listing path
+West Elm,yes,no,homeBrands,,unknown,,,,
+White Rabbit Social,yes,no,online,,unknown,https://whiterabbitsocial.com/all-articles,2026-03-12T01:36:00Z,,canonical scoped to all-articles listing for strict article-mode checks
+Who What Wear,yes,yes,agencies,agencies,unknown,https://www.whowhatwear.com/,,,
+Wildsmith,yes,yes,beautyBrands,beautyBrands,unknown,,,,
+Woke Waves,yes,yes,agencies,agencies,unknown,https://www.wokewaves.com/,2026-03-12T02:28:00Z,,canonical confirmed; strict adapter scoped to posts/celebs/streaming article paths
+Wolf & Badger,yes,no,homeBrands,,unknown,,,,
+World of Interiors,yes,no,magazines,,unknown,https://www.worldofinteriors.com/interiors,,,
+WGSN,yes,yes,online,online,unknown,https://www.wgsn.com/en/blog,2026-03-21T00:00:00Z,,client-priority beauty and home source canonical (blog listing)
+WXY,yes,no,homeBrands,,unknown,https://wxycandles.co.uk/,2026-03-05T21:46:00Z,,canonical corrected from wxylondon.com (NXDOMAIN)
+Yellowtrace,yes,no,magazines,,unknown,https://www.yellowtrace.com.au/,2026-03-21T00:00:00Z,,client-requested home interior source pending target probe
+Zara Home,yes,no,homeBrands,,unknown,,,,

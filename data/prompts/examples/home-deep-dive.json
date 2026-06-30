@@ -1,0 +1,344 @@
+{
+  "slug": "trend-slug-here",
+  "category": "Sustained Trend Analysis",
+  "trendLabel": "Sustained Trend Analysis",
+  "title": "Trend Name Here",
+  "heroImageUrl": "https://placeholder.co/800x600",
+  "heroSubtitle": "One-sentence trend thesis.",
+  "lastUpdated": "30 Oct 2024",
+  "proofPoints": [
+    {
+      "source": "WGSN",
+      "sourceType": "text",
+      "quote": "Expert quote here.",
+      "citation": "Report: Title 2025"
+    },
+    {
+      "source": "Source Name",
+      "sourceType": "icon",
+      "sourceIcon": "analytics",
+      "quote": "Quote text.",
+      "citation": "Citation"
+    }
+  ],
+  "marketDynamics": {
+    "timestamp": "Real-time Data Stream",
+    "metrics": [
+      {
+        "label": "Google Trends",
+        "value": "+85%",
+        "description": "Short description",
+        "variant": "dark",
+        "chartType": "progress",
+        "progressWidth": "75%"
+      },
+      {
+        "label": "Social Volume",
+        "value": "1.2M",
+        "description": "Description",
+        "variant": "light",
+        "chartType": "line-up",
+        "svgPath": "M0 35 Q 25 35, 40 20 T 80 5 T 100 15"
+      },
+      {
+        "label": "Retail Growth",
+        "value": "3.4x",
+        "description": "Description",
+        "variant": "light",
+        "chartType": "line-zigzag",
+        "svgPath": "M0 35 L 20 25 L 40 30 L 60 15 L 80 18 L 100 5"
+      },
+      {
+        "label": "Gen Z Search",
+        "value": "64%",
+        "description": "Description",
+        "variant": "light",
+        "chartType": "progress-colored",
+        "progressWidth": "64%",
+        "progressColor": "var(--forest)"
+      }
+    ]
+  },
+  "palette": {
+    "timestamp": "Spring/Summer 2025 Forecast",
+    "colors": [
+      {
+        "name": "FOREST MIST",
+        "code": "19-0323 TCX",
+        "hex": "#2d4c3e",
+        "cssVar": "--forest"
+      },
+      {
+        "name": "SUN-DRIED CLAY",
+        "code": "17-1524 TCX",
+        "hex": "#b87352",
+        "cssVar": "--clay"
+      },
+      {
+        "name": "WILD OCHRE",
+        "code": "16-1144 TCX",
+        "hex": "#d4a373",
+        "cssVar": "--ochre"
+      },
+      {
+        "name": "MOSS SLATE",
+        "code": "18-0220 TCX",
+        "hex": "#4a5d51",
+        "cssVar": "--slate-green"
+      }
+    ]
+  },
+  "fragranceTrends": {
+    "timestamp": "Master Perfumer Notes",
+    "columns": [
+      {
+        "category": "Home Fragrance",
+        "items": [
+          {
+            "name": "Note Name",
+            "description": "Description of fragrance note.",
+            "imageUrl": "https://placeholder.co/400x300"
+          },
+          {
+            "name": "Note Name 2",
+            "description": "Description.",
+            "imagePlaceholder": "Mineral"
+          }
+        ]
+      },
+      {
+        "category": "Fine Fragrance",
+        "items": [
+          {
+            "name": "Note Name",
+            "description": "Description.",
+            "imageUrl": "https://placeholder.co/400x300"
+          }
+        ]
+      }
+    ]
+  },
+  "designSignals": {
+    "timestamp": "Industrial Design Audit",
+    "signals": [
+      {
+        "title": "Signal Title",
+        "description": "Description of design signal.",
+        "imageUrl": "https://placeholder.co/400x300",
+        "staggered": false
+      },
+      {
+        "title": "Signal Title 2",
+        "description": "Description.",
+        "imageUrl": "https://placeholder.co/400x300",
+        "staggered": true
+      }
+    ]
+  },
+  "lifestyle": {
+    "timestamp": "Editorial Pulse: Fall 2024",
+    "items": [
+      {
+        "source": "Living Etc",
+        "title": "Article Title",
+        "quote": "Pull quote.",
+        "imageUrl": "https://placeholder.co/400x300",
+        "staggerClass": ""
+      },
+      {
+        "source": "Elle Decor",
+        "title": "Title",
+        "quote": "Quote.",
+        "imageUrl": "https://placeholder.co/400x300",
+        "staggerClass": "md:pt-12"
+      },
+      {
+        "source": "AD",
+        "title": "Title",
+        "quote": "Quote.",
+        "staggerClass": "md:pt-24",
+        "isCard": true,
+        "ctaText": "View Full Digest"
+      }
+    ]
+  },
+  "newsMedia": {
+    "timestamp": "Media Scan Week 43",
+    "items": [
+      {
+        "source": "HOUSE BEAUTIFUL",
+        "quote": "Quote.",
+        "linkText": "Read Article",
+        "articleUrl": "https://www.housebeautiful.com/design-inspiration/a63570096/biophilic-design-guide/"
+      },
+      {
+        "source": "LIVING ETC",
+        "quote": "Quote.",
+        "linkText": "Read Article",
+        "articleUrl": "https://www.livingetc.com/ideas/biophilic-living-room"
+      },
+      {
+        "source": "CULTURAL CALLOUT",
+        "isCallout": true,
+        "calloutTitle": "Title",
+        "calloutDescription": "Description."
+      }
+    ]
+  },
+  "retailerObservations": {
+    "timestamp": "Store Visit Audit: London/Paris",
+    "items": [
+      {
+        "retailer": "Zara Home",
+        "type": "Flagship Observation",
+        "observation": "Observation text.",
+        "imageUrl": "https://placeholder.co/400x300"
+      },
+      {
+        "retailer": "Anthropologie",
+        "type": "E-comm Analysis",
+        "observation": "Observation.",
+        "imageUrl": "https://placeholder.co/400x300"
+      }
+    ]
+  },
+  "tradeShows": {
+    "timestamp": "Field Report: European Circuit 2024",
+    "shows": [
+      {
+        "location": "On-Site: Paris",
+        "name": "Maison & Objet",
+        "images": [
+          "https://placeholder.co/400x300",
+          "https://placeholder.co/400x300"
+        ],
+        "insights": [
+          {
+            "number": "01",
+            "title": "Insight Title",
+            "description": "Description."
+          },
+          {
+            "number": "02",
+            "title": "Title",
+            "description": "Desc."
+          }
+        ],
+        "layoutOrder": "images-first"
+      },
+      {
+        "location": "On-Site: Frankfurt",
+        "name": "Show Name",
+        "images": [
+          "https://placeholder.co/400x300"
+        ],
+        "insights": [
+          {
+            "number": "03",
+            "title": "Title",
+            "description": "Desc."
+          }
+        ],
+        "layoutOrder": "text-first"
+      }
+    ]
+  },
+  "socialTrends": {
+    "timestamp": "Spate-Style Dashboard",
+    "platforms": [
+      {
+        "platform": "Instagram",
+        "keywords": [
+          {
+            "term": "#Hashtag",
+            "change": "+12%",
+            "isPositive": true
+          },
+          {
+            "term": "#Tag2",
+            "change": "+28%",
+            "isPositive": true
+          }
+        ]
+      },
+      {
+        "platform": "TikTok",
+        "keywords": [
+          {
+            "term": "#Trend",
+            "change": "Stable",
+            "isPositive": false
+          }
+        ]
+      },
+      {
+        "platform": "Reddit",
+        "keywords": [
+          {
+            "term": "r/Sub",
+            "change": "+62%",
+            "isPositive": true
+          }
+        ]
+      },
+      {
+        "platform": "LinkedIn",
+        "keywords": [
+          {
+            "term": "Topic",
+            "change": "+8%",
+            "isPositive": true
+          }
+        ]
+      }
+    ]
+  },
+  "socialGallery": {
+    "timestamp": "Platform Curation",
+    "images": [
+      {
+        "imageUrl": "https://placeholder.co/400x400",
+        "platform": "Pinterest",
+        "platformIcon": "push_pin",
+        "platformIconColor": "text-red-600"
+      },
+      {
+        "imageUrl": "https://placeholder.co/400x400",
+        "platform": "Instagram",
+        "platformIcon": "camera_alt",
+        "platformIconColor": "text-pink-500"
+      },
+      {
+        "imageUrl": "https://placeholder.co/400x400",
+        "platform": "TikTok",
+        "platformIcon": "play_circle",
+        "platformIconColor": "text-black"
+      }
+    ]
+  },
+  "strategicSoWhat": {
+    "title": "The Strategic 'So What?'",
+    "summary": "Summary of strategic implications.",
+    "takeaways": [
+      {
+        "number": "01",
+        "text": "First strategic recommendation."
+      },
+      {
+        "number": "02",
+        "text": "Second recommendation."
+      },
+      {
+        "number": "03",
+        "text": "Third recommendation."
+      }
+    ],
+    "metadata": {
+      "version": "V2.4 MASTER",
+      "author": "INSIGHTS DEPT.",
+      "status": "CONFIDENTIAL",
+      "nextReview": "DEC 2024"
+    },
+    "lastUpdated": "30 Oct 2024"
+  }
+}

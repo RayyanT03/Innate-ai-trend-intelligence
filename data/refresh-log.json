@@ -1,0 +1,148 @@
+{
+  "lastRunAt": "2026-06-07T22:00:03.874Z",
+  "lastRunStatus": "success",
+  "nextScheduledAt": "2026-06-14T22:00:00.869Z",
+  "timezone": "Europe/London",
+  "sections": {
+    "home/colour-aesthetics": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:08:55.176Z",
+      "newCardsCount": 0,
+      "latencyMs": 140363,
+      "error": null
+    },
+    "home/interior-lifestyle": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:12:16.000Z",
+      "newCardsCount": 2,
+      "latencyMs": 200824,
+      "error": null
+    },
+    "beauty/fragrance": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:39:12.499Z",
+      "newCardsCount": 2,
+      "latencyMs": 213445,
+      "error": null
+    },
+    "home/sustained-themes": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:02:44.381Z",
+      "newCardsCount": 0,
+      "latencyMs": 160507,
+      "error": null
+    },
+    "home/emerging-themes": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:06:34.813Z",
+      "newCardsCount": 0,
+      "latencyMs": 230432,
+      "error": null
+    },
+    "home/fragrance-scent": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:16:46.524Z",
+      "newCardsCount": 1,
+      "latencyMs": 270524,
+      "error": null
+    },
+    "home/vessel-packaging": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:19:06.808Z",
+      "newCardsCount": 2,
+      "latencyMs": 140282,
+      "error": null
+    },
+    "home/consumer-mindset": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:21:37.145Z",
+      "newCardsCount": 1,
+      "latencyMs": 150337,
+      "error": null
+    },
+    "home/retail-intelligence": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:24:17.675Z",
+      "newCardsCount": 1,
+      "latencyMs": 160530,
+      "error": null
+    },
+    "home/trade-shows": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:26:37.966Z",
+      "newCardsCount": 1,
+      "latencyMs": 140291,
+      "error": null
+    },
+    "home/product-trends": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:28:58.246Z",
+      "newCardsCount": 2,
+      "latencyMs": 140280,
+      "error": null
+    },
+    "home/social-cultural": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:31:08.531Z",
+      "newCardsCount": 2,
+      "latencyMs": 130285,
+      "error": null
+    },
+    "beauty/sustained-themes": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:33:28.817Z",
+      "newCardsCount": 0,
+      "latencyMs": 140286,
+      "error": null
+    },
+    "beauty/emerging-themes": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:35:39.054Z",
+      "newCardsCount": 1,
+      "latencyMs": 130236,
+      "error": null
+    },
+    "beauty/ingredients-formulation": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:44:24.488Z",
+      "newCardsCount": 2,
+      "latencyMs": 311989,
+      "error": null
+    },
+    "beauty/packaging-vessel": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:47:15.523Z",
+      "newCardsCount": 1,
+      "latencyMs": 171035,
+      "error": null
+    },
+    "beauty/consumer-mindset": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:51:06.173Z",
+      "newCardsCount": 1,
+      "latencyMs": 230649,
+      "error": null
+    },
+    "beauty/retail-intelligence": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:54:38.287Z",
+      "newCardsCount": 2,
+      "latencyMs": 212114,
+      "error": null
+    },
+    "beauty/product-trends": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T22:57:09.311Z",
+      "newCardsCount": 1,
+      "latencyMs": 151024,
+      "error": null
+    },
+    "beauty/social-cultural": {
+      "status": "success",
+      "lastRefreshedAt": "2026-06-07T23:00:29.868Z",
+      "newCardsCount": 1,
+      "latencyMs": 200557,
+      "error": null
+    }
+  }
+}

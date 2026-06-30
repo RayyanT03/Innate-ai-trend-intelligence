@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "12m_full",
+      "description": "Full 12-month rebuild for article coverage validation.",
+      "mode": "rebuild_full",
+      "window": { "unit": "month", "value": 12 },
+      "target_scope": "primary",
+      "allow_undated": false,
+      "dedupe_existing": false,
+      "playwright_fallback": true,
+      "max_articles": 0,
+      "verify": true,
+      "probe_before_collect": true
+    },
+    {
+      "id": "3m_append",
+      "description": "Append the latest three months for a targeted source set.",
+      "mode": "append",
+      "window": { "unit": "month", "value": 3 },
+      "target_scope": "all_active",
+      "allow_undated": false,
+      "dedupe_existing": true,
+      "playwright_fallback": true,
+      "max_articles": 0,
+      "verify": true,
+      "probe_before_collect": false
+    },
+    {
+      "id": "1m_refresh",
+      "description": "Refresh the latest one month against a fixed reference date.",
+      "mode": "refresh_window",
+      "window": { "unit": "month", "value": 1 },
+      "target_scope": "all_active",
+      "allow_undated": false,
+      "dedupe_existing": false,
+      "playwright_fallback": true,
+      "max_articles": 0,
+      "verify": true,
+      "probe_before_collect": false
+    },
+    {
+      "id": "1w_fast",
+      "description": "Fast one-week append for spot refreshes and client follow-ups.",
+      "mode": "append",
+      "window": { "unit": "day", "value": 7 },
+      "target_scope": "primary",
+      "allow_undated": false,
+      "dedupe_existing": true,
+      "playwright_fallback": true,
+      "max_articles": 0,
+      "verify": false,
+      "probe_before_collect": false
+    }
+  ]
+}

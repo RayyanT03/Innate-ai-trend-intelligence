@@ -1,0 +1,39 @@
+{
+ "generated_at_utc": "2026-06-10T01:29:40.000Z",
+ "summary": {
+  "sources_total": 2,
+  "high_confidence_full_12m": 2,
+  "high_confidence_no_recent_12m": 0,
+  "partial_confidence": 0,
+  "not_article_source": 0,
+  "blocked": 0
+ },
+ "rows": [
+  {
+   "source_name": "Test Source One",
+   "source_slug": "test-source-one",
+   "collection_tier": "can_collect_now",
+   "coverage_assessment": "high_confidence_full_12m",
+   "source_mode": "editorial",
+   "next_action": "monitor",
+   "recent_articles_12m": 500,
+   "last_run_id": "2026-03-10T04-23-36-079Z",
+   "last_run_completed_at_utc": "2026-03-10T04:30:00.000Z",
+   "last_run_successful_articles": 45,
+   "last_run_candidate_urls_found": 76
+  },
+  {
+   "source_name": "Test Source Two",
+   "source_slug": "test-source-two",
+   "collection_tier": "can_collect_now",
+   "coverage_assessment": "high_confidence_full_12m",
+   "source_mode": "editorial",
+   "next_action": "monitor",
+   "recent_articles_12m": 100,
+   "last_run_id": "2026-06-09T20-00-00-000Z",
+   "last_run_completed_at_utc": "2026-06-09T20:00:00.000Z",
+   "last_run_successful_articles": 7,
+   "last_run_candidate_urls_found": 9
+  }
+ ]
+}

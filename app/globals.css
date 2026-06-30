@@ -1,0 +1,223 @@
+@import "tailwindcss" source(none);
+
+/* Explicitly scope Tailwind scanning to UI code for stable dev/build performance. */
+@source "./";
+@source "../components";
+
+/* ============================================
+   Innate AI Design Tokens (Tailwind v4 @theme)
+   ============================================ */
+/* Colors use @theme (not inline) so they can be overridden per-page via CSS cascade */
+@theme {
+  --color-primary: #0a2e1f;
+  --color-primary-forest: #2D4B37;
+  --color-cream: #fdfbf7;
+  --color-cream-light: #F9F8F3;
+  --color-accent-mint: #C5D8C1;
+  --color-clay: #b87352;
+  --color-ochre: #d4a373;
+  --color-forest: #2d4c3e;
+  --color-slate-green: #4a5d51;
+}
+
+/* Fonts and aspect ratios use @theme inline for build-time inlining */
+@theme inline {
+  --font-display: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+  --font-hand: "Dancing Script", cursive;
+  --font-vogue: "Playfair Display", serif;
+  --font-bazaar: "Inter", sans-serif;
+  --aspect-ratio-card: 4 / 4.5;
+}
+
+/* ============================================
+   Page-Scoped Theme Overrides
+   ============================================ */
+[data-theme="deep-dive-home"] {
+  --color-cream: #f9f7f2;
+}
+
+[data-theme="beauty"] {
+  --color-primary: #2D4B37;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+@layer base {
+  body {
+    @apply bg-cream text-gray-900 font-body antialiased;
+  }
+}
+
+/* ============================================
+   Material Symbols
+   ============================================ */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+}
+
+/* ============================================
+   Custom Utility Classes
+   ============================================ */
+@utility trend-card-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -10px rgba(10, 46, 31, 0.12);
+  }
+}
+
+@utility standard-aspect {
+  aspect-ratio: 4 / 4.5;
+}
+
+/* Staggered entrance for the What's New notifications feed. */
+@keyframes notifRise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility notif-rise {
+  animation: notifRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notif-rise {
+    animation: none;
+  }
+}
+
+@utility module-container {
+  @apply relative bg-white border border-gray-100 transition-all hover:shadow-md;
+}
+
+@utility edit-btn {
+  @apply absolute top-4 right-4 text-gray-400 hover:text-primary transition-colors cursor-pointer z-10 flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider;
+}
+
+@utility timestamp {
+  @apply absolute bottom-2 right-4 text-[9px] uppercase tracking-[0.2em] text-gray-400 font-bold;
+}
+
+@utility nutrition-label {
+  border: 2px solid black;
+  padding: 12px;
+  font-family: var(--font-body);
+  line-height: 1.2;
+  background: white;
+
+  & h2 {
+    font-weight: 900;
+    font-size: 2.25rem;
+    border-bottom: 12px solid black;
+    margin-bottom: 4px;
+    letter-spacing: -0.05em;
+  }
+}
+
+@utility journal-entry {
+  @apply border border-gray-200 p-8 space-y-4 bg-white;
+}
+
+@utility platform-tag {
+  @apply absolute top-3 left-3 bg-white/90 backdrop-blur-sm px-2 py-1 flex items-center gap-1.5 rounded-sm shadow-sm z-10;
+}
+
+@utility thick-border {
+  border-bottom: 12px solid black;
+}
+
+@utility clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  /* Prevent italic glyph overhang from appearing clipped on the right edge */
+  padding-right: 0.08em;
+}
+
+@utility clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@utility medium-border {
+  border-bottom: 4px solid black;
+}
+
+@utility thin-border {
+  border-bottom: 1px solid black;
+}
+
+@utility section-header {
+  @apply flex justify-between items-end border-b border-black/10 pb-4 mb-12;
+}
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ============================================
+   Hub Search animations
+   ============================================ */
+@keyframes search-sheet-in {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(0); }
+}
+@keyframes search-backdrop-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes search-dots-pulse {
+  0%, 80%, 100% { opacity: 0.2; }
+  40%           { opacity: 1; }
+}
+.search-sheet-enter { animation: search-sheet-in 220ms cubic-bezier(0.16, 1, 0.3, 1); }
+.search-backdrop-enter { animation: search-backdrop-in 180ms ease-out; }
+.search-dots > span {
+  animation: search-dots-pulse 1.4s infinite;
+  display: inline-block;
+}
+.search-dots > span:nth-child(2) { animation-delay: 0.2s; }
+.search-dots > span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes search-scan {
+  0%   { transform: translateX(-100%); opacity: 0; }
+  20%  { opacity: 0.7; }
+  80%  { opacity: 0.7; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+.search-scan {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  width: 120px;
+  height: 1px;
+  margin: 16px auto 0;
+  background: rgb(10 46 31 / 0.06);
+}
+.search-scan::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-clay),
+    transparent
+  );
+  animation: search-scan 1.6s ease-in-out infinite;
+}

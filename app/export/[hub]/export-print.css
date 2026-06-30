@@ -1,0 +1,99 @@
+/* ============================================================
+   Hub export — shared screen + print stylesheet
+   Used by app/export/[hub]/page.tsx. The same markup renders as
+   a stack of "paper" sheets on screen and as paginated pages in
+   print (browser native print-to-PDF). No server headless browser.
+   ============================================================ */
+
+/* A4 page geometry. Uniform 14mm margin on every physical page so
+   content that flows across pages keeps consistent margins; the cover
+   uses a named page with zero margin for a full-bleed look. */
+@page {
+  size: A4;
+  margin: 14mm;
+}
+@page cover {
+  margin: 0;
+}
+
+.export-root {
+  --paper: var(--color-cream, #fdfbf7);
+  --ink: #1a1a1a;
+  --forest: var(--export-forest, #0a2e1f);
+  --clay: #b87352;
+  --ochre: #d4a373;
+  background: #e7e2d8;
+  min-height: 100vh;
+  padding: 56px 16px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  color: var(--ink);
+}
+
+.export-doc {
+  width: 210mm;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--paper);
+  box-shadow: 0 40px 90px -40px rgba(10, 46, 31, 0.5);
+}
+
+/* A flowing page block. On screen it gets generous padding to read as a
+   sheet; in print, per-page margins come from @page so padding collapses. */
+.export-page {
+  padding: 20mm 18mm;
+  box-sizing: border-box;
+}
+.export-page + .export-page {
+  border-top: 1px dashed rgba(10, 46, 31, 0.14);
+}
+.export-page--cover {
+  page: cover;
+  padding: 0;
+  min-height: 297mm;
+}
+
+/* Pagination control */
+.export-break-before {
+  break-before: page;
+}
+.export-card {
+  break-inside: avoid;
+}
+.export-section-head {
+  break-after: avoid;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+  .export-root {
+    background: #fff;
+    padding: 0;
+  }
+  .export-doc {
+    width: auto;
+    max-width: none;
+    box-shadow: none;
+  }
+  .export-page {
+    padding: 0;
+  }
+  .export-page + .export-page {
+    border-top: none;
+  }
+  .export-page--cover {
+    min-height: 297mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  /* Force brand backgrounds/imagery to actually render in print. */
+  .export-cover,
+  .export-cover *,
+  [data-print-bg] {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

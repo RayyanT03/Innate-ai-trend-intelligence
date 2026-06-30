@@ -1,0 +1,91 @@
+{
+  "agencies": [
+    "Coveteur",
+    "Playbook of Beauty",
+    "Scentmate",
+    "Who What Wear",
+    "Woke Waves",
+    "Dazed Digital"
+  ],
+  "online": [
+    "Mintel",
+    "Pinterest Predicts",
+    "The Dieline",
+    "Pantone"
+  ],
+  "magazines": [
+    "Sunday Times Style Magazine",
+    "Stylist",
+    "Vogue Living",
+    "Elle Decoration",
+    "Marie Claire Maison"
+  ],
+  "beautyBrands": [
+    "Selfridges",
+    "Space NK",
+    "Beauty Bay",
+    "Cult Beauty",
+    "Sephora UK",
+    "Diptyque",
+    "Cowshed",
+    "Jo Malone",
+    "Loewe",
+    "Fenty Beauty",
+    "Phlur",
+    "Byredo",
+    "e.l.f. Cosmetics",
+    "Urban Apothecary",
+    "Ouai",
+    "Violette FR",
+    "Necessaire",
+    "Saltair",
+    "L:A Bruket",
+    "Grown Alchemist",
+    "Norfolk Natural Living",
+    "Earl of East",
+    "Wildsmith",
+    "NYX",
+    "Refy",
+    "Meraki",
+    "Boy Smells",
+    "Ajen",
+    "Aery",
+    "Aesop",
+    "Saie Beauty",
+    "Huxley",
+    "Kosas",
+    "Power House",
+    "Glossier",
+    "Lush",
+    "Bamford",
+    "Le Labo",
+    "Massimo Dutti",
+    "Ilia",
+    "Kit.sch",
+    "Ffern",
+    "Vyrao",
+    "Rare Beauty",
+    "& Other Stories",
+    "Perfumer H",
+    "Rowse"
+  ],
+  "homeBrands": [
+    "Floral Street",
+    "Flamingo Estate",
+    "Homecourt",
+    "Salt & Stone",
+    "&HALT"
+  ],
+  "tradeShows": [
+    "Cosmoprof",
+    "Luxe Pack",
+    "Maison & Objet"
+  ],
+  "social": [
+    "Instagram",
+    "TikTok",
+    "Pinterest",
+    "Spate",
+    "Reddit"
+  ]
+}

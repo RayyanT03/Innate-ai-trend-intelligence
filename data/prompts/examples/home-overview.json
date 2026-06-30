@@ -1,0 +1,34 @@
+{
+  "sections": [
+    {
+      "id": "sustained",
+    "title": "Sustained Trends",
+    "subtitle": "Core market drivers (3-5 years) \u2022 6 Key Themes",
+    "variant": "default",
+    "trends": [
+      {
+        "title": "Biophilic Design",
+        "description": "Integrating lush indoor foliage to boost mental wellness and air quality through texture and scent.",
+        "source": "WGSN",
+        "imageUrl": "https://placeholder.co/600x400",
+        "imageAlt": "Biophilic Design - Lush Indoor Plants",
+        "slug": "biophilic-design",
+        "whyItMatters": "Natural/botanical is the largest growth segment in home fragrance, directly applicable to candle and diffuser ranges.",
+        "retailerLens": [
+          {"retailer": "Zara Home", "angle": "Premium botanical collection storytelling through tactile materials and scent layering."},
+          {"retailer": "Anthropologie", "angle": "Artisan-led bundles and elevated gifting narratives around nature-inspired rituals."},
+          {"retailer": "West Elm", "angle": "Modern-organic home fragrance edits positioned as design-led wellness upgrades."}
+        ],
+        "horizon": "3-5 years",
+        "confidence": "High",
+        "proofSummary": [
+          {"type": "Report/editorial proof", "claim": "WGSN identifies biophilic design as a macro driver through 2028.", "source": "WGSN Future Consumer 2026", "timestamp": "Jan 2026"},
+          {"type": "Retail range proof", "claim": "Zara Home launched 12-piece botanical collection for SS26.", "source": "Zara Home SS26 Range", "timestamp": "Feb 2026"}
+        ],
+        "notesForDeepDive": "Investigate specific fragrance notes trending (eucalyptus, moss, fern). Compare competitor merchandising at Zara Home, Anthropologie, and West Elm.",
+        "rankWithinCategory": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "slug": "biophilic-design",
+  "category": "Sustained Trend Analysis",
+  "trendLabel": "Sustained Trend Analysis",
+  "title": "Biophilic Design",
+  "heroImageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC1SQassNSIwF22vuP7tibKaiNs6ow3z9loS97e1TQs4Bc09A0awPye7FupblVkC1B8AE4e45uP2TnwhV7bUh1LxCmytLFILRcwDsAcMGHzsyXfVkTsX-McIfKqxzSClsTUv2GFZCD_NCdb-GLVSjYmPBOg8-1IuGogtJdpZhpiX_IfQf5Qj6nhLD4Sqpzv9oYaDWKF3BA7lV37JqJeKjidhOyVfDkBccyQT6aqO-EFA3QTjsSgvLrUSyfkOaX_U85_kNO4lhepaqcw",
+  "heroSubtitle": "A fundamental shift from 'bringing the outside in' to architectures that blur the boundary between human habitat and the natural world, prioritizing neurological restoration.",
+  "lastUpdated": "30 Oct 2024",
+  "proofPoints": [
+    {
+      "source": "WGSN",
+      "sourceType": "text",
+      "quote": "The evolution of Biophilia moves beyond aesthetic greenery into 'Olfactive Wellness' as a core structural component of luxury residential builds.",
+      "citation": "Report: Future of Home 2025"
+    },
+    {
+      "source": "MINTEL",
+      "sourceType": "text",
+      "quote": "Consumer demand for 'Primitive Textures' has seen a 40% uptick in the premium candle sector, favoring raw stone and mycelium packaging.",
+      "citation": "Lifestyles Insight 2024"
+    },
+    {
+      "source": "Architectural Digest PRO",
+      "sourceType": "icon",
+      "sourceIcon": "analytics",
+      "quote": "Post-pandemic 'Green Deserts' are being replaced by high-diversity indoor ecosystems requiring specialized humidity-scent integration.",
+      "citation": "Architectural Digest PRO Analysis"
+    }
+  ],
+  "marketDynamics": {
+    "timestamp": "Real-time Data Stream",
+    "metrics": [
+      {
+        "label": "Google Trends",
+        "value": "+85%",
+        "description": "Interest in 'Indoor Forest' ecosystems",
+        "variant": "dark",
+        "chartType": "progress",
+        "progressWidth": "75%"
+      },
+      {
+        "label": "Social Volume",
+        "value": "1.2M",
+        "description": "Monthly mentions of 'Soft Minimalism'",
+        "variant": "light",
+        "chartType": "line-up",
+        "svgPath": "M0 35 Q 25 35, 40 20 T 80 5 T 100 15"
+      },
+      {
+        "label": "Retail Growth",
+        "value": "3.4x",
+        "description": "Return on investment for green spaces",
+        "variant": "light",
+        "chartType": "line-zigzag",
+        "svgPath": "M0 35 L 20 25 L 40 30 L 60 15 L 80 18 L 100 5"
+      },
+      {
+        "label": "Gen Z Search",
+        "value": "64%",
+        "description": "Growth in 'Sustainable Living' tags",
+        "variant": "light",
+        "chartType": "progress-colored",
+        "progressWidth": "64%",
+        "progressColor": "var(--forest)"
+      }
+    ]
+  },
+  "palette": {
+    "timestamp": "Spring/Summer 2025 Forecast",
+    "colors": [
+      {
+        "name": "FOREST MIST",
+        "code": "19-0323 TCX",
+        "hex": "#2d4c3e",
+        "cssVar": "--forest"
+      },
+      {
+        "name": "SUN-DRIED CLAY",
+        "code": "17-1524 TCX",
+        "hex": "#b87352",
+        "cssVar": "--clay"
+      },
+      {
+        "name": "WILD OCHRE",
+        "code": "16-1144 TCX",
+        "hex": "#d4a373",
+        "cssVar": "--ochre"
+      },
+      {
+        "name": "MOSS SLATE",
+        "code": "18-0220 TCX",
+        "hex": "#4a5d51",
+        "cssVar": "--slate-green"
+      }
+    ]
+  },
+  "fragranceTrends": {
+    "timestamp": "Master Perfumer Notes",
+    "columns": [
+      {
+        "category": "Home Fragrance",
+        "items": [
+          {
+            "name": "Petrichor & Wet Earth",
+            "description": "Geosmin molecules paired with damp terracotta accords.",
+            "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcxOt398kbNKSBqNeUP_4SBNU3xQ3_6y9hLoCcAuhDIA7vSHSp0joyiJryBmqahyLVORe16DITBrowwh4dRcZMvAajwzBatNJXFojWYqgLvCjgA1-FA5E_htCO6TYxeryteEL-7AheRP5kTLH7NERe7BI9Y38PKCdeAMsaT-WXONl_Py-445HfBLar05hgTohmVFSYOrewXMOjvDM4g1O7DDJwDsSnlAs0lh4Ox4poTzgEb4z_bFZ5sQXRvvonJ2Kr37stfNWm-AXj"
+          },
+          {
+            "name": "Raw Cedarwood",
+            "description": "Unprocessed, resinous wood scents for mental clarity.",
+            "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB1W5duyRSEsNh0KSOJBbelrfohEIn9URMTWfTDeVe6UbjSDAVYhCEwHXSPWnMb3vHsqLvRXyRkOYhM-ymvf8sm7ZvA3aA16dSUGbqHzH2Y4RvjYgQFdyfcFJxcF320l6sQb-jwqy3o4Mb9Md2JjGLL-N_OmEphHKz3v2h8HrQ192uxJHvMd3XcEUiJ_Z-R2bBHvnIzTdoYxf-EUCPetJ7HioF7EX39DdNdTKDjJ_hB9QpCk8L6fV1PyMy484uhrvlqA705P6FlpDbY"
+          }
+        ]
+      },
+      {
+        "category": "Fine Fragrance",
+        "items": [
+          {
+            "name": "Wild Fern & Sap",
+            "description": "Hyper-green, vegetal notes exploring 'Botanical Realism'.",
+            "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAIRHRyCNLs61HFjBBONHXGom2wfn9KsUEqP2dDj7Bs_otz2I8v0WiEiSJVvNqXaxqZqRd3KG_Ec54TtrkbtEPE00xzcb-AMYGkp3SOJvXcYTZhX1fbDsNMGj1pNH_uxw6gIjsZwtX4J7Zb1CxxHv69HHFQLl_i-vnH9pXLic2utdBQ4Hkh-LV48fikl_Tk3i-EwInBVuOJ7oiDuwbSDBtRpP4iqdfpPYTuZIR2R7lOoQjyTnrOF3HbpkMTPiWKi0HLPyFe9LpssB-9"
+          },
+          {
+            "name": "Cold Stone Mist",
+            "description": "Atmospheric accords mimicking waterfall vapor.",
+            "imagePlaceholder": "Mineral"
+          }
+        ]
+      }
+    ]
+  },
+  "designSignals": {
+    "timestamp": "Industrial Design Audit",
+    "signals": [
+      {
+        "title": "Sustainable Mediums",
+        "description": "Structural integrity via recycled glass with organic, variable translucency.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD9RW3nu9acNaSel8z1sL83k8htPl3fs7bJMyiTTvrA7mpS1sjg6Kk4ZBtrf0xdUMyRzxBdEIJ4TK8EQD8S9557BcVl_gxGzOtf-bUlCCOL68DxqCewhU1E-wzliNwZtbuSj2JdS5aZCProEqxu9pDGsvIG24_sZBdHz_fBRnQfouvTf7cH8mtGj_bZyRXopZdUSSBz4T-fSJvQ3cUitOfWRk6A78rMpdB59lGLD_ZV7tCdQX-q2q_cZhNhxllLMBI3gq7LvjTz_Fw6",
+        "staggered": false
+      },
+      {
+        "title": "Organic Pebbles",
+        "description": "Softened ergonomics mimicking water-eroded shapes for ergonomic comfort.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnf1VOWKJqlHSip3ZlGdWIIIuReDAFTPIs_WJIxDmSVw_DPOOrzhodGQvJpBjyqMntxT73tT2HYhoJnN_vPGtllXn9QE8LvISb55vBxohNAjZ34TXE0SWW8O97xcMhd8pNOqFm0crpVjxs-f3zNwAEODjZQo-ky4rSH7bepCc1e5uMfhb0DcK5XuzFdLAV5VdkHpiUDLZpJsuvU5k-QwqB6_puemiH09g_onvDGNC2cEHSZkymzoqpsapCdrEqI1uzDoETQzvkFVWU",
+        "staggered": true
+      },
+      {
+        "title": "Biological Circularity",
+        "description": "Mycelium-based packaging providing shock absorption and carbon negativity.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBISKlQK1SYiKkkUGPwTNMZ5B1Xwj0iJHokaidc4PPEgpRSDBcqzuv0GdmO1CZ659GVya-tmzqI3wwTDcCCF4ky1VPae4STzFhRBf27TEarPhAtQSsIQzZd6RUsx0GViMNII7XIS2heEmPiBDZAIK1kCkSVPwW0Z992QTrZcJeXfOA-Y7aG1DdHN_vR9f6yuWjUVGRAHXlMaAh3Zl4_X9onppPz6ISx27EAfDa16HhKb33Pz0hVlOzzK4pgisu4z53Q1G9LQGCPIwof",
+        "staggered": false
+      },
+      {
+        "title": "Tactile Materiality",
+        "description": "Raw ceramics with intentionally unrefined haptic surfaces for sensory grounding.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnXNAU_d70WED-IEgBKCqx0cCj9N3te0-5sZ2MH__BQprpcflRU3bzxPRikuEmR3jC5aWFYXnO8qo7490ph9d7Hsb6bxVsz9XOWEMoawrlc412tpOaDVZBtvCnCKh-qcGnp6jNc8pZUepy8yy9Dqs4tCKB6w-EtJeyVWumbBnTtVh9dgLzaua_oikfUrIVq6T370xS0QGo_SG_pboLoIoIeL_97KNkUlyQ8C-AQn1dcYUfKjq2z0EiSey_Bq0AvGp8t1uyBgbm-cCO",
+        "staggered": true
+      }
+    ]
+  },
+  "lifestyle": {
+    "timestamp": "Editorial Pulse: Fall 2024",
+    "items": [
+      {
+        "source": "Living Etc",
+        "title": "The Arboretum Effect",
+        "quote": "The modern sanctuary is no longer about minimal white boxes, but complex, textured ecosystems that breathe with the inhabitant.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAiKPd30FjbUAuWWplM8yGERS30X1dK82_f6mgVKpYF2tSq84DOoZHxcMiAq2sO1kmgn5MIXwRNbxuzF5uJNi6nrPx-mifdwBI5nc2soxFTxizV0-3ZNJReei-dCoRj2tIZCwJfmnKj3Kuq96mEBLvF9D4JY_1cviPcmJYiNPL4iH2xf8VjtIitlTR6joKJu1FqLP6fZH03JwyuE6QvU3mF-bXmkF_lnPX9E0MvfpiXouoQ8RQocLCs1QAq9dG2bnyLFs0f-gX_oCl3",
+        "staggerClass": ""
+      },
+      {
+        "source": "Elle Decor",
+        "title": "Primal Luxe",
+        "quote": "We are seeing a massive shift toward raw, unpolished stone and oversized flora as the primary luxury signifiers in Parisian lofts.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlqvfOPAlsREVrIfCvQxxakGQrN7aIhyK-gr5aQo6P3vreOjr_Qv4J8JSBy3x80C0IpGRT10z8b78K47b9TZLweLwodXzfLe3dpWXoL5JTAFNovTXHsyaxJZqt-DfyQkS51dwg_2QBB60R1gSImz5i-UDatjjwZLshhSyurqXluZZbcohjKkUuyYNhE29IdrHyK35E-B12wjnHgVQg88a1n_UecN_cJBecXbjvclIjoIvHnFaIijrtgq-LhMJeJ1BI9BmfVFzu-lqx",
+        "staggerClass": "md:pt-12"
+      },
+      {
+        "source": "Architectural Digest",
+        "title": "Structural Greenery",
+        "quote": "Integration of scent-mapped living walls is now a priority for developers focusing on high-net-worth wellness.",
+        "staggerClass": "md:pt-24",
+        "isCard": true,
+        "ctaText": "View Full Digest"
+      }
+    ]
+  },
+  "newsMedia": {
+    "timestamp": "Media Scan Week 43",
+    "items": [
+      {
+        "source": "VOGUE BUSINESS",
+        "quote": "Biophilic design is the new 'Quiet Luxury' for the home, emphasizing longevity over novelty.",
+        "linkText": "Read Article"
+      },
+      {
+        "source": "HOUSE & GARDEN",
+        "quote": "The move toward 'primitive habitats' in city apartments is reshaping the kitchen and bath sectors.",
+        "linkText": "Read Article"
+      },
+      {
+        "source": "CULTURAL CALLOUT",
+        "isCallout": true,
+        "calloutTitle": "'The White Lotus' Effect",
+        "calloutDescription": "High-aesthetic jungle interiors in media driving tourism and residential demand."
+      }
+    ]
+  },
+  "retailerObservations": {
+    "timestamp": "Store Visit Audit: London/Paris",
+    "items": [
+      {
+        "retailer": "Zara Home",
+        "type": "Flagship Observation",
+        "observation": "Visual focus on unglazed stoneware and linen textiles in deep botanical hues.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCkLVyHLSwyCCGYdJgyPnOdI9xcVA1UsSZMbuJPCgUADyQCa7v-AH563rcSu1l8Ez31rVmArmUaYnmB2wBfxmQeFdUAyAE2ub2eWivJZsk4kKeS3I8idNa1meo2_8Uh7gKZEGY84XSEzJs8DuVV8OCK7OeTTxz7-DFL3bkdo82w-aLHPV51kveByBx2thgdPKdFmMrHT7GQ3tN3u39vdV9gzh10hIhyjoALe4rXFQ3sDkS8ARGBaP_6iOClighScE8_3rILXh7s3FQU"
+      },
+      {
+        "retailer": "Anthropologie",
+        "type": "E-comm Analysis",
+        "observation": "Expansion of the 'Garden Shop' to include high-end lifestyle fragrance and wellness.",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuC_G8PFzREGYkSlSoQTIsYHFmW-9kov9jBn-FC_LZF_k9kTbNmDW8S_GaoOad8THWEZ0hJeBZ-q12mzxHOLd6RDqeALEvij2JrSqFKTj6_bfJECyXlswo0ZwKtoF1Q2otEgf5lM5OZ0O8Ol3J5DMiZIqqyOE6ji8TVKK3l84RpghJQdMoGUSFsKJNvuEAjSYxYIKy6jJAe2xWDeEBkMlXsL5iWIjmA9qwRer0wI7fhfWZ7C4_MvoW2AFTSDNU6m6-VHhjrkr_51-5KQ"
+      }
+    ]
+  },
+  "tradeShows": {
+    "timestamp": "Field Report: European Circuit 2024",
+    "shows": [
+      {
+        "location": "On-Site: Paris",
+        "name": "Maison & Objet",
+        "images": [
+          "https://lh3.googleusercontent.com/aida-public/AB6AXuD9RW3nu9acNaSel8z1sL83k8htPl3fs7bJMyiTTvrA7mpS1sjg6Kk4ZBtrf0xdUMyRzxBdEIJ4TK8EQD8S9557BcVl_gxGzOtf-bUlCCOL68DxqCewhU1E-wzliNwZtbuSj2JdS5aZCProEqxu9pDGsvIG24_sZBdHz_fBRnQfouvTf7cH8mtGj_bZyRXopZdUSSBz4T-fSJvQ3cUitOfWRk6A78rMpdB59lGLD_ZV7tCdQX-q2q_cZhNhxllLMBI3gq7LvjTz_Fw6",
+          "https://lh3.googleusercontent.com/aida-public/AB6AXuAnf1VOWKJqlHSip3ZlGdWIIIuReDAFTPIs_WJIxDmSVw_DPOOrzhodGQvJpBjyqMntxT73tT2HYhoJnN_vPGtllXn9QE8LvISb55vBxohNAjZ34TXE0SWW8O97xcMhd8pNOqFm0crpVjxs-f3zNwAEODjZQo-ky4rSH7bepCc1e5uMfhb0DcK5XuzFdLAV5VdkHpiUDLZpJsuvU5k-QwqB6_puemiH09g_onvDGNC2cEHSZkymzoqpsapCdrEqI1uzDoETQzvkFVWU"
+        ],
+        "insights": [
+          {
+            "number": "01",
+            "title": "Advanced Mycelium",
+            "description": "Transition from experimental to commercial; mycelium panels are being adopted for luxury retail acoustic solutions."
+          },
+          {
+            "number": "02",
+            "title": "Aquascaping Integration",
+            "description": "Hydroponic systems combined with olfactive diffusion units for holistic air purification."
+          }
+        ],
+        "layoutOrder": "images-first"
+      },
+      {
+        "location": "On-Site: Frankfurt",
+        "name": "Ambiente Frankfurt",
+        "images": [
+          "https://lh3.googleusercontent.com/aida-public/AB6AXuBISKlQK1SYiKkkUGPwTNMZ5B1Xwj0iJHokaidc4PPEgpRSDBcqzuv0GdmO1CZ659GVya-tmzqI3wwTDcCCF4ky1VPae4STzFhRBf27TEarPhAtQSsIQzZd6RUsx0GViMNII7XIS2heEmPiBDZAIK1kCkSVPwW0Z992QTrZcJeXfOA-Y7aG1DdHN_vR9f6yuWjUVGRAHXlMaAh3Zl4_X9onppPz6ISx27EAfDa16HhKb33Pz0hVlOzzK4pgisu4z53Q1G9LQGCPIwof",
+          "https://lh3.googleusercontent.com/aida-public/AB6AXuDnXNAU_d70WED-IEgBKCqx0cCj9N3te0-5sZ2MH__BQprpcflRU3bzxPRikuEmR3jC5aWFYXnO8qo7490ph9d7Hsb6bxVsz9XOWEMoawrlc412tpOaDVZBtvCnCKh-qcGnp6jNc8pZUepy8yy9Dqs4tCKB6w-EtJeyVWumbBnTtVh9dgLzaua_oikfUrIVq6T370xS0QGo_SG_pboLoIoIeL_97KNkUlyQ8C-AQn1dcYUfKjq2z0EiSey_Bq0AvGp8t1uyBgbm-cCO"
+        ],
+        "insights": [
+          {
+            "number": "03",
+            "title": "Hyper-Local Sourcing",
+            "description": "Home accessories produced with 'Site-Specific' raw materials\u2014clays and woods harvested from within a 100km radius."
+          },
+          {
+            "number": "04",
+            "title": "Mineral Texturizing",
+            "description": "A surge in volcanic stone and sand-casted metal for small home appliances, emphasizing durability and primal aesthetics."
+          }
+        ],
+        "layoutOrder": "text-first"
+      }
+    ]
+  },
+  "socialTrends": {
+    "timestamp": "Spate-Style Dashboard",
+    "platforms": [
+      {
+        "platform": "Instagram",
+        "keywords": [
+          {
+            "term": "#Earthcore",
+            "change": "+12%",
+            "isPositive": true
+          },
+          {
+            "term": "#BotanicalHome",
+            "change": "+28%",
+            "isPositive": true
+          }
+        ]
+      },
+      {
+        "platform": "TikTok",
+        "keywords": [
+          {
+            "term": "#PlantParent",
+            "change": "Stable",
+            "isPositive": false
+          },
+          {
+            "term": "#MushroomCore",
+            "change": "+45%",
+            "isPositive": true
+          }
+        ]
+      },
+      {
+        "platform": "Reddit",
+        "keywords": [
+          {
+            "term": "r/Biophilia",
+            "change": "+62%",
+            "isPositive": true
+          },
+          {
+            "term": "r/IndoorGarden",
+            "change": "+15%",
+            "isPositive": true
+          }
+        ]
+      },
+      {
+        "platform": "LinkedIn",
+        "keywords": [
+          {
+            "term": "Office Wellness",
+            "change": "+8%",
+            "isPositive": true
+          },
+          {
+            "term": "Green Building",
+            "change": "+22%",
+            "isPositive": true
+          }
+        ]
+      }
+    ]
+  },
+  "socialGallery": {
+    "timestamp": "Platform Curation",
+    "images": [
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAlqvfOPAlsREVrIfCvQxxakGQrN7aIhyK-gr5aQo6P3vreOjr_Qv4J8JSBy3x80C0IpGRT10z8b78K47b9TZLweLwodXzfLe3dpWXoL5JTAFNovTXHsyaxJZqt-DfyQkS51dwg_2QBB60R1gSImz5i-UDatjjwZLshhSyurqXluZZbcohjKkUuyYNhE29IdrHyK35E-B12wjnHgVQg88a1n_UecN_cJBecXbjvclIjoIvHnFaIijrtgq-LhMJeJ1BI9BmfVFzu-lqx",
+        "platform": "Pinterest",
+        "platformIcon": "push_pin",
+        "platformIconColor": "text-red-600"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA2_14k9kTwZMqoaGtQ0_mzZqGKLiylw-wjcwn46VhQUWleZAB_YqLdWUGcNaiDg5Qwy6r6xlQtPVQT1E8WM2DGO9wSW1KLogJLyfl_0mSn99sV-dt20fPqW-ZKUFBDIyn0yOJ5zBS1Tpspz3K_TLcDdtHtg22_c5sD1AXKtmLfiAQBcwwjtMruNoDm3OgLHbUo6uRvto1ZInSwnvoDxsJlbtmUkpb31U-hwow2w7sT9Xlt0gJEgd3FQ3GLHqaIrLqHDd03BwRTqVhl",
+        "platform": "Instagram",
+        "platformIcon": "camera_alt",
+        "platformIconColor": "text-pink-500"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAHqzpVOiQoN9AwoAbJBdYlmxFGR2-bNVJ2dMg-VE1t-CAcoLELoNBVC2-EhXoqaDygMdOXHdZGiv1QbLg2nhhCSH0d1nxMQc4YLkb2tAFPXkX7D88UIEvGxV3tmFevo0LR7K0zO_NZT2ANEcpZBK_zbOoi_F7Lc6wK4YObe4qlOunGh_Bd3eiXrEwNj000woE6jnlgs0xqemkpl8-tkdVMGjMse41pzIy3cJplzBYBk6x--XaHL7W9gdnaqZkC2Q-xqIGSThxkQ9AF",
+        "platform": "TikTok",
+        "platformIcon": "play_circle",
+        "platformIconColor": "text-black"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCcxOt398kbNKSBqNeUP_4SBNU3xQ3_6y9hLoCcAuhDIA7vSHSp0joyiJryBmqahyLVORe16DITBrowwh4dRcZMvAajwzBatNJXFojWYqgLvCjgA1-FA5E_htCO6TYxeryteEL-7AheRP5kTLH7NERe7BI9Y38PKCdeAMsaT-WXONl_Py-445HfBLar05hgTohmVFSYOrewXMOjvDM4g1O7DDJwDsSnlAs0lh4Ox4poTzgEb4z_bFZ5sQXRvvonJ2Kr37stfNWm-AXj",
+        "platform": "Pinterest",
+        "platformIcon": "push_pin",
+        "platformIconColor": "text-red-600"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB36rv7drhxGGvD1CTDpFyLgebbH-SyO0LzCfP4jSgFqeajwd0XWtDAThdQoUPh-kUxzO13vC11iaX5nK9cnTeQmh_tPEYfc9nPvcYVyFdKmP6UTXkk81iANiqr7yrbzQZzFeSzlkt7OVqoZoRkenJ1JeEqKPlVNVXInoyp08tCTawrRcc8-YzKc0_-IU6KMVsLhjs4cniDnwWfVn7YD3tCy6xxs8t0lnxhkI_7RTLNR0XChMM7er0AZ85bZJzTQrBds-2eWAr1s8-m",
+        "platform": "Instagram",
+        "platformIcon": "camera_alt",
+        "platformIconColor": "text-pink-500"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2DuX2HBkarTUYHM8FVh06HS-BuVEKQH7gld9HtT7n6eqrUCNSuVFf7iJiVTj7vBWkgs5MyMtYoUHF2CdXlPDVoxjmtCpfd4wLJWySoTMp7oyXBXL6Q8zIcpNhjt9KhZMAatfD8_SyxCyVA5VpbybrYliek5X5z_dX5uE-nzhvfxApfLWAPDhZ7trMNDqW3EkFMbC33FXfBORxzSsV7mtuLVw595XwRmbUQbWmNYVooGWZs2l3qGwOgn_YpTw-B73jZH25u81qX9i9",
+        "platform": "TikTok",
+        "platformIcon": "play_circle",
+        "platformIconColor": "text-black"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDelMddDy6c0X581wM8WaduVCdqdGHxatBCMqerwDBrx5z6scD7e2MQSsSGWJKzktCxWxOD22uzxOW-uETMQoPdkfXJTiR4JGFxH4JJZaIdaLvisYKti5U-B4yzBGfZwTBCyV-yJJOaZlAJ8OIK9vReada7zcjPvQe8hZV1cQ7bcyUgrSGZqREPgG7-xiW2Wl_bHXkl7xbHZurSytBabjrAZSQ__L1Xy4l_mgsg7C_6OMGyq4WjFXmIDnSyQ77iY0ERh3XLQq32aKTu",
+        "platform": "Instagram",
+        "platformIcon": "camera_alt",
+        "platformIconColor": "text-pink-500"
+      },
+      {
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAiKPd30FjbUAuWWplM8yGERS30X1dK82_f6mgVKpYF2tSq84DOoZHxcMiAq2sO1kmgn5MIXwRNbxuzF5uJNi6nrPx-mifdwBI5nc2soxFTxizV0-3ZNJReei-dCoRj2tIZCwJfmnKj3Kuq96mEBLvF9D4JY_1cviPcmJYiNPL4iH2xf8VjtIitlTR6joKJu1FqLP6fZH03JwyuE6QvU3mF-bXmkF_lnPX9E0MvfpiXouoQ8RQocLCs1QAq9dG2bnyLFs0f-gX_oCl3",
+        "platform": "Pinterest",
+        "platformIcon": "push_pin",
+        "platformIconColor": "text-red-600"
+      }
+    ]
+  },
+  "strategicSoWhat": {
+    "title": "The Strategic 'So What?'",
+    "summary": "Biophilic design is transitioning from a 'trend' to a 'requirement'. For the brand, this means embedding naturality into the product DNA, not just the marketing narrative.",
+    "takeaways": [
+      {
+        "number": "01",
+        "text": "Expand into 'Acoustic Scenting' for office environments."
+      },
+      {
+        "number": "02",
+        "text": "Prioritize raw mineral textures in secondary packaging."
+      },
+      {
+        "number": "03",
+        "text": "Launch 'Forest Floor' legacy fragrance collection for Q1 2025."
+      }
+    ],
+    "metadata": {
+      "version": "V2.4 MASTER",
+      "author": "INSIGHTS DEPT.",
+      "status": "CONFIDENTIAL",
+      "nextReview": "DEC 2024"
+    },
+    "lastUpdated": "30 Oct 2024"
+  }
+}
