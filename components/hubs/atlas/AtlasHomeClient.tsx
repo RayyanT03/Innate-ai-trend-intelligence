@@ -39,12 +39,14 @@ export default function AtlasHomeClient({
     (s) => s.id === "emerging-themes"
   );
 
-  const categorySections = initialSections.filter((section) =>
-    (HOME_AGENT_SDK_SECTION_IDS as readonly string[]).includes(section.id)
+  // Render every non-theme section as a category (covers generated agent-SDK
+  // categories and the bundled example/seed sections). "Coming Soon" is
+  // suppressed so the demo only shows populated sections.
+  const themeSectionIds = new Set(["sustained-themes", "emerging-themes"]);
+  const categorySections = initialSections.filter(
+    (section) => !themeSectionIds.has(section.id)
   );
-  const missingCategoryIds = HOME_AGENT_SDK_SECTION_IDS.filter(
-    (sectionId) => !categorySections.some((section) => section.id === sectionId)
-  );
+  const missingCategoryIds: string[] = [];
 
   const items: AtlasSidebarItem[] = [];
   if (sustainedSection && emergingSection) {
@@ -87,7 +89,7 @@ export default function AtlasHomeClient({
   return (
     <HubSearchClient activeHub="home">
       <AtlasShell
-        hubLabel="Home & Fragrance"
+        hubLabel="Consumer Trends"
         items={items}
         hub="home"
         initialActiveId={initialActiveId}

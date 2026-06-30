@@ -16,7 +16,7 @@ export default function HubHeader({ title, secondaryLabel }: HubHeaderProps) {
         {title}
       </h1>
       <div className="hidden md:flex items-center gap-6 text-[10px] uppercase tracking-[0.3em] font-medium text-gray-500">
-        <span>Internal Insight Hub</span>
+        <span>Trend Intelligence</span>
         <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
         <span>{secondaryLabel}</span>
       </div>

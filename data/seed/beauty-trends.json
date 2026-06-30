@@ -1,299 +1,299 @@
 [
   {
     "id": "sustained",
-    "title": "Sustained Trends",
-    "subtitle": "Core market drivers (3-5 years) \u2022 6 Key Themes",
+    "title": "Health & Wellness",
+    "subtitle": "How people invest in body and mind • Example cards",
     "variant": "default",
     "trends": [
       {
-        "title": "Clean Beauty 2.0",
-        "description": "The evolution beyond 'free-from' claims toward clinically proven, sustainable formulations with full ingredient transparency and third-party certifications.",
+        "title": "GLP-1 Ripple Effects",
+        "description": "Weight-management drugs are reshaping food, fitness, and apparel demand far beyond pharma.",
+        "source": "Bloomberg",
+        "imageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "GLP-1 Ripple Effects",
+        "slug": "glp1-ripple-effects"
+      },
+      {
+        "title": "Longevity Medicine",
+        "description": "Preventive diagnostics and biological-age testing move from clinics into consumer apps.",
+        "source": "Nature",
+        "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Longevity Medicine",
+        "slug": "longevity-medicine"
+      },
+      {
+        "title": "Mental Health Tech",
+        "description": "App-based therapy and biometric stress tracking become standard employer benefits.",
+        "source": "STAT",
+        "imageUrl": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Mental Health Tech",
+        "slug": "mental-health-tech"
+      },
+      {
+        "title": "The Sleep Economy",
+        "description": "Wearables, supplements, and smart bedding turn rest into a fast-growing category.",
         "source": "Mintel",
-        "imageUrl": "https://example.com/temp-beauty-clean.jpg",
-        "imageAlt": "Clean Beauty - Transparent Skincare Products",
-        "slug": "clean-beauty-2-0"
+        "imageUrl": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "The Sleep Economy",
+        "slug": "sleep-economy"
       },
       {
-        "title": "Skin Barrier Science",
-        "description": "Ceramide-rich, microbiome-friendly formulations that prioritise barrier repair and long-term skin health over quick cosmetic fixes.",
-        "source": "WGSN",
-        "imageUrl": "https://example.com/temp-beauty-barrier.jpg",
-        "imageAlt": "Skin Barrier Science - Ceramide Skincare",
-        "slug": "skin-barrier-science"
+        "title": "Strength & Recovery",
+        "description": "Resistance training and recovery tech replace endless cardio as the wellness mainstream.",
+        "source": "Outside",
+        "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Strength and Recovery",
+        "slug": "strength-recovery"
       },
       {
-        "title": "Refillable Luxury",
-        "description": "Premium beauty houses adopting refillable vessels and circular packaging systems as a hallmark of modern luxury positioning.",
-        "source": "Vogue Living",
-        "imageUrl": "https://example.com/temp-beauty-refillable.jpg",
-        "imageAlt": "Refillable Luxury - Premium Skincare Vessels",
-        "slug": "refillable-luxury"
-      },
-      {
-        "title": "Inclusive Beauty",
-        "description": "Expanded shade ranges, adaptive packaging, and gender-neutral formulations becoming baseline expectations across all price points.",
-        "source": "Stylist",
-        "imageUrl": "https://example.com/temp-beauty-inclusive.jpg",
-        "imageAlt": "Inclusive Beauty - Diverse Shade Range",
-        "slug": "inclusive-beauty"
-      },
-      {
-        "title": "Fermented Skincare",
-        "description": "Korean-inspired fermentation techniques entering mainstream British beauty, delivering enhanced bioavailability and gentler actives.",
-        "source": "Elle Decoration",
-        "imageUrl": "https://example.com/temp-beauty-fermented.jpg",
-        "imageAlt": "Fermented Skincare - Probiotic Beauty Products",
-        "slug": "fermented-skincare"
-      },
-      {
-        "title": "Waterless Formulations",
-        "description": "Concentrated balms, powders, and solid formats reducing water usage while delivering higher active concentrations and lower shipping weight.",
-        "source": "Pinterest Predicts",
-        "imageUrl": "https://example.com/temp-beauty-waterless.jpg",
-        "imageAlt": "Waterless Formulations - Solid Beauty Products",
-        "slug": "waterless-formulations"
+        "title": "Personalized Nutrition",
+        "description": "DNA and microbiome testing drive supplements and meal plans tailored to the individual.",
+        "source": "NutraIngredients",
+        "imageUrl": "https://images.unsplash.com/photo-1576671081837-49000212a370?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Personalized Nutrition",
+        "slug": "personalized-nutrition"
       }
     ]
   },
   {
     "id": "emerging",
-    "title": "Emerging Trends",
-    "subtitle": "Gaining traction (12-18 months) \u2022 6 Key Themes",
+    "title": "Finance & Fintech",
+    "subtitle": "How money moves and who controls it • Example cards",
     "variant": "default",
     "trends": [
       {
-        "title": "Peptide Lip Care",
-        "description": "Peptide-infused lip treatments bridging skincare and colour cosmetics, offering plumping and repair benefits beyond traditional balms.",
-        "source": "Who What Wear",
-        "imageUrl": "https://example.com/temp-beauty-peptide-lip.jpg",
-        "imageAlt": "Peptide Lip Care - Advanced Lip Treatments",
-        "slug": "peptide-lip-care"
+        "title": "Embedded Finance",
+        "description": "Banking, lending, and insurance are built directly into non-financial apps and checkouts.",
+        "source": "Forbes",
+        "imageUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Embedded Finance",
+        "slug": "embedded-finance"
       },
       {
-        "title": "Blue Light Defence",
-        "description": "Digital screen protection entering daily skincare routines with antioxidant shields and mineral barriers against HEV light damage.",
-        "source": "Mintel",
-        "imageUrl": "https://example.com/temp-beauty-blue-light.jpg",
-        "imageAlt": "Blue Light Defence - Digital Skincare Protection",
-        "slug": "blue-light-defence"
+        "title": "Real-Time Payments",
+        "description": "Instant account-to-account transfers are pressuring card networks worldwide.",
+        "source": "Financial Times",
+        "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Real-Time Payments",
+        "slug": "real-time-payments"
       },
       {
-        "title": "Probiotic Body Care",
-        "description": "Microbiome-balancing body washes, lotions, and deodorants extending facial skincare science to full-body wellness routines.",
-        "source": "Coveteur",
-        "imageUrl": "https://example.com/temp-beauty-probiotic.jpg",
-        "imageAlt": "Probiotic Body Care - Microbiome Body Products",
-        "slug": "probiotic-body-care"
+        "title": "AI in Underwriting",
+        "description": "Models price risk and approve credit in seconds, expanding access and scrutiny alike.",
+        "source": "American Banker",
+        "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "AI in Underwriting",
+        "slug": "ai-underwriting"
       },
       {
-        "title": "Mushroom Adaptogens",
-        "description": "Reishi, chaga, and tremella mushroom extracts appearing across serums, moisturisers, and supplements for stress-adaptive skin benefits.",
-        "source": "Dazed Digital",
-        "imageUrl": "https://example.com/temp-beauty-mushroom.jpg",
-        "imageAlt": "Mushroom Adaptogens - Adaptogenic Skincare",
-        "slug": "mushroom-adaptogens"
+        "title": "Tokenized Assets",
+        "description": "Funds, bonds, and real estate move on-chain as institutions adopt tokenization.",
+        "source": "CoinDesk",
+        "imageUrl": "https://images.unsplash.com/photo-1543699565-003b8adda5fc?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Tokenized Assets",
+        "slug": "tokenized-assets"
       },
       {
-        "title": "Neuro-beauty",
-        "description": "Products targeting the skin-brain axis with calming neuropeptides and sensorial textures designed to reduce cortisol through application rituals.",
-        "source": "WGSN",
-        "imageUrl": "https://example.com/temp-beauty-neuro.jpg",
-        "imageAlt": "Neuro-beauty - Sensorial Skincare Rituals",
-        "slug": "neuro-beauty"
+        "title": "Financial Wellness Tools",
+        "description": "Employers add budgeting and earned-wage access to attract and retain workers.",
+        "source": "PYMNTS",
+        "imageUrl": "https://images.unsplash.com/photo-1612178537253-bccd437b730e?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Financial Wellness Tools",
+        "slug": "financial-wellness-tools"
       },
       {
-        "title": "Snail Mucin Revival",
-        "description": "The K-beauty staple experiencing a TikTok-driven resurgence with next-generation formulations and British high-street accessibility.",
-        "source": "Spate",
-        "imageUrl": "https://example.com/temp-beauty-snail.jpg",
-        "imageAlt": "Snail Mucin Revival - K-Beauty Skincare",
-        "slug": "snail-mucin-revival"
+        "title": "RegTech & Compliance AI",
+        "description": "Automated monitoring tools help institutions keep pace with fast-shifting regulation.",
+        "source": "Finextra",
+        "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "RegTech and Compliance AI",
+        "slug": "regtech-compliance-ai"
       }
     ]
   },
   {
     "id": "point-in-time",
-    "title": "Point-in-Time Trends",
-    "subtitle": "Seasonal moments (0-3 months) \u2022 6 Key Themes",
+    "title": "Mobility & Automotive",
+    "subtitle": "How people and goods get around • Example cards",
     "variant": "tinted",
     "trends": [
       {
-        "title": "Spring Glow Reset",
-        "description": "Post-winter skin revival routines featuring glycolic peels, vitamin C serums, and illuminating primers for the seasonal complexion refresh.",
-        "source": "Stylist",
-        "imageUrl": "https://example.com/temp-beauty-spring-glow.jpg",
-        "imageAlt": "Spring Glow Reset - Seasonal Skincare",
-        "slug": "spring-glow-reset"
+        "title": "EV Price Parity",
+        "description": "Falling battery costs are pushing electric vehicles to sticker parity with petrol.",
+        "source": "Reuters",
+        "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "EV Price Parity",
+        "slug": "ev-price-parity"
       },
       {
-        "title": "Mother\u2019s Day Gift Edit",
-        "description": "Curated beauty gift sets and personalised skincare bundles positioned as premium Mother\u2019s Day gifting options across all retail tiers.",
-        "source": "Elle Decoration",
-        "imageUrl": "https://example.com/temp-beauty-mothers-day.jpg",
-        "imageAlt": "Mother's Day Gift Edit - Beauty Gift Sets",
-        "slug": "mothers-day-gift-edit"
+        "title": "Software-Defined Cars",
+        "description": "Vehicles update and unlock features over the air, much like smartphones.",
+        "source": "Automotive News",
+        "imageUrl": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Software-Defined Cars",
+        "slug": "software-defined-cars"
       },
       {
-        "title": "Festival Beauty",
-        "description": "Glitter, bold colour, and weatherproof formulations for the spring/summer festival circuit driving impulse purchases and trial.",
-        "source": "Vogue Living",
-        "imageUrl": "https://example.com/temp-beauty-festival.jpg",
-        "imageAlt": "Festival Beauty - Bold Festival Makeup",
-        "slug": "festival-beauty"
+        "title": "Autonomous Logistics",
+        "description": "Driverless trucking and middle-mile robots are reshaping supply chains.",
+        "source": "TechCrunch",
+        "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Autonomous Logistics",
+        "slug": "autonomous-logistics"
       },
       {
-        "title": "SPF Season Launch",
-        "description": "Lightweight, cosmetically elegant sunscreens launching for spring with hybrid skincare-SPF formats and tinted mineral options.",
-        "source": "Mintel",
-        "imageUrl": "https://example.com/temp-beauty-spf.jpg",
-        "imageAlt": "SPF Season Launch - Elegant Sun Protection",
-        "slug": "spf-season-launch"
+        "title": "Micromobility Networks",
+        "description": "E-bikes and shared scooters are becoming core urban transit infrastructure.",
+        "source": "CityLab",
+        "imageUrl": "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Micromobility Networks",
+        "slug": "micromobility-networks"
       },
       {
-        "title": "Wedding Season Prep",
-        "description": "Bridal skincare programmes, at-home facial devices, and glow-boosting treatments driving a 12-week pre-wedding beauty spending surge.",
-        "source": "Sunday Times Style Magazine",
-        "imageUrl": "https://example.com/temp-beauty-wedding.jpg",
-        "imageAlt": "Wedding Season Prep - Bridal Beauty",
-        "slug": "wedding-season-prep"
+        "title": "Charging Infrastructure",
+        "description": "Fast-charging hubs and home energy systems tie EVs ever closer to the grid.",
+        "source": "BloombergNEF",
+        "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Charging Infrastructure",
+        "slug": "charging-infrastructure"
       },
       {
-        "title": "Bank Holiday Self-Care",
-        "description": "At-home spa moments and luxury bath products positioned for long weekend indulgence, driving mid-tier and premium body care sales.",
-        "source": "Pinterest Predicts",
-        "imageUrl": "https://example.com/temp-beauty-self-care.jpg",
-        "imageAlt": "Bank Holiday Self-Care - Luxury Bath Products",
-        "slug": "bank-holiday-self-care"
+        "title": "Vehicle-to-Grid",
+        "description": "Parked EVs feed power back to the grid, turning fleets into virtual power plants.",
+        "source": "Canary Media",
+        "imageUrl": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Vehicle-to-Grid",
+        "slug": "vehicle-to-grid"
       }
     ]
   },
   {
     "id": "mindset",
-    "title": "Customer Mindset",
-    "subtitle": "Behavioural shifts \u2022 6 Key Themes",
+    "title": "Workforce & Society",
+    "subtitle": "How work and expectations are changing • Example cards",
     "variant": "mindset",
     "trends": [
       {
-        "title": "Skinimalism",
-        "description": "Consumers streamlining routines to 3-4 hero products, prioritising multi-functional formulations over 10-step regimens.",
-        "source": "Mintel",
-        "imageUrl": "https://example.com/temp-beauty-skinimalism.jpg",
-        "imageAlt": "Skinimalism - Minimal Skincare Routine",
-        "slug": "skinimalism",
-        "badge": "Less Is More"
+        "title": "AI-Augmented Work",
+        "description": "Teams pair with copilots, shifting human roles toward judgment and oversight.",
+        "source": "Harvard Business Review",
+        "imageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "AI-Augmented Work",
+        "slug": "ai-augmented-work",
+        "badge": "Human + AI"
       },
       {
-        "title": "Batch Beauty",
-        "description": "Social media-driven group purchasing and subscription box culture creating community-led product discovery and bulk buying behaviours.",
-        "source": "Spate",
-        "imageUrl": "https://example.com/temp-beauty-batch.jpg",
-        "imageAlt": "Batch Beauty - Community Beauty Purchasing",
-        "slug": "batch-beauty",
-        "badge": "Community Commerce"
+        "title": "The Skills Economy",
+        "description": "Hiring shifts from degrees toward demonstrated, stackable skills and portfolios.",
+        "source": "LinkedIn",
+        "imageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "The Skills Economy",
+        "slug": "skills-economy",
+        "badge": "Skills > Degrees"
       },
       {
-        "title": "Dopamine Beauty",
-        "description": "Colour-saturated packaging, playful textures, and mood-boosting formulations appealing to Gen Z\u2019s desire for joy-sparking products.",
-        "source": "Dazed Digital",
-        "imageUrl": "https://example.com/temp-beauty-dopamine.jpg",
-        "imageAlt": "Dopamine Beauty - Colourful Playful Products",
-        "slug": "dopamine-beauty",
-        "badge": "Joy-Seeking"
+        "title": "Hybrid by Default",
+        "description": "Flexible location and async work have become the baseline employee expectation.",
+        "source": "Gallup",
+        "imageUrl": "https://images.unsplash.com/photo-1559589689-577aabd1db4f?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Hybrid by Default",
+        "slug": "hybrid-by-default",
+        "badge": "Work Anywhere"
       },
       {
-        "title": "Ingredients-First",
-        "description": "Label-literate consumers demanding INCI transparency, clinical percentages, and evidence-based efficacy claims before purchase.",
-        "source": "WGSN",
-        "imageUrl": "https://example.com/temp-beauty-ingredients.jpg",
-        "imageAlt": "Ingredients-First - Clinical Skincare Labels",
-        "slug": "ingredients-first",
-        "badge": "Science-Led"
+        "title": "The Longevity Workforce",
+        "description": "Multi-generational teams and later retirement are reshaping how workplaces are designed.",
+        "source": "AARP",
+        "imageUrl": "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "The Longevity Workforce",
+        "slug": "longevity-workforce",
+        "badge": "60 is the new 40"
       },
       {
-        "title": "Slow Beauty",
-        "description": "Rejecting fast beauty cycles in favour of heritage brands, timeless formulations, and intentional consumption patterns.",
-        "source": "Coveteur",
-        "imageUrl": "https://example.com/temp-beauty-slow.jpg",
-        "imageAlt": "Slow Beauty - Heritage Beauty Products",
-        "slug": "slow-beauty",
-        "badge": "Intentional Living"
+        "title": "Purpose & Trust",
+        "description": "Workers and customers reward transparent, values-driven organizations with loyalty.",
+        "source": "Edelman",
+        "imageUrl": "https://images.unsplash.com/photo-1554260570-e9689a3418b8?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Purpose and Trust",
+        "slug": "purpose-and-trust",
+        "badge": "Trust Premium"
       },
       {
-        "title": "Beauty Maximalism",
-        "description": "Counter-trend embracing layered textures, bold self-expression, and experimental beauty as personal identity statements.",
-        "source": "Who What Wear",
-        "imageUrl": "https://example.com/temp-beauty-maximalism.jpg",
-        "imageAlt": "Beauty Maximalism - Bold Expressive Makeup",
-        "slug": "beauty-maximalism",
-        "badge": "Self-Expression"
+        "title": "The Four-Day Week",
+        "description": "Compressed schedules move from pilot experiment to recruiting advantage.",
+        "source": "BBC Worklife",
+        "imageUrl": "https://images.unsplash.com/photo-1607863680198-23d4b2565df0?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "The Four-Day Week",
+        "slug": "four-day-week",
+        "badge": "Time Rich"
       }
     ]
   },
   {
     "id": "retailer",
-    "title": "Retailer Trends",
-    "subtitle": "Commercial landscape \u2022 6 Key Players",
+    "title": "Market Movers",
+    "subtitle": "The commercial shifts to watch • Example cards",
     "variant": "retailer",
     "trends": [
       {
-        "title": "Space NK",
-        "description": "Expanding prestige beauty curation with enhanced discovery experiences and exclusive brand partnerships positioning as the UK\u2019s premier beauty destination.",
-        "source": "Drapers",
-        "imageUrl": "https://example.com/temp-beauty-space-nk.jpg",
-        "imageAlt": "Space NK - Prestige Beauty Retail",
-        "slug": "space-nk",
-        "quote": "Curated prestige discovery remains the strongest growth lever in UK beauty retail.",
+        "title": "Retail Media Networks",
+        "description": "Retailers' advertising businesses are now their highest-margin growth engine.",
+        "source": "Insider Intelligence",
+        "imageUrl": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Retail Media Networks",
+        "slug": "retail-media-networks",
+        "quote": "Retailers' ad businesses are now their highest-margin growth engine.",
         "status": "Market Dominant"
       },
       {
-        "title": "Boots",
-        "description": "Reinventing the high-street beauty hall with premium skincare zones, in-store consultations, and own-brand clinical ranges.",
-        "source": "Retail Week",
-        "imageUrl": "https://example.com/temp-beauty-boots.jpg",
-        "imageAlt": "Boots - High Street Beauty Innovation",
-        "slug": "boots",
-        "quote": "The beauty hall reinvention is driving footfall recovery and average basket value increases.",
+        "title": "Reshoring & Nearshoring",
+        "description": "Supply chains are shortening as resilience starts to outrank lowest cost.",
+        "source": "The Economist",
+        "imageUrl": "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Reshoring and Nearshoring",
+        "slug": "reshoring-nearshoring",
+        "quote": "Supply chains are shortening as resilience outranks lowest cost.",
         "status": "Growth Phase"
       },
       {
-        "title": "Sephora UK",
-        "description": "Building UK market share through digital-first strategy, TikTok-viral brand exclusives, and aggressive Gen Z targeting.",
-        "source": "Retail Gazette",
-        "imageUrl": "https://example.com/temp-beauty-sephora.jpg",
-        "imageAlt": "Sephora UK - Digital Beauty Retail",
-        "slug": "sephora-uk",
-        "quote": "Our UK digital engagement rates exceed European benchmarks by a significant margin.",
-        "status": "Emerging Challenger"
+        "title": "Climate-Tech Capital",
+        "description": "Investment is flooding into grid, storage, and carbon-removal technologies.",
+        "source": "PitchBook",
+        "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Climate-Tech Capital",
+        "slug": "climate-tech-capital",
+        "quote": "Investment is flooding into grid, storage, and carbon removal.",
+        "status": "Early Adoption"
       },
       {
-        "title": "M&S Beauty",
-        "description": "Elevating the beauty offer with a curated third-party brand edit alongside reformulated own-brand ranges and sustainability commitments.",
-        "source": "The Grocer",
-        "imageUrl": "https://example.com/temp-beauty-ms.jpg",
-        "imageAlt": "M&S Beauty - Elevated Beauty Retail",
-        "slug": "ms-beauty",
-        "quote": "Beauty is now a strategic footfall driver, not a secondary category for our stores.",
-        "status": "Growth Phase"
+        "title": "Private-Label Surge",
+        "description": "Own-brand ranges are winning share as shoppers keep chasing value.",
+        "source": "Kantar",
+        "imageUrl": "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Private-Label Surge",
+        "slug": "private-label-surge",
+        "quote": "Own-brand ranges are winning share as shoppers chase value.",
+        "status": "Shift Detected"
       },
       {
-        "title": "Selfridges",
-        "description": "Leading experiential beauty retail with in-store treatments, brand pop-ups, and sustainability-first merchandising across the beauty hall.",
-        "source": "Drapers",
-        "imageUrl": "https://example.com/temp-beauty-selfridges.jpg",
-        "imageAlt": "Selfridges - Experiential Beauty Retail",
-        "slug": "selfridges",
-        "quote": "The beauty hall must be a destination, not a department \u2014 that\u2019s our strategic north star.",
-        "status": "Market Dominant"
+        "title": "The Experience Economy",
+        "description": "Consumer spending keeps tilting from goods toward live events and travel.",
+        "source": "McKinsey",
+        "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "The Experience Economy",
+        "slug": "experience-economy",
+        "quote": "Spending keeps tilting from goods to live events and travel.",
+        "status": "Emerging Standard"
       },
       {
-        "title": "Cult Beauty",
-        "description": "Leveraging data-driven product recommendations and ingredient-focused curation to maintain position as the enthusiast\u2019s online destination.",
-        "source": "Retail Gazette",
-        "imageUrl": "https://example.com/temp-beauty-cult.jpg",
-        "imageAlt": "Cult Beauty - Data-Driven Beauty Curation",
-        "slug": "cult-beauty",
-        "quote": "Ingredient-led discovery is outperforming brand-led discovery across every metric.",
-        "status": "Steady State"
+        "title": "Live Commerce",
+        "description": "Shoppable livestreams compress product discovery and checkout into a single moment.",
+        "source": "Coresight Research",
+        "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=800&fit=crop&q=80",
+        "imageAlt": "Live Commerce",
+        "slug": "live-commerce",
+        "quote": "Shoppable livestreams compress discovery and checkout into a single moment.",
+        "status": "Early Adoption"
       }
     ]
   }

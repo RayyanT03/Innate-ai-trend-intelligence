@@ -39,12 +39,14 @@ export default function AtlasBeautyClient({
     (s) => s.id === "emerging-themes"
   );
 
-  const categorySections = initialSections.filter((section) =>
-    (BEAUTY_AGENT_SDK_SECTION_IDS as readonly string[]).includes(section.id)
+  // Render every non-theme section as a category (covers generated agent-SDK
+  // categories and the bundled example/seed sections). "Coming Soon" is
+  // suppressed so the demo only shows populated sections.
+  const themeSectionIds = new Set(["sustained-themes", "emerging-themes"]);
+  const categorySections = initialSections.filter(
+    (section) => !themeSectionIds.has(section.id)
   );
-  const missingCategoryIds = BEAUTY_AGENT_SDK_SECTION_IDS.filter(
-    (sectionId) => !categorySections.some((section) => section.id === sectionId)
-  );
+  const missingCategoryIds: string[] = [];
 
   const items: AtlasSidebarItem[] = [];
   if (sustainedSection && emergingSection) {
@@ -87,7 +89,7 @@ export default function AtlasBeautyClient({
   return (
     <HubSearchClient activeHub="beauty">
       <AtlasShell
-        hubLabel="Beauty"
+        hubLabel="Industry & Markets"
         items={items}
         hub="beauty"
         initialActiveId={initialActiveId}

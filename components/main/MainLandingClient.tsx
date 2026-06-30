@@ -34,7 +34,7 @@ export default function MainLandingClient() {
 
           {/* Eyebrow */}
           <p className="text-[10px] uppercase tracking-[0.4em] text-primary/40 font-bold mb-4 opacity-0 animate-[fadeSlideUp_0.6s_ease-out_0.2s_forwards]">
-            INTERNAL INTELLIGENCE PLATFORM
+            CROSS-INDUSTRY INTELLIGENCE PLATFORM
           </p>
 
           {/* Title */}
@@ -51,7 +51,7 @@ export default function MainLandingClient() {
 
           {/* Subtitle */}
           <p className="text-sm text-gray-500 font-body text-center max-w-md mb-14 opacity-0 animate-[fadeSlideUp_0.6s_ease-out_0.4s_forwards]">
-            Strategic trend analysis across Home &amp; Beauty verticals.
+            Strategic trend analysis across 20+ industries.
             <br className="hidden sm:block" />
             Powered by curated intelligence and AI-driven insight.
           </p>
@@ -75,13 +75,13 @@ export default function MainLandingClient() {
               <div className="relative flex items-end justify-between p-6 md:p-7 h-44 md:h-48">
                 <div>
                   <p className="text-[8px] uppercase tracking-[0.25em] text-white/25 font-bold mb-3">
-                    CANDLES &middot; DIFFUSERS &middot; ROOM SPRAYS &middot; LIFESTYLE
+                    TECHNOLOGY &middot; FOOD &middot; FASHION &middot; MEDIA
                   </p>
                   <h2 className="font-display text-3xl md:text-4xl text-white italic tracking-tight">
-                    Home Hub
+                    Consumer Trends
                   </h2>
                   <p className="text-xs text-white/40 font-body mt-1.5">
-                    Home &amp; Fragrance trend dashboard
+                    Consumer &amp; culture signals across industries
                   </p>
                 </div>
                 <div className="w-8 h-8 border border-white/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:border-white/25 mb-1">
@@ -107,13 +107,13 @@ export default function MainLandingClient() {
               <div className="relative flex items-end justify-between p-6 md:p-7 h-44 md:h-48">
                 <div>
                   <p className="text-[8px] uppercase tracking-[0.25em] text-white/25 font-bold mb-3">
-                    SKINCARE &middot; BODY CARE &middot; LIP CARE &middot; WELLNESS
+                    FINANCE &middot; WELLNESS &middot; MOBILITY &middot; MARKETS
                   </p>
                   <h2 className="font-display text-3xl md:text-4xl text-white italic tracking-tight">
-                    Beauty Hub
+                    Industry &amp; Markets
                   </h2>
                   <p className="text-xs text-white/40 font-body mt-1.5">
-                    Beauty &amp; skincare trend intelligence
+                    Sector trends across global markets
                   </p>
                 </div>
                 <div className="w-8 h-8 border border-white/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:border-white/25 mb-1">

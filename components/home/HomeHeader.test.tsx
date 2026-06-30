@@ -6,13 +6,13 @@ describe("HomeHeader", () => {
   it("renders the title", () => {
     render(<HomeHeader />);
     const heading = screen.getByRole("heading", { level: 1 });
-    expect(heading).toHaveTextContent("Home & Fragrance Trends Hub");
+    expect(heading).toHaveTextContent("Consumer Trends");
   });
 
   it("renders the metadata items", () => {
     render(<HomeHeader />);
-    expect(screen.getByText("Internal Insight Hub")).toBeInTheDocument();
-    expect(screen.getAllByText("Expanded Dataset").length).toBeGreaterThan(0);
+    expect(screen.getByText("Trend Intelligence")).toBeInTheDocument();
+    expect(screen.getAllByText("Cross-Industry Signals").length).toBeGreaterThan(0);
   });
 
   it("renders separator dot", () => {

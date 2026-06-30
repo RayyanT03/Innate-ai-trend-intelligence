@@ -62,12 +62,12 @@ const CATEGORY_META: Record<
   { label: string; chip: string; avatar: string }
 > = {
   home: {
-    label: "Home",
+    label: "Consumer Trends",
     chip: "bg-[#eef3ec] text-forest border-forest/15",
     avatar: "bg-[#e7efe6] text-forest ring-forest/10",
   },
   beauty: {
-    label: "Beauty",
+    label: "Industry & Markets",
     chip: "bg-[#f6ece3] text-clay border-clay/20",
     avatar: "bg-[#f4e7dc] text-clay ring-clay/15",
   },

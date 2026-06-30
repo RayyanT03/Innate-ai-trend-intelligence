@@ -1,5 +1,5 @@
 import HubHeader from "@/components/hubs/HubHeader";
 
 export default function BeautyHeader() {
-  return <HubHeader title="Beauty Trends Hub" secondaryLabel="Beauty & Skincare" />;
+  return <HubHeader title="Industry & Markets" secondaryLabel="Global Markets" />;
 }

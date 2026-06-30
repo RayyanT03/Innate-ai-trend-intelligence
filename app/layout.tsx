@@ -23,7 +23,7 @@ const dancing = Dancing_Script({
 
 export const metadata: Metadata = {
   title: "Innate AI Trend Intelligence Hub",
-  description: "Internal Insight Hub for Home and Beauty trend intelligence",
+  description: "Cross-industry trend intelligence dashboard",
 };
 
 export default function RootLayout({

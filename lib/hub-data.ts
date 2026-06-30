@@ -1,4 +1,5 @@
 import seedBeautyData from "@/data/seed/beauty-trends.json";
+import seedHomeData from "@/data/seed/home-trends.json";
 import {
   assembleDashboardData,
   getActiveVersion,
@@ -280,10 +281,16 @@ async function buildHomeHubSections(): Promise<HomeData> {
     )
   ).filter((section): section is HomeTrendSection => Boolean(section));
 
-  const orderedSections = [
+  let orderedSections = [
     ...themeSections,
     ...generatedCategorySections,
   ];
+  // Demo/seed fallback: when no generated or cached content exists, render the
+  // bundled example sections so the hub is populated out of the box (mirrors the
+  // beauty hub, which falls back to its seed via assembleDashboardData).
+  if (orderedSections.length === 0) {
+    orderedSections = seedHomeData as HomeData;
+  }
   const sections = restoreCanonicalEvidenceForRender(
     normalizeDashboardForRender(orderedSections, {
       sourceCategory: "home",

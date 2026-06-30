@@ -45,11 +45,11 @@ describe("Home Page", () => {
   it("renders all 5 section titles", async () => {
     const HomeResolved = await Home({});
     render(HomeResolved);
-    expect(screen.getByText("Sustained Trends")).toBeInTheDocument();
-    expect(screen.getByText("Emerging Trends")).toBeInTheDocument();
-    expect(screen.getByText("Point-in-Time Trends")).toBeInTheDocument();
-    expect(screen.getByText("Customer Mindset")).toBeInTheDocument();
-    expect(screen.getByText("Retailer Trends")).toBeInTheDocument();
+    expect(screen.getByText("Technology & AI")).toBeInTheDocument();
+    expect(screen.getByText("Food & Beverage")).toBeInTheDocument();
+    expect(screen.getByText("Fashion & Retail")).toBeInTheDocument();
+    expect(screen.getByText("Consumer Mindset")).toBeInTheDocument();
+    expect(screen.getByText("Media & Entertainment")).toBeInTheDocument();
   });
 
   it("renders 30 trend cards (h3 elements)", async () => {

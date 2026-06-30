@@ -43,11 +43,11 @@ export default function HubNav({
           </Link>
           <span className="text-gray-300">/</span>
           <Link className={linkClass(activeHub === "home")} href="/home">
-            Home Hub
+            Consumer Trends
           </Link>
           <span className="text-gray-300">/</span>
           <Link className={linkClass(activeHub === "beauty")} href="/beauty">
-            Beauty Hub
+            Industry &amp; Markets
           </Link>
         </div>
         <div className="flex w-full md:w-auto items-center gap-3 sm:gap-4 md:gap-6">

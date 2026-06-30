@@ -82,7 +82,7 @@ describe("NotificationsClient (What's New feed)", () => {
     expect(
       screen.getByText("Outdoor kitchens turn gardens into full living spaces")
     ).toBeVisible();
-    expect(screen.getByText("Home")).toBeVisible();
+    expect(screen.getByText("Consumer Trends")).toBeVisible();
   });
 
   it("keeps reviewed-but-not-added articles collapsed until expanded", async () => {
